@@ -1,0 +1,131 @@
+{
+  "binoculars": [
+    "eyepiece",
+    "objective_lens"
+  ],
+  "bottle": [
+    "bottle_body",
+    "bottle_cap",
+    "bottle_handle"
+  ],
+  "bowl": [
+    "bowl_body"
+  ],
+  "camera": [
+    "camera_body",
+    "camera_grip_and_control_panel",
+    "camera_lens"
+  ],
+  "can": [
+    "can_body",
+    "can_lid"
+  ],
+  "cup": [
+    "cup_body"
+  ],
+  "cylinder_bottle": [
+    "bottle_body",
+    "bottle_cap"
+  ],
+  "eyeglasses": [
+    "left_temple_arm",
+    "lens_and_bridge",
+    "right_temple_arm"
+  ],
+  "flashlight": [
+    "bulb_and_reflector",
+    "flashlight_handle"
+  ],
+  "frying_pan": [
+    "pan_body",
+    "pan_handle"
+  ],
+  "game_controller": [
+    "controller_handles",
+    "controller_panel"
+  ],
+  "hammer": [
+    "hammer_grip",
+    "hammer_head"
+  ],
+  "headphones": [
+    "headband",
+    "left_ear_cap",
+    "right_ear_cap"
+  ],
+  "knife": [
+    "knife_blade",
+    "knife_handle"
+  ],
+  "lightbulb": [
+    "bulb",
+    "lightbulb_connector"
+  ],
+  "lotion_bottle": [
+    "bottle_body",
+    "bottle_handle",
+    "pump_head"
+  ],
+  "marker": [
+    "pen_body",
+    "pen_cap",
+    "pen_head"
+  ],
+  "mouse": [
+    "mouse_body",
+    "mouse_control_buttons"
+  ],
+  "mug": [
+    "mug_body",
+    "mug_handle"
+  ],
+  "pincer": [
+    "pincer_handle",
+    "pincer_jaws"
+  ],
+  "power_drill": [
+    "drill_battery",
+    "drill_bit",
+    "drill_chuck",
+    "drill_grip",
+    "drill_motor",
+    "drill_trigger"
+  ],
+  "scissor": [
+    "scissor_blades",
+    "scissor_handle"
+  ],
+  "screwdriver": [
+    "screwdriver_handle",
+    "screwdriver_tip"
+  ],
+  "squeeze_tube": [
+    "tube_body",
+    "tube_cap"
+  ],
+  "teapot": [
+    "teapot_body",
+    "teapot_handle",
+    "teapot_lid",
+    "teapot_spout"
+  ],
+  "toothbrush": [
+    "brush_handle",
+    "brush_head"
+  ],
+  "trigger_sprayer": [
+    "bottle_body",
+    "closure",
+    "nozzle",
+    "trigger"
+  ],
+  "wineglass": [
+    "wineglass_base",
+    "wineglass_bowl",
+    "wineglass_stem"
+  ],
+  "wrench": [
+    "wrench_handle",
+    "wrench_head"
+  ]
+}
