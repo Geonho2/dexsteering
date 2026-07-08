@@ -1,0 +1,37 @@
+# Config for scripts/train_grounding_probe.py — s_phi grounding MLP probe.
+# See docs/documents/grounding-probe-training.md for the training spec this follows.
+name: grounding_probe_v0
+
+cache_dir: /root/data/grounding_cache
+canonical_table_path: assets/grounding/part_name_canonical.json
+excluded_objects_path: assets/grounding/excluded_objects.json
+
+agreement_thresh: 0.8
+# grounding-cache-and-gate.md go/no-go: normalized frame beats raw frame on
+# cross-object generalization (0.958 vs 0.812) -> use normalized frame features.
+feature_key: features_norm
+
+model:
+  in_dim: 448
+  hidden_dim: 512
+  out_dim: 512
+  init_tau: 0.07
+  min_tau: 0.01
+  max_tau: 1.0
+
+clip:
+  model_id: openai/clip-vit-base-patch32
+
+training:
+  batch_size: 1024
+  cross_category_frac: 0.15
+  steps_per_epoch: 200
+  max_epochs: 50
+  lr: 1.0e-3
+  weight_decay: 0.01
+  early_stopping_patience: 5 # epochs without val macro AP improvement
+  val_frac: 0.2 # fraction of test-split objects carved out for early-stopping monitor only
+  seed: 0
+
+output:
+  checkpoint_dir: checkpoints/grounding_probe_v0

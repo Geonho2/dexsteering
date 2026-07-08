@@ -19,7 +19,8 @@ This module only builds the label/feature *cache*; it does not train anything.
 """
 
 import json
-from collections import Counter
+from collections import Counter, defaultdict
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
 
@@ -339,3 +340,171 @@ class GroundingDataset(Dataset):
             "labels": np.asarray(npz["labels"], dtype=object),
             "agreement": npz["agreement"].astype(np.float32),
         }
+
+
+# ---------------------------------------------------------------------------
+# canonical part-name table (assets/grounding/part_name_canonical.json)
+# ---------------------------------------------------------------------------
+
+
+def load_canonical_table(path: str | Path) -> dict[str, dict]:
+    """{'camera_grip_and_control_pannel': {'canonical': ..., 'display': ...}, ...}."""
+    return json.loads(Path(path).read_text())
+
+
+def canonical_name(raw_name: str, canonical_table: dict[str, dict]) -> str:
+    return canonical_table[raw_name]["canonical"]
+
+
+# ---------------------------------------------------------------------------
+# pooled in-RAM split for probe training / evaluation
+# ---------------------------------------------------------------------------
+
+
+@dataclass
+class PooledObject:
+    obj_id: str
+    category: str
+    features: np.ndarray  # [N, D] float16, agreement-filtered
+    labels: np.ndarray  # [N] object-str, raw OakBase part names (not canonicalized)
+
+
+@dataclass
+class PooledSplit:
+    objects: dict[str, PooledObject]
+    category_to_obj_ids: dict[str, list] = field(default_factory=dict)
+    category_vocab: dict[str, list] = field(default_factory=dict)  # raw part names valid per category
+
+    @property
+    def obj_ids(self) -> list:
+        return list(self.objects)
+
+
+def load_pooled_split(
+    cache_dir: str | Path,
+    split: str,
+    agreement_thresh: float = 0.8,
+    exclude_obj_ids: Optional[set] = None,
+    feature_key: str = "features_norm",
+) -> PooledSplit:
+    """Load every 'ok' object of `split` fully into RAM (agreement-filtered), for
+    fast repeated batch sampling during probe training/eval. ~1300 train objects
+    x ~9-10k points x 448 dims x fp16 is a few GB, well within RAM budget (see
+    docs/documents/grounding-probe-training.md)."""
+    cache_dir = Path(cache_dir)
+    manifest = json.loads((cache_dir / "manifest.json").read_text())["objects"]
+    exclude_obj_ids = set(exclude_obj_ids or [])
+
+    objects: dict[str, PooledObject] = {}
+    category_to_obj_ids = defaultdict(list)
+    category_vocab = defaultdict(set)
+
+    for obj_id, info in manifest.items():
+        if info["status"] != "ok" or info["split"] != split or obj_id in exclude_obj_ids:
+            continue
+        npz = np.load(cache_dir / f"{obj_id}.npz", allow_pickle=True)
+        agreement = npz["agreement"].astype(np.float32)
+        mask = agreement >= agreement_thresh
+        labels = np.asarray(npz["labels"], dtype=object)[mask]
+        if len(labels) == 0:
+            continue
+        features = npz[feature_key][mask].astype(np.float16)
+        objects[obj_id] = PooledObject(obj_id, info["category"], features, labels)
+        category_to_obj_ids[info["category"]].append(obj_id)
+        category_vocab[info["category"]].update(info["part_vocab"])
+
+    return PooledSplit(
+        objects=objects,
+        category_to_obj_ids=dict(category_to_obj_ids),
+        category_vocab={k: sorted(v) for k, v in category_vocab.items()},
+    )
+
+
+# ---------------------------------------------------------------------------
+# training/eval pair sampling (positive / within-object negative / cross-category negative)
+# ---------------------------------------------------------------------------
+
+
+class GroundingPairBatcher:
+    """Samples (point_feature, part_name, y in {0,1}) pairs for s_phi training.
+
+    Three kinds of pairs, per docs/documents/grounding-probe-training.md's
+    training spec:
+      - positive: point p from object o, y = p's true part label.
+      - within-object negative: point p from o, y = a different part that
+        exists in o's category vocabulary (o has no such part -> negative).
+      - cross-category negative: point p from o, y = a part name that isn't in
+        o's *category*'s vocabulary at all (i.e. structurally irrelevant, not
+        just "this instance happens to lack it").
+    """
+
+    def __init__(self, pooled_split: PooledSplit, canonical_table: dict[str, dict], seed: int = 0):
+        self.split = pooled_split
+        self.canonical_table = canonical_table
+        self.rng = np.random.default_rng(seed)
+
+        self.all_categories = sorted(pooled_split.category_vocab)
+        # canonical-name sets per category, for correct cross-category negative sampling
+        # (raw names collapse to the same canonical concept, e.g. bottle_body is valid
+        # for 4 different categories, so cross-category negatives must be checked in
+        # canonical space, not raw-string space).
+        self._category_canon_vocab = {
+            cat: {canonical_name(n, canonical_table) for n in names}
+            for cat, names in pooled_split.category_vocab.items()
+        }
+        self._all_canon_names = sorted({v["canonical"] for v in canonical_table.values()})
+
+    def _sample_object(self, category: Optional[str] = None) -> PooledObject:
+        if category is None:
+            category = self.rng.choice(self.all_categories)
+        obj_id = self.rng.choice(self.split.category_to_obj_ids[category])
+        return self.split.objects[obj_id]
+
+    def _cross_category_negative_name(self, category: str) -> str:
+        """A canonical part name that is NOT valid for `category` at all."""
+        invalid = [n for n in self._all_canon_names if n not in self._category_canon_vocab[category]]
+        return self.rng.choice(invalid)
+
+    def sample_batch(self, batch_size: int, cross_category_frac: float = 0.15):
+        """Returns (features [B, D] float32, canonical_part_names [B] list[str], y [B] float32)."""
+        n_cross = int(round(batch_size * cross_category_frac))
+        n_within = batch_size - n_cross
+        n_pos = n_within // 2
+        n_neg_within = n_within - n_pos
+
+        feats, names, ys = [], [], []
+
+        for _ in range(n_pos):
+            obj = self._sample_object()
+            idx = self.rng.integers(len(obj.labels))
+            feats.append(obj.features[idx])
+            names.append(canonical_name(obj.labels[idx], self.canonical_table))
+            ys.append(1.0)
+
+        for _ in range(n_neg_within):
+            obj = self._sample_object()
+            idx = self.rng.integers(len(obj.labels))
+            true_canon = canonical_name(obj.labels[idx], self.canonical_table)
+            vocab = self._category_canon_vocab[obj.category]
+            candidates = [n for n in vocab if n != true_canon]
+            if candidates:
+                neg_name = self.rng.choice(candidates)
+            else:
+                # single-canonical-part category (e.g. bowl/cup) -> fall back to
+                # a cross-category negative so the pair is still a valid negative.
+                neg_name = self._cross_category_negative_name(obj.category)
+            feats.append(obj.features[idx])
+            names.append(neg_name)
+            ys.append(0.0)
+
+        for _ in range(n_cross):
+            obj = self._sample_object()
+            idx = self.rng.integers(len(obj.labels))
+            feats.append(obj.features[idx])
+            names.append(self._cross_category_negative_name(obj.category))
+            ys.append(0.0)
+
+        feats = np.stack(feats).astype(np.float32)
+        ys = np.array(ys, dtype=np.float32)
+        perm = self.rng.permutation(len(ys))
+        return feats[perm], [names[i] for i in perm], ys[perm]

@@ -1,0 +1,12 @@
+{
+  "excluded": {},
+  "investigated_not_excluded": {
+    "s20201": {
+      "category": "knife",
+      "name": "knife_s201",
+      "reason": "Gate-check 게이트(scratch/grounding_gate/gate_check.py Task b)에서 knife cross-object 정확도가 0.459(최저치)로 나왔던 개체. xyzc<->OakBase part 좌표 정합은 정상(k=1 NN 평균 거리 0.000184, bbox 대각선의 0.09% — docs/documents/oakbase-negation-steering.md에서 검증된 다른 4개 객체의 0.14~0.19%와 동일 수준). 라벨 분포는 knife_blade 78.6% / knife_handle 21.4%로, 이는 knife 카테고리 287개 인스턴스 중 blade 비율 기준 97.5 백분위 — 즉 blade가 비정상적으로 길고(z축 0.154m) handle이 짧은(z축 0.048m) 극단적 형상. xyzc vs OakBase part overlay 시각화(z-y 평면)에서 두 소스가 완전히 일치함을 육안으로도 확인. 라벨링/정합 버그가 아니라 진짜 geometric outlier이며, gate에서 낮은 cross-object 정확도가 나온 것은 이 개체가 다른 knife들과 형상적으로 크게 다른 out-of-distribution 사례이기 때문으로 해석.",
+      "decision": "kept",
+      "verified_by": "docs/documents/grounding-probe-training.md pre-step"
+    }
+  }
+}
