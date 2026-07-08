@@ -1,0 +1,96 @@
+{
+  "eyepiece": {"canonical": "eyepiece", "display": "the eyepiece of a pair of binoculars"},
+  "objective_lens": {"canonical": "objective_lens", "display": "the objective lens of a pair of binoculars"},
+
+  "bottle_body": {"canonical": "bottle_body", "display": "the body of a bottle"},
+  "bottle_cap": {"canonical": "bottle_cap", "display": "the cap of a bottle"},
+  "bottle_handle": {"canonical": "bottle_handle", "display": "the handle of a bottle"},
+
+  "bowl_body": {"canonical": "bowl_body", "display": "the body of a bowl"},
+
+  "camera_body": {"canonical": "camera_body", "display": "the body of a camera"},
+  "camera_grip_and_control_panel": {"canonical": "camera_grip_and_control_panel", "display": "the grip and control panel of a camera"},
+  "camera_grip_and_control_pannel": {"canonical": "camera_grip_and_control_panel", "display": "the grip and control panel of a camera"},
+  "camera_len": {"canonical": "camera_lens", "display": "the lens of a camera"},
+
+  "can_body": {"canonical": "can_body", "display": "the body of a can"},
+  "can_lid": {"canonical": "can_lid", "display": "the lid of a can"},
+
+  "cup_body": {"canonical": "cup_body", "display": "the body of a cup"},
+
+  "left_template_bar": {"canonical": "left_temple_arm", "display": "the left temple arm of a pair of eyeglasses"},
+  "right_template_bar": {"canonical": "right_temple_arm", "display": "the right temple arm of a pair of eyeglasses"},
+  "lens_and_bridge": {"canonical": "lens_and_bridge", "display": "the lenses and bridge of a pair of eyeglasses"},
+
+  "bulb_and_reflector": {"canonical": "bulb_and_reflector", "display": "the bulb and reflector of a flashlight"},
+  "flashlight_handle": {"canonical": "flashlight_handle", "display": "the handle of a flashlight"},
+
+  "pan_body": {"canonical": "pan_body", "display": "the body of a frying pan"},
+  "pan_handle": {"canonical": "pan_handle", "display": "the handle of a frying pan"},
+
+  "controller_handles": {"canonical": "controller_handles", "display": "the handles of a game controller"},
+  "controller_pannel": {"canonical": "controller_panel", "display": "the panel of a game controller"},
+
+  "hammer_grip": {"canonical": "hammer_grip", "display": "the grip of a hammer"},
+  "hammer_head": {"canonical": "hammer_head", "display": "the head of a hammer"},
+
+  "headband": {"canonical": "headband", "display": "the headband of a pair of headphones"},
+  "left_ear_cap": {"canonical": "left_ear_cap", "display": "the left ear cap of a pair of headphones"},
+  "right_ear_cap": {"canonical": "right_ear_cap", "display": "the right ear cap of a pair of headphones"},
+
+  "knife_blade": {"canonical": "knife_blade", "display": "the blade of a knife"},
+  "knife_handle": {"canonical": "knife_handle", "display": "the handle of a knife"},
+
+  "bulb": {"canonical": "bulb", "display": "the bulb of a lightbulb"},
+  "lightbulb_connector": {"canonical": "lightbulb_connector", "display": "the connector of a lightbulb"},
+
+  "pump_head": {"canonical": "pump_head", "display": "the pump head of a lotion bottle"},
+
+  "pen_body": {"canonical": "pen_body", "display": "the body of a pen"},
+  "pen_cap": {"canonical": "pen_cap", "display": "the cap of a pen"},
+  "pen_head": {"canonical": "pen_head", "display": "the tip of a pen"},
+
+  "mouse_body": {"canonical": "mouse_body", "display": "the body of a computer mouse"},
+  "mouse_control_buttons": {"canonical": "mouse_control_buttons", "display": "the control buttons of a computer mouse"},
+
+  "mug_body": {"canonical": "mug_body", "display": "the body of a mug"},
+  "mug_handle": {"canonical": "mug_handle", "display": "the handle of a mug"},
+
+  "pincer_handle": {"canonical": "pincer_handle", "display": "the handle of a pair of pincers"},
+  "pincer_jaws": {"canonical": "pincer_jaws", "display": "the jaws of a pair of pincers"},
+
+  "drill_battery": {"canonical": "drill_battery", "display": "the battery of a power drill"},
+  "drill_bit": {"canonical": "drill_bit", "display": "the drill bit of a power drill"},
+  "drill_chuck": {"canonical": "drill_chuck", "display": "the chuck of a power drill"},
+  "drill_grip": {"canonical": "drill_grip", "display": "the grip of a power drill"},
+  "drill_motor": {"canonical": "drill_motor", "display": "the motor housing of a power drill"},
+  "drill_trigger": {"canonical": "drill_trigger", "display": "the trigger of a power drill"},
+
+  "scissor_blades": {"canonical": "scissor_blades", "display": "the blades of a pair of scissors"},
+  "scissor_handle": {"canonical": "scissor_handle", "display": "the handle of a pair of scissors"},
+
+  "screwdriver_handle": {"canonical": "screwdriver_handle", "display": "the handle of a screwdriver"},
+  "screwdriver_tip": {"canonical": "screwdriver_tip", "display": "the tip of a screwdriver"},
+
+  "tube_body": {"canonical": "tube_body", "display": "the body of a squeeze tube"},
+  "tube_cap": {"canonical": "tube_cap", "display": "the cap of a squeeze tube"},
+
+  "teapot_body": {"canonical": "teapot_body", "display": "the body of a teapot"},
+  "teapot_handle": {"canonical": "teapot_handle", "display": "the handle of a teapot"},
+  "teapot_lid": {"canonical": "teapot_lid", "display": "the lid of a teapot"},
+  "teapot_spout": {"canonical": "teapot_spout", "display": "the spout of a teapot"},
+
+  "brush_handle": {"canonical": "brush_handle", "display": "the handle of a toothbrush"},
+  "brush_head": {"canonical": "brush_head", "display": "the bristle head of a toothbrush"},
+
+  "closure": {"canonical": "closure", "display": "the closure of a trigger sprayer bottle"},
+  "nozzle": {"canonical": "nozzle", "display": "the nozzle of a trigger sprayer bottle"},
+  "trigger": {"canonical": "trigger", "display": "the trigger of a trigger sprayer bottle"},
+
+  "wineglass_base": {"canonical": "wineglass_base", "display": "the base of a wine glass"},
+  "wineglass_bowl": {"canonical": "wineglass_bowl", "display": "the bowl of a wine glass"},
+  "wineglass_stem": {"canonical": "wineglass_stem", "display": "the stem of a wine glass"},
+
+  "wrench_handle": {"canonical": "wrench_handle", "display": "the handle of a wrench"},
+  "wrench_head": {"canonical": "wrench_head", "display": "the head of a wrench"}
+}
