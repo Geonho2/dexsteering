@@ -14,7 +14,7 @@ Implements the 5 evaluation axes from docs/documents/grounding-probe-training.md
 Usage:
     CUDA_VISIBLE_DEVICES=0 python scripts/eval_grounding_probe.py \
         --checkpoint-dir checkpoints/grounding_probe_v0 \
-        --out-dir docs/documents/grounding_probe_eval_assets
+        --out-dir docs/documents/grounding-network/grounding_probe_eval_assets
 """
 
 import argparse
@@ -102,7 +102,7 @@ def parse_args():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--checkpoint-dir", default="checkpoints/grounding_probe_v0")
     p.add_argument("--checkpoint-name", default="model_best.pt")
-    p.add_argument("--out-dir", default="docs/documents/grounding_probe_eval_assets")
+    p.add_argument("--out-dir", default="docs/documents/grounding-network/grounding_probe_eval_assets")
     p.add_argument("--device", default="cuda")
     return p.parse_args()
 
