@@ -1,0 +1,228 @@
+{
+  "per_pair": {},
+  "pooled": {},
+  "p0_best_per_pair": {
+    "mug": {
+      "csr": 0.25,
+      "method": "smc_pred",
+      "n_seeds": 8,
+      "swept": false
+    },
+    "wineglass": {
+      "csr": 0.5,
+      "method": "smc_pred",
+      "n_seeds": 8,
+      "swept": true
+    },
+    "flashlight": {
+      "csr": 0.5,
+      "method": "smc_pred_lam1",
+      "n_seeds": 8,
+      "swept": true
+    },
+    "trigger_sprayer": {
+      "csr": 0.25,
+      "method": "smc_pred",
+      "n_seeds": 8,
+      "swept": false
+    },
+    "lotion_pump": {
+      "csr": 0.125,
+      "method": "smc_pred",
+      "n_seeds": 8,
+      "swept": false
+    }
+  },
+  "p0_best_avg_csr": 0.325,
+  "variants": {
+    "P1_lam1": {
+      "per_pair": {
+        "mug": {
+          "csr": 0.125,
+          "n_seeds": 8
+        },
+        "wineglass": {
+          "csr": 0.75,
+          "n_seeds": 8
+        },
+        "flashlight": {
+          "csr": 0.125,
+          "n_seeds": 8
+        },
+        "trigger_sprayer": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "lotion_pump": {
+          "csr": 0.125,
+          "n_seeds": 8
+        }
+      },
+      "avg_csr": 0.225
+    },
+    "P1_lam2": {
+      "per_pair": {
+        "mug": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "wineglass": {
+          "csr": 0.625,
+          "n_seeds": 8
+        },
+        "flashlight": {
+          "csr": 0.125,
+          "n_seeds": 8
+        },
+        "trigger_sprayer": {
+          "csr": 0.5,
+          "n_seeds": 8
+        },
+        "lotion_pump": {
+          "csr": 0.25,
+          "n_seeds": 8
+        }
+      },
+      "avg_csr": 0.3
+    },
+    "P2_lam1": {
+      "per_pair": {
+        "mug": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "wineglass": {
+          "csr": 0.375,
+          "n_seeds": 8
+        },
+        "flashlight": {
+          "csr": 0.125,
+          "n_seeds": 8
+        },
+        "trigger_sprayer": {
+          "csr": 0.25,
+          "n_seeds": 8
+        },
+        "lotion_pump": {
+          "csr": 0.25,
+          "n_seeds": 8
+        }
+      },
+      "avg_csr": 0.2
+    },
+    "P2_lam2": {
+      "per_pair": {
+        "mug": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "wineglass": {
+          "csr": 0.75,
+          "n_seeds": 8
+        },
+        "flashlight": {
+          "csr": 0.25,
+          "n_seeds": 8
+        },
+        "trigger_sprayer": {
+          "csr": 0.25,
+          "n_seeds": 8
+        },
+        "lotion_pump": {
+          "csr": 0.125,
+          "n_seeds": 8
+        }
+      },
+      "avg_csr": 0.275
+    },
+    "P3_lam1": {
+      "per_pair": {
+        "mug": {
+          "csr": 0.125,
+          "n_seeds": 8
+        },
+        "wineglass": {
+          "csr": 0.375,
+          "n_seeds": 8
+        },
+        "flashlight": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "trigger_sprayer": {
+          "csr": 0.125,
+          "n_seeds": 8
+        },
+        "lotion_pump": {
+          "csr": 0.125,
+          "n_seeds": 8
+        }
+      },
+      "avg_csr": 0.15
+    },
+    "P3_lam2": {
+      "per_pair": {
+        "mug": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "wineglass": {
+          "csr": 0.625,
+          "n_seeds": 8
+        },
+        "flashlight": {
+          "csr": 0.25,
+          "n_seeds": 8
+        },
+        "trigger_sprayer": {
+          "csr": 0.0,
+          "n_seeds": 8
+        },
+        "lotion_pump": {
+          "csr": 0.25,
+          "n_seeds": 8
+        }
+      },
+      "avg_csr": 0.225
+    }
+  },
+  "candidates_vs_p0": {
+    "P1_lam1": {
+      "avg_csr": 0.225,
+      "delta_vs_p0_best": -0.1,
+      "meets_criterion": false
+    },
+    "P1_lam2": {
+      "avg_csr": 0.3,
+      "delta_vs_p0_best": -0.025000000000000022,
+      "meets_criterion": true
+    },
+    "P2_lam1": {
+      "avg_csr": 0.2,
+      "delta_vs_p0_best": -0.125,
+      "meets_criterion": false
+    },
+    "P2_lam2": {
+      "avg_csr": 0.275,
+      "delta_vs_p0_best": -0.04999999999999999,
+      "meets_criterion": true
+    },
+    "P3_lam1": {
+      "avg_csr": 0.15,
+      "delta_vs_p0_best": -0.17500000000000002,
+      "meets_criterion": false
+    },
+    "P3_lam2": {
+      "avg_csr": 0.225,
+      "delta_vs_p0_best": -0.1,
+      "meets_criterion": false
+    }
+  },
+  "adopted": "P1_lam2",
+  "miss_rate_pilot": {
+    "rate": 0.3806428313470567,
+    "n_zero_penalty": 2769,
+    "n_zero_penalty_violated": 1054
+  },
+  "miss_rate_round2_baseline": 0.441
+}

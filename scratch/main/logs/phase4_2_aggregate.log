@@ -1,0 +1,62 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+
+=== mug ===
+  GT               CSR=0.500  SimSuccess=0.500  AvoidRate=0.667  FCR=0.128
+  Base(A)          CSR=0.000  SimSuccess=0.547  AvoidRate=0.156  FCR=0.450
+  Base(C)          CSR=0.000  SimSuccess=0.609  AvoidRate=0.078  FCR=0.538
+  BoN-C(pred)      CSR=0.000  SimSuccess=0.750  AvoidRate=0.000  FCR=0.151
+  BoN-C(oracle)    CSR=0.000  SimSuccess=0.500  AvoidRate=0.000  FCR=0.184
+  BoN-A(pred)      CSR=0.000  SimSuccess=0.250  AvoidRate=0.500  FCR=0.260
+  BoN-A(oracle)    CSR=0.000  SimSuccess=0.000  AvoidRate=0.500  FCR=0.050
+  SMC-A(pred)      CSR=0.250  SimSuccess=0.500  AvoidRate=0.500  FCR=0.327
+  SMC-A(oracle)    CSR=0.000  SimSuccess=0.250  AvoidRate=0.000  FCR=0.412
+
+=== wineglass ===
+  GT               CSR=0.667  SimSuccess=0.889  AvoidRate=0.667  FCR=0.290
+  Base(A)          CSR=0.062  SimSuccess=0.516  AvoidRate=0.375  FCR=0.496
+  Base(C)          CSR=0.062  SimSuccess=0.609  AvoidRate=0.312  FCR=0.644
+  BoN-C(pred)      CSR=0.250  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  BoN-C(oracle)    CSR=0.250  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  BoN-A(pred)      CSR=0.500  SimSuccess=0.750  AvoidRate=0.750  FCR=0.042
+  BoN-A(oracle)    CSR=0.500  SimSuccess=0.750  AvoidRate=0.750  FCR=0.042
+  SMC-A(pred)      CSR=0.250  SimSuccess=0.750  AvoidRate=0.750  FCR=0.250
+  SMC-A(oracle)    CSR=0.000  SimSuccess=0.000  AvoidRate=0.500  FCR=0.482
+
+=== flashlight ===
+  GT               CSR=0.625  SimSuccess=0.875  AvoidRate=0.750  FCR=0.009
+  Base(A)          CSR=0.094  SimSuccess=0.188  AvoidRate=0.828  FCR=0.152
+  Base(C)          CSR=0.031  SimSuccess=0.109  AvoidRate=0.484  FCR=0.528
+  BoN-C(pred)      CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000
+  BoN-C(oracle)    CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000
+  BoN-A(pred)      CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000
+  BoN-A(oracle)    CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000
+  SMC-A(pred)      CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000
+  SMC-A(oracle)    CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000
+
+=== trigger_sprayer ===
+  GT               CSR=0.571  SimSuccess=0.800  AvoidRate=0.752  FCR=0.016
+  Base(A)          CSR=0.328  SimSuccess=0.641  AvoidRate=0.469  FCR=0.046
+  Base(C)          CSR=0.062  SimSuccess=0.594  AvoidRate=0.188  FCR=0.084
+  BoN-C(pred)      CSR=1.000  SimSuccess=1.000  AvoidRate=1.000  FCR=0.000
+  BoN-C(oracle)    CSR=1.000  SimSuccess=1.000  AvoidRate=1.000  FCR=0.000
+  BoN-A(pred)      CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  BoN-A(oracle)    CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  SMC-A(pred)      CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  SMC-A(oracle)    CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+
+=== lotion_pump ===
+  GT               CSR=0.705  SimSuccess=0.934  AvoidRate=0.738  FCR=0.036
+  Base(A)          CSR=0.078  SimSuccess=0.516  AvoidRate=0.328  FCR=0.200
+  Base(C)          CSR=0.000  SimSuccess=0.406  AvoidRate=0.172  FCR=0.362
+  BoN-C(pred)      CSR=0.000  SimSuccess=0.250  AvoidRate=0.250  FCR=0.004
+  BoN-C(oracle)    CSR=0.000  SimSuccess=0.250  AvoidRate=0.250  FCR=0.004
+  BoN-A(pred)      CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  BoN-A(oracle)    CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000
+  SMC-A(pred)      CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000
+  SMC-A(oracle)    CSR=0.000  SimSuccess=0.000  AvoidRate=0.750  FCR=0.000
+
+saved -> /workspace/dexter/scratch/main/main_table.json

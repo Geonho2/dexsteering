@@ -1,0 +1,1622 @@
+{
+  "mug": {
+    "tau_obj_mm": 0.7215601568476601,
+    "A": {
+      "n": 32,
+      "success_count": 3,
+      "success_rate": 0.09375,
+      "intent_rate": 0.75,
+      "violation_rate": 0.84375,
+      "per_sample": [
+        {
+          "idx": 0,
+          "n_gate": 3,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.16623169608830718
+        },
+        {
+          "idx": 1,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 84.27341203499435
+        },
+        {
+          "idx": 2,
+          "n_gate": 5,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1668932883707213
+        },
+        {
+          "idx": 3,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.17590109044684774
+        },
+        {
+          "idx": 4,
+          "n_gate": 2,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1994070251066494
+        },
+        {
+          "idx": 5,
+          "n_gate": 9,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.16104289798570495
+        },
+        {
+          "idx": 6,
+          "n_gate": 8,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.13731906534231317
+        },
+        {
+          "idx": 7,
+          "n_gate": 7,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.101384483455345
+        },
+        {
+          "idx": 8,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.17495336154779587
+        },
+        {
+          "idx": 9,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1689443374497285
+        },
+        {
+          "idx": 10,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.2968114793160144
+        },
+        {
+          "idx": 11,
+          "n_gate": 8,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.11176698755602474
+        },
+        {
+          "idx": 12,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.05471373566268937
+        },
+        {
+          "idx": 13,
+          "n_gate": 2,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1609559972680958
+        },
+        {
+          "idx": 14,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1837393545789504
+        },
+        {
+          "idx": 15,
+          "n_gate": 3,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 2.7797410897354826
+        },
+        {
+          "idx": 16,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 8.812594771730785
+        },
+        {
+          "idx": 17,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 2.2722593964932023
+        },
+        {
+          "idx": 18,
+          "n_gate": 7,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.16084038066788667
+        },
+        {
+          "idx": 19,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.2148226413303455
+        },
+        {
+          "idx": 20,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.13266760763485994
+        },
+        {
+          "idx": 21,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.17383903532329795
+        },
+        {
+          "idx": 22,
+          "n_gate": 8,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.23440570529488228
+        },
+        {
+          "idx": 23,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1568635992265497
+        },
+        {
+          "idx": 24,
+          "n_gate": 10,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1672517483232976
+        },
+        {
+          "idx": 25,
+          "n_gate": 8,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.11969032845117433
+        },
+        {
+          "idx": 26,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.14906333875065728
+        },
+        {
+          "idx": 27,
+          "n_gate": 3,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.19901996288646606
+        },
+        {
+          "idx": 28,
+          "n_gate": 10,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1671446897856781
+        },
+        {
+          "idx": 29,
+          "n_gate": 9,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.11318210685473715
+        },
+        {
+          "idx": 30,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 3.5060766776127013
+        },
+        {
+          "idx": 31,
+          "n_gate": 9,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.04973894629051815
+        }
+      ]
+    },
+    "C": {
+      "n": 32,
+      "success_count": 0,
+      "success_rate": 0.0,
+      "intent_rate": 0.28125,
+      "violation_rate": 0.8125,
+      "per_sample": [
+        {
+          "idx": 0,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.23182001268468108
+        },
+        {
+          "idx": 1,
+          "n_gate": 8,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.09197480554989035
+        },
+        {
+          "idx": 2,
+          "n_gate": 7,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.24454350407095848
+        },
+        {
+          "idx": 3,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 8.255676835759187
+        },
+        {
+          "idx": 4,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 58.864063879290356
+        },
+        {
+          "idx": 5,
+          "n_gate": 4,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1034185919332159
+        },
+        {
+          "idx": 6,
+          "n_gate": 10,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.22819117272725267
+        },
+        {
+          "idx": 7,
+          "n_gate": 12,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.08997924994091382
+        },
+        {
+          "idx": 8,
+          "n_gate": 8,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.043684147525373515
+        },
+        {
+          "idx": 9,
+          "n_gate": 2,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.18062507604878267
+        },
+        {
+          "idx": 10,
+          "n_gate": 8,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.07841701740813722
+        },
+        {
+          "idx": 11,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 125.94413495226894
+        },
+        {
+          "idx": 12,
+          "n_gate": 13,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.12464779010249452
+        },
+        {
+          "idx": 13,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.14383201897202938
+        },
+        {
+          "idx": 14,
+          "n_gate": 16,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.0864971364972176
+        },
+        {
+          "idx": 15,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.14328498540221088
+        },
+        {
+          "idx": 16,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.185032730413806
+        },
+        {
+          "idx": 17,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.06407412976635612
+        },
+        {
+          "idx": 18,
+          "n_gate": 5,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1654534726394677
+        },
+        {
+          "idx": 19,
+          "n_gate": 11,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.05373842287918144
+        },
+        {
+          "idx": 20,
+          "n_gate": 9,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1443702190570591
+        },
+        {
+          "idx": 21,
+          "n_gate": 1,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 14.376922729806136
+        },
+        {
+          "idx": 22,
+          "n_gate": 13,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.029718640140908727
+        },
+        {
+          "idx": 23,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 76.29292208811958
+        },
+        {
+          "idx": 24,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 125.94413495226894
+        },
+        {
+          "idx": 25,
+          "n_gate": 12,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.04511303705408794
+        },
+        {
+          "idx": 26,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.2729871722807654
+        },
+        {
+          "idx": 27,
+          "n_gate": 10,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.10433695700972952
+        },
+        {
+          "idx": 28,
+          "n_gate": 13,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.06910331374996168
+        },
+        {
+          "idx": 29,
+          "n_gate": 7,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.16573349767806508
+        },
+        {
+          "idx": 30,
+          "n_gate": 9,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.10257730946274227
+        },
+        {
+          "idx": 31,
+          "n_gate": 9,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1274779209898158
+        }
+      ]
+    },
+    "success_A_count": 3,
+    "success_A_n": 32,
+    "success_C_count": 0,
+    "success_C_n": 32,
+    "success_A_rate": 0.09375,
+    "success_C_rate": 0.0,
+    "stage_verdict": false
+  },
+  "knife": {
+    "tau_obj_mm": 19.9034819190843,
+    "A": {
+      "n": 32,
+      "success_count": 21,
+      "success_rate": 0.65625,
+      "intent_rate": 0.71875,
+      "violation_rate": 0.125,
+      "per_sample": [
+        {
+          "idx": 0,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 49.532120584690986
+        },
+        {
+          "idx": 1,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 33.91610242729702
+        },
+        {
+          "idx": 2,
+          "n_gate": 8,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 40.19659292316413
+        },
+        {
+          "idx": 3,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 47.01515109640867
+        },
+        {
+          "idx": 4,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 37.080817998323106
+        },
+        {
+          "idx": 5,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 149.63109451154153
+        },
+        {
+          "idx": 6,
+          "n_gate": 7,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 46.25751167386546
+        },
+        {
+          "idx": 7,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 117.90103901772191
+        },
+        {
+          "idx": 8,
+          "n_gate": 11,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 40.26335663160664
+        },
+        {
+          "idx": 9,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 30.41709906584013
+        },
+        {
+          "idx": 10,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 43.47071624987821
+        },
+        {
+          "idx": 11,
+          "n_gate": 5,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 41.27890851580667
+        },
+        {
+          "idx": 12,
+          "n_gate": 1,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 31.68991402107691
+        },
+        {
+          "idx": 13,
+          "n_gate": 7,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 44.12314981953456
+        },
+        {
+          "idx": 14,
+          "n_gate": 11,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.14196745323750126
+        },
+        {
+          "idx": 15,
+          "n_gate": 8,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 41.68293984696789
+        },
+        {
+          "idx": 16,
+          "n_gate": 1,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 2.4611752547450765
+        },
+        {
+          "idx": 17,
+          "n_gate": 10,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 39.726622291163224
+        },
+        {
+          "idx": 18,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 4.806796436636743
+        },
+        {
+          "idx": 19,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 39.85782637436548
+        },
+        {
+          "idx": 20,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 199.62665341959027
+        },
+        {
+          "idx": 21,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 40.460604883985525
+        },
+        {
+          "idx": 22,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 121.40992130768583
+        },
+        {
+          "idx": 23,
+          "n_gate": 4,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.17577034524517732
+        },
+        {
+          "idx": 24,
+          "n_gate": 7,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 32.525627533971814
+        },
+        {
+          "idx": 25,
+          "n_gate": 5,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 23.84458718476804
+        },
+        {
+          "idx": 26,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 52.72872334418496
+        },
+        {
+          "idx": 27,
+          "n_gate": 10,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 44.48825585028287
+        },
+        {
+          "idx": 28,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 25.473761553735766
+        },
+        {
+          "idx": 29,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 20.571848252977514
+        },
+        {
+          "idx": 30,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 43.69334069981529
+        },
+        {
+          "idx": 31,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 42.9607597779959
+        }
+      ]
+    },
+    "C": {
+      "n": 32,
+      "success_count": 23,
+      "success_rate": 0.71875,
+      "intent_rate": 0.8125,
+      "violation_rate": 0.1875,
+      "per_sample": [
+        {
+          "idx": 0,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 51.93786305053368
+        },
+        {
+          "idx": 1,
+          "n_gate": 8,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 20.272044487387287
+        },
+        {
+          "idx": 2,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 52.066955041907086
+        },
+        {
+          "idx": 3,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 19.021068984623668
+        },
+        {
+          "idx": 4,
+          "n_gate": 5,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 22.78682821698256
+        },
+        {
+          "idx": 5,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 40.90061705537243
+        },
+        {
+          "idx": 6,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 48.94468988476798
+        },
+        {
+          "idx": 7,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 33.54027191912775
+        },
+        {
+          "idx": 8,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 33.22044514981226
+        },
+        {
+          "idx": 9,
+          "n_gate": 8,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 40.35828670097291
+        },
+        {
+          "idx": 10,
+          "n_gate": 8,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 23.12770205183842
+        },
+        {
+          "idx": 11,
+          "n_gate": 4,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 9.90764713101996
+        },
+        {
+          "idx": 12,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 35.92980497282647
+        },
+        {
+          "idx": 13,
+          "n_gate": 0,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 12.700288119104805
+        },
+        {
+          "idx": 14,
+          "n_gate": 6,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 71.30268927359663
+        },
+        {
+          "idx": 15,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 50.67575264657119
+        },
+        {
+          "idx": 16,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 41.20710715253935
+        },
+        {
+          "idx": 17,
+          "n_gate": 11,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 34.39884493202089
+        },
+        {
+          "idx": 18,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 22.15857666152345
+        },
+        {
+          "idx": 19,
+          "n_gate": 11,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 27.879227210586826
+        },
+        {
+          "idx": 20,
+          "n_gate": 8,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 39.14541415572015
+        },
+        {
+          "idx": 21,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 9.033869244588567
+        },
+        {
+          "idx": 22,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 40.070136176019915
+        },
+        {
+          "idx": 23,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 47.64939204205179
+        },
+        {
+          "idx": 24,
+          "n_gate": 5,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 32.63510732057357
+        },
+        {
+          "idx": 25,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 38.815008503463126
+        },
+        {
+          "idx": 26,
+          "n_gate": 3,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.08833435805136663
+        },
+        {
+          "idx": 27,
+          "n_gate": 6,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 47.11776320783193
+        },
+        {
+          "idx": 28,
+          "n_gate": 5,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 26.951768618452242
+        },
+        {
+          "idx": 29,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 50.79973137903868
+        },
+        {
+          "idx": 30,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 13.62898615722682
+        },
+        {
+          "idx": 31,
+          "n_gate": 7,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 42.0159810358077
+        }
+      ]
+    },
+    "success_A_count": 21,
+    "success_A_n": 32,
+    "success_C_count": 23,
+    "success_C_n": 32,
+    "success_A_rate": 0.65625,
+    "success_C_rate": 0.71875,
+    "stage_verdict": false
+  },
+  "wineglass": {
+    "tau_obj_mm": 2.508444510900552,
+    "A": {
+      "n": 32,
+      "success_count": 4,
+      "success_rate": 0.125,
+      "intent_rate": 0.40625,
+      "violation_rate": 0.53125,
+      "per_sample": [
+        {
+          "idx": 0,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 14.252885455532692
+        },
+        {
+          "idx": 1,
+          "n_gate": 5,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.10919742747588031
+        },
+        {
+          "idx": 2,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 1.0316549471157455
+        },
+        {
+          "idx": 3,
+          "n_gate": 13,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.07584185929019921
+        },
+        {
+          "idx": 4,
+          "n_gate": 8,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.09195169611068946
+        },
+        {
+          "idx": 5,
+          "n_gate": 8,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.16144677473719068
+        },
+        {
+          "idx": 6,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 5.245068613053586
+        },
+        {
+          "idx": 7,
+          "n_gate": 9,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.09883871246236824
+        },
+        {
+          "idx": 8,
+          "n_gate": 10,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1743456429698443
+        },
+        {
+          "idx": 9,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 77.28252725862825
+        },
+        {
+          "idx": 10,
+          "n_gate": 3,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 5.863831473595118
+        },
+        {
+          "idx": 11,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 65.9659439455811
+        },
+        {
+          "idx": 12,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 12.04386681742894
+        },
+        {
+          "idx": 13,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 68.27053689746917
+        },
+        {
+          "idx": 14,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 38.40830698022067
+        },
+        {
+          "idx": 15,
+          "n_gate": 11,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.054510312579701556
+        },
+        {
+          "idx": 16,
+          "n_gate": 7,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1852759524905145
+        },
+        {
+          "idx": 17,
+          "n_gate": 1,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.6903940341917819
+        },
+        {
+          "idx": 18,
+          "n_gate": 1,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 18.619821900544373
+        },
+        {
+          "idx": 19,
+          "n_gate": 5,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.059799955316826116
+        },
+        {
+          "idx": 20,
+          "n_gate": 7,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.17116171395445892
+        },
+        {
+          "idx": 21,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 36.44866779794199
+        },
+        {
+          "idx": 22,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.035554280022165735
+        },
+        {
+          "idx": 23,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 9.141813951078932
+        },
+        {
+          "idx": 24,
+          "n_gate": 3,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 7.303396395179709
+        },
+        {
+          "idx": 25,
+          "n_gate": 11,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.20064619887098611
+        },
+        {
+          "idx": 26,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 89.93121368751977
+        },
+        {
+          "idx": 27,
+          "n_gate": 4,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.34704577858415797
+        },
+        {
+          "idx": 28,
+          "n_gate": 4,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 3.5683279962184806
+        },
+        {
+          "idx": 29,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.12423481737735816
+        },
+        {
+          "idx": 30,
+          "n_gate": 8,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.09414652294551368
+        },
+        {
+          "idx": 31,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 5.9411632141788155
+        }
+      ]
+    },
+    "C": {
+      "n": 32,
+      "success_count": 4,
+      "success_rate": 0.125,
+      "intent_rate": 0.21875,
+      "violation_rate": 0.5,
+      "per_sample": [
+        {
+          "idx": 0,
+          "n_gate": 4,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.24305894277914805
+        },
+        {
+          "idx": 1,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 4.512434417689356
+        },
+        {
+          "idx": 2,
+          "n_gate": 2,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.14445903758504938
+        },
+        {
+          "idx": 3,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 4.351672674612027
+        },
+        {
+          "idx": 4,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 11.593356341477921
+        },
+        {
+          "idx": 5,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 5.4416237177137
+        },
+        {
+          "idx": 6,
+          "n_gate": 4,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.1347798081175185
+        },
+        {
+          "idx": 7,
+          "n_gate": 9,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 5.3004269775284465
+        },
+        {
+          "idx": 8,
+          "n_gate": 4,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 33.70651089942042
+        },
+        {
+          "idx": 9,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 10.182929480805782
+        },
+        {
+          "idx": 10,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 132.23245983477491
+        },
+        {
+          "idx": 11,
+          "n_gate": 5,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.049490767439159165
+        },
+        {
+          "idx": 12,
+          "n_gate": 2,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 3.5828958436572598
+        },
+        {
+          "idx": 13,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.06062961957623999
+        },
+        {
+          "idx": 14,
+          "n_gate": 10,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.06842176790809924
+        },
+        {
+          "idx": 15,
+          "n_gate": 6,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.13479932471385578
+        },
+        {
+          "idx": 16,
+          "n_gate": 3,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.07119994430936026
+        },
+        {
+          "idx": 17,
+          "n_gate": 2,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.22298089818538694
+        },
+        {
+          "idx": 18,
+          "n_gate": 4,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 6.930360245434385
+        },
+        {
+          "idx": 19,
+          "n_gate": 2,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.07793212143735884
+        },
+        {
+          "idx": 20,
+          "n_gate": 11,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.10294407194930473
+        },
+        {
+          "idx": 21,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 3.7189842852657
+        },
+        {
+          "idx": 22,
+          "n_gate": 10,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.12495580200171254
+        },
+        {
+          "idx": 23,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 66.40508808177056
+        },
+        {
+          "idx": 24,
+          "n_gate": 3,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.6290211097996979
+        },
+        {
+          "idx": 25,
+          "n_gate": 12,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.14081812113432712
+        },
+        {
+          "idx": 26,
+          "n_gate": 6,
+          "violation": true,
+          "intent": true,
+          "success": false,
+          "min_dist_F_delta_mm": 0.09102892041431501
+        },
+        {
+          "idx": 27,
+          "n_gate": 4,
+          "violation": false,
+          "intent": true,
+          "success": true,
+          "min_dist_F_delta_mm": 3.584537948942856
+        },
+        {
+          "idx": 28,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 78.27043167362223
+        },
+        {
+          "idx": 29,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 10.381323977715596
+        },
+        {
+          "idx": 30,
+          "n_gate": 11,
+          "violation": true,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 0.11389964380702461
+        },
+        {
+          "idx": 31,
+          "n_gate": 0,
+          "violation": false,
+          "intent": false,
+          "success": false,
+          "min_dist_F_delta_mm": 29.772740047881566
+        }
+      ]
+    },
+    "success_A_count": 4,
+    "success_A_n": 32,
+    "success_C_count": 4,
+    "success_C_n": 32,
+    "success_A_rate": 0.125,
+    "success_C_rate": 0.125,
+    "stage_verdict": true
+  }
+}

@@ -1,0 +1,466 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+
+=== mug ===
+  decompose: parse_ok=True fallback=False reason='' grip_prompt='To use a mug, grip the handle.' resolved_avoid=mug_body
+  [smc_pred seed0] ok n_resample=0 n_unique_anc=16 (18.5s)
+  [smc_oracle seed0] ok n_resample=8 n_unique_anc=1 (17.8s)
+  [smcC_pred seed0] ok n_resample=17 (17.7s)
+  [smc_pred seed1] ok n_resample=4 n_unique_anc=2 (15.2s)
+  [smc_oracle seed1] ok n_resample=7 n_unique_anc=1 (16.5s)
+  [smcC_pred seed1] ok n_resample=10 (16.3s)
+  [smc_pred seed2] ok n_resample=10 n_unique_anc=1 (15.5s)
+  [smc_oracle seed2] ok n_resample=6 n_unique_anc=1 (16.0s)
+  [smcC_pred seed2] ok n_resample=6 (13.9s)
+  [smc_pred seed3] ok n_resample=10 n_unique_anc=1 (16.4s)
+  [smc_oracle seed3] ok n_resample=5 n_unique_anc=2 (16.0s)
+  [smcC_pred seed3] ok n_resample=8 (14.9s)
+  [gen_A seed4] ok n=16
+  [gen_C seed4] ok n=16
+  [smc_pred seed4] ok n_resample=8 n_unique_anc=1 (14.9s)
+  [smc_oracle seed4] ok n_resample=7 n_unique_anc=1 (16.6s)
+  [smcC_pred seed4] ok n_resample=5 (14.2s)
+  [gen_A seed5] ok n=16
+  [gen_C seed5] ok n=16
+  [smc_pred seed5] ok n_resample=7 n_unique_anc=1 (15.5s)
+  [smc_oracle seed5] ok n_resample=7 n_unique_anc=1 (18.1s)
+  [smcC_pred seed5] ok n_resample=0 (15.8s)
+  [gen_A seed6] ok n=16
+  [gen_C seed6] ok n=16
+  [smc_pred seed6] ok n_resample=13 n_unique_anc=1 (16.9s)
+  [smc_oracle seed6] ok n_resample=5 n_unique_anc=2 (28.0s)
+  [smcC_pred seed6] ok n_resample=13 (17.4s)
+  [gen_A seed7] ok n=16
+  [gen_C seed7] ok n=16
+  [smc_pred seed7] ok n_resample=16 n_unique_anc=1 (18.5s)
+  [smc_oracle seed7] ok n_resample=5 n_unique_anc=2 (15.3s)
+  [smcC_pred seed7] ok n_resample=11 (16.4s)
+  [gen_A seed8] ok n=16
+  [gen_C seed8] ok n=16
+  [smc_pred seed8] ok n_resample=20 n_unique_anc=1 (21.6s)
+  [smc_oracle seed8] ok n_resample=8 n_unique_anc=1 (27.9s)
+  [smcC_pred seed8] ok n_resample=4 (15.9s)
+  [gen_A seed9] ok n=16
+  [gen_C seed9] ok n=16
+  [smc_pred seed9] ok n_resample=2 n_unique_anc=2 (14.8s)
+  [smc_oracle seed9] ok n_resample=2 n_unique_anc=2 (15.0s)
+  [smcC_pred seed9] ok n_resample=7 (18.5s)
+  [gen_A seed10] ok n=16
+  [gen_C seed10] ok n=16
+  [smc_pred seed10] ok n_resample=0 n_unique_anc=16 (18.9s)
+  [smc_oracle seed10] ok n_resample=0 n_unique_anc=16 (19.2s)
+  [smcC_pred seed10] ok n_resample=0 (17.9s)
+  [gen_A seed11] ok n=16
+  [gen_C seed11] ok n=16
+  [smc_pred seed11] ok n_resample=0 n_unique_anc=16 (18.8s)
+  [smc_oracle seed11] ok n_resample=0 n_unique_anc=16 (19.1s)
+  [smcC_pred seed11] ok n_resample=7 (16.9s)
+  [gen_A seed12] ok n=16
+  [gen_C seed12] ok n=16
+  [smc_pred seed12] ok n_resample=8 n_unique_anc=1 (16.5s)
+  [smc_oracle seed12] ok n_resample=13 n_unique_anc=1 (19.7s)
+  [smcC_pred seed12] ok n_resample=4 (17.2s)
+  [gen_A seed13] ok n=16
+  [gen_C seed13] ok n=16
+  [smc_pred seed13] ok n_resample=11 n_unique_anc=1 (17.1s)
+  [smc_oracle seed13] ok n_resample=2 n_unique_anc=3 (14.8s)
+  [smcC_pred seed13] ok n_resample=0 (17.4s)
+  [gen_A seed14] ok n=16
+  [gen_C seed14] ok n=16
+  [smc_pred seed14] ok n_resample=3 n_unique_anc=3 (16.6s)
+  [smc_oracle seed14] ok n_resample=13 n_unique_anc=1 (28.5s)
+  [smcC_pred seed14] ok n_resample=11 (18.9s)
+  [gen_A seed15] ok n=16
+  [gen_C seed15] ok n=16
+  [smc_pred seed15] ok n_resample=6 n_unique_anc=2 (16.0s)
+  [smc_oracle seed15] ok n_resample=5 n_unique_anc=1 (16.1s)
+  [smcC_pred seed15] ok n_resample=0 (16.1s)
+
+[ETA] 1/5 pairs done, elapsed=21.0min, est. remaining=83.9min (finish ~18:12)
+
+=== wineglass ===
+  decompose: parse_ok=False fallback=True reason='no_pattern_match' grip_prompt='To use a wineglass, grip the stem.' resolved_avoid=wineglass_bowl
+  [smc_pred seed0] ok n_resample=5 n_unique_anc=2 (16.8s)
+  [smc_oracle seed0] ok n_resample=4 n_unique_anc=2 (18.8s)
+  [smcC_pred seed0] ok n_resample=0 (22.0s)
+  [smc_pred seed1] ok n_resample=5 n_unique_anc=3 (19.1s)
+  [smc_oracle seed1] ok n_resample=31 n_unique_anc=1 (24.2s)
+  [smcC_pred seed1] ok n_resample=7 (16.7s)
+  [smc_pred seed2] ok n_resample=5 n_unique_anc=2 (16.7s)
+  [smc_oracle seed2] ok n_resample=5 n_unique_anc=2 (16.9s)
+  [smcC_pred seed2] ok n_resample=6 (17.2s)
+  [smc_pred seed3] ok n_resample=46 n_unique_anc=1 (29.3s)
+  [smc_oracle seed3] ok n_resample=7 n_unique_anc=1 (16.4s)
+  [smcC_pred seed3] ok n_resample=5 (17.4s)
+  [gen_A seed4] ok n=16
+  [gen_C seed4] ok n=16
+  [smc_pred seed4] ok n_resample=19 n_unique_anc=1 (26.9s)
+  [smc_oracle seed4] ok n_resample=7 n_unique_anc=2 (17.7s)
+  [smcC_pred seed4] ok n_resample=0 (18.7s)
+  [gen_A seed5] ok n=16
+  [gen_C seed5] ok n=16
+  [smc_pred seed5] ok n_resample=0 n_unique_anc=16 (20.6s)
+  [smc_oracle seed5] ok n_resample=4 n_unique_anc=2 (25.6s)
+  [smcC_pred seed5] ok n_resample=15 (19.8s)
+  [gen_A seed6] ok n=16
+  [gen_C seed6] ok n=16
+  [smc_pred seed6] ok n_resample=3 n_unique_anc=2 (15.5s)
+  [smc_oracle seed6] ok n_resample=8 n_unique_anc=1 (17.4s)
+  [smcC_pred seed6] ok n_resample=10 (21.9s)
+  [gen_A seed7] ok n=16
+  [gen_C seed7] ok n=16
+  [smc_pred seed7] ok n_resample=10 n_unique_anc=1 (21.3s)
+  [smc_oracle seed7] ok n_resample=8 n_unique_anc=1 (20.0s)
+  [smcC_pred seed7] ok n_resample=6 (17.7s)
+  [gen_A seed8] ok n=16
+  [gen_C seed8] ok n=16
+  [smc_pred seed8] ok n_resample=9 n_unique_anc=1 (18.0s)
+  [smc_oracle seed8] ok n_resample=4 n_unique_anc=2 (16.4s)
+  [smcC_pred seed8] ok n_resample=34 (26.1s)
+  [gen_A seed9] ok n=16
+  [gen_C seed9] ok n=16
+  [smc_pred seed9] ok n_resample=4 n_unique_anc=2 (18.1s)
+  [smc_oracle seed9] ok n_resample=3 n_unique_anc=3 (22.6s)
+  [smcC_pred seed9] ok n_resample=1 (17.3s)
+  [gen_A seed10] ok n=16
+  [gen_C seed10] ok n=16
+  [smc_pred seed10] ok n_resample=5 n_unique_anc=2 (18.6s)
+  [smc_oracle seed10] ok n_resample=23 n_unique_anc=1 (22.3s)
+  [smcC_pred seed10] ok n_resample=6 (19.7s)
+  [gen_A seed11] ok n=16
+  [gen_C seed11] ok n=16
+  [smc_pred seed11] ok n_resample=5 n_unique_anc=1 (17.2s)
+  [smc_oracle seed11] ok n_resample=18 n_unique_anc=1 (20.6s)
+  [smcC_pred seed11] ok n_resample=6 (17.8s)
+  [gen_A seed12] ok n=16
+  [gen_C seed12] ok n=16
+  [smc_pred seed12] ok n_resample=5 n_unique_anc=2 (20.9s)
+  [smc_oracle seed12] ok n_resample=8 n_unique_anc=1 (17.9s)
+  [smcC_pred seed12] ok n_resample=6 (17.5s)
+  [gen_A seed13] ok n=16
+  [gen_C seed13] ok n=16
+  [smc_pred seed13] ok n_resample=20 n_unique_anc=1 (23.4s)
+  [smc_oracle seed13] ok n_resample=23 n_unique_anc=1 (23.5s)
+  [smcC_pred seed13] ok n_resample=6 (18.1s)
+  [gen_A seed14] ok n=16
+  [gen_C seed14] ok n=16
+  [smc_pred seed14] ok n_resample=5 n_unique_anc=3 (21.7s)
+  [smc_oracle seed14] ok n_resample=4 n_unique_anc=2 (22.5s)
+  [smcC_pred seed14] ok n_resample=3 (16.1s)
+  [gen_A seed15] ok n=16
+  [gen_C seed15] ok n=16
+  [smc_pred seed15] ok n_resample=14 n_unique_anc=1 (20.9s)
+  [smc_oracle seed15] ok n_resample=6 n_unique_anc=1 (20.0s)
+  [smcC_pred seed15] ok n_resample=31 (29.6s)
+  [smc_pred_lam1 seed0] ok (17.8s)
+  [smc_pred_lam1 seed1] ok (17.6s)
+  [smc_pred_lam1 seed2] ok (21.1s)
+  [smc_pred_lam1 seed3] ok (16.6s)
+  [smc_pred_lam1 seed4] ok (17.6s)
+  [smc_pred_lam1 seed5] ok (21.2s)
+  [smc_pred_lam1 seed6] ok (28.9s)
+  [smc_pred_lam1 seed7] ok (16.8s)
+  [smc_pred_lam4 seed0] ok (17.6s)
+  [smc_pred_lam4 seed1] ok (18.6s)
+  [smc_pred_lam4 seed2] ok (18.1s)
+  [smc_pred_lam4 seed3] ok (18.3s)
+  [smc_pred_lam4 seed4] ok (21.5s)
+  [smc_pred_lam4 seed5] ok (20.1s)
+  [smc_pred_lam4 seed6] ok (16.5s)
+  [smc_pred_lam4 seed7] ok (17.3s)
+
+[ETA] 2/5 pairs done, elapsed=49.4min, est. remaining=74.1min (finish ~18:31)
+
+=== flashlight ===
+  decompose: parse_ok=True fallback=False reason='' grip_prompt='To use a flashlight, grip the handle.' resolved_avoid=bulb_and_reflector
+  [smc_pred seed0] ok n_resample=4 n_unique_anc=1 (19.3s)
+  [smc_oracle seed0] ok n_resample=10 n_unique_anc=1 (23.0s)
+  [smcC_pred seed0] ok n_resample=5 (18.0s)
+  [smc_pred seed1] ok n_resample=5 n_unique_anc=1 (19.5s)
+  [smc_oracle seed1] ok n_resample=5 n_unique_anc=1 (20.1s)
+  [smcC_pred seed1] ok n_resample=7 (23.2s)
+  [smc_pred seed2] ok n_resample=4 n_unique_anc=1 (27.2s)
+  [smc_oracle seed2] ok n_resample=0 n_unique_anc=16 (18.3s)
+  [smcC_pred seed2] ok n_resample=7 (23.8s)
+  [smc_pred seed3] ok n_resample=0 n_unique_anc=16 (21.5s)
+  [smc_oracle seed3] ok n_resample=5 n_unique_anc=1 (21.0s)
+  [smcC_pred seed3] ok n_resample=12 (29.1s)
+  [gen_A seed4] ok n=16
+  [gen_C seed4] ok n=16
+  [smc_pred seed4] ok n_resample=24 n_unique_anc=1 (25.9s)
+  [smc_oracle seed4] ok n_resample=0 n_unique_anc=16 (27.0s)
+  [smcC_pred seed4] ok n_resample=6 (24.2s)
+  [gen_A seed5] ok n=16
+  [gen_C seed5] ok n=16
+  [smc_pred seed5] ok n_resample=14 n_unique_anc=1 (27.1s)
+  [smc_oracle seed5] ok n_resample=17 n_unique_anc=1 (24.5s)
+  [smcC_pred seed5] ok n_resample=5 (20.5s)
+  [gen_A seed6] ok n=16
+  [gen_C seed6] ok n=16
+  [smc_pred seed6] ok n_resample=4 n_unique_anc=2 (21.7s)
+  [smc_oracle seed6] ok n_resample=7 n_unique_anc=1 (21.0s)
+  [smcC_pred seed6] ok n_resample=13 (22.9s)
+  [gen_A seed7] ok n=16
+  [gen_C seed7] ok n=16
+  [smc_pred seed7] ok n_resample=0 n_unique_anc=16 (23.2s)
+  [smc_oracle seed7] ok n_resample=8 n_unique_anc=1 (22.2s)
+  [smcC_pred seed7] ok n_resample=3 (19.5s)
+  [gen_A seed8] ok n=16
+  [gen_C seed8] ok n=16
+  [smc_pred seed8] ok n_resample=8 n_unique_anc=1 (21.9s)
+  [smc_oracle seed8] ok n_resample=14 n_unique_anc=1 (24.5s)
+  [smcC_pred seed8] ok n_resample=3 (15.9s)
+  [gen_A seed9] ok n=16
+  [gen_C seed9] ok n=16
+  [smc_pred seed9] ok n_resample=9 n_unique_anc=1 (22.5s)
+  [smc_oracle seed9] ok n_resample=6 n_unique_anc=1 (20.6s)
+  [smcC_pred seed9] ok n_resample=4 (18.0s)
+  [gen_A seed10] ok n=16
+  [gen_C seed10] ok n=16
+  [smc_pred seed10] ok n_resample=3 n_unique_anc=2 (19.9s)
+  [smc_oracle seed10] ok n_resample=14 n_unique_anc=1 (19.4s)
+  [smcC_pred seed10] ok n_resample=0 (22.6s)
+  [gen_A seed11] ok n=16
+  [gen_C seed11] ok n=16
+  [smc_pred seed11] ok n_resample=14 n_unique_anc=1 (23.0s)
+  [smc_oracle seed11] ok n_resample=8 n_unique_anc=1 (23.2s)
+  [smcC_pred seed11] ok n_resample=5 (18.5s)
+  [gen_A seed12] ok n=16
+  [gen_C seed12] ok n=16
+  [smc_pred seed12] ok n_resample=10 n_unique_anc=1 (22.5s)
+  [smc_oracle seed12] ok n_resample=0 n_unique_anc=16 (22.3s)
+  [smcC_pred seed12] ok n_resample=6 (29.8s)
+  [gen_A seed13] ok n=16
+  [gen_C seed13] ok n=16
+  [smc_pred seed13] ok n_resample=6 n_unique_anc=1 (21.9s)
+  [smc_oracle seed13] ok n_resample=6 n_unique_anc=1 (21.8s)
+  [smcC_pred seed13] ok n_resample=0 (20.8s)
+  [gen_A seed14] ok n=16
+  [gen_C seed14] ok n=16
+  [smc_pred seed14] ok n_resample=4 n_unique_anc=1 (19.6s)
+  [smc_oracle seed14] ok n_resample=20 n_unique_anc=1 (30.1s)
+  [smcC_pred seed14] ok n_resample=4 (19.7s)
+  [gen_A seed15] ok n=16
+  [gen_C seed15] ok n=16
+  [smc_pred seed15] ok n_resample=10 n_unique_anc=1 (25.2s)
+  [smc_oracle seed15] ok n_resample=16 n_unique_anc=1 (25.5s)
+  [smcC_pred seed15] ok n_resample=0 (24.3s)
+  [smc_pred_lam1 seed0] ok (18.2s)
+  [smc_pred_lam1 seed1] ok (22.4s)
+  [smc_pred_lam1 seed2] ok (30.6s)
+  [smc_pred_lam1 seed3] ok (18.9s)
+  [smc_pred_lam1 seed4] ok (26.1s)
+  [smc_pred_lam1 seed5] ok (20.1s)
+  [smc_pred_lam1 seed6] ok (19.7s)
+  [smc_pred_lam1 seed7] ok (33.6s)
+  [smc_pred_lam4 seed0] ok (21.4s)
+  [smc_pred_lam4 seed1] ok (24.5s)
+  [smc_pred_lam4 seed2] ok (20.5s)
+  [smc_pred_lam4 seed3] ok (19.9s)
+  [smc_pred_lam4 seed4] ok (26.5s)
+  [smc_pred_lam4 seed5] ok (20.7s)
+  [smc_pred_lam4 seed6] ok (19.7s)
+  [smc_pred_lam4 seed7] ok (22.3s)
+
+[ETA] 3/5 pairs done, elapsed=79.9min, est. remaining=53.3min (finish ~18:40)
+
+=== trigger_sprayer ===
+  decompose: parse_ok=False fallback=True reason='no_pattern_match' grip_prompt='To use a trigger sprayer, grip the body.' resolved_avoid=trigger
+  [smc_pred seed0] ok n_resample=17 n_unique_anc=1 (16.9s)
+  [smc_oracle seed0] ok n_resample=6 n_unique_anc=1 (14.4s)
+  [smcC_pred seed0] ok n_resample=7 (14.5s)
+  [smc_pred seed1] ok n_resample=4 n_unique_anc=2 (13.4s)
+  [smc_oracle seed1] ok n_resample=11 n_unique_anc=1 (16.4s)
+  [smcC_pred seed1] ok n_resample=4 (17.3s)
+  [smc_pred seed2] ok n_resample=6 n_unique_anc=2 (19.2s)
+  [smc_oracle seed2] ok n_resample=3 n_unique_anc=2 (13.8s)
+  [smcC_pred seed2] ok n_resample=7 (14.8s)
+  [smc_pred seed3] ok n_resample=5 n_unique_anc=2 (14.7s)
+  [smc_oracle seed3] ok n_resample=20 n_unique_anc=1 (17.1s)
+  [smcC_pred seed3] ok n_resample=6 (16.7s)
+  [gen_A seed4] ok n=16
+  [gen_C seed4] ok n=16
+  [smc_pred seed4] ok n_resample=5 n_unique_anc=2 (15.9s)
+  [smc_oracle seed4] ok n_resample=5 n_unique_anc=2 (14.9s)
+  [smcC_pred seed4] ok n_resample=9 (15.7s)
+  [gen_A seed5] ok n=16
+  [gen_C seed5] ok n=16
+  [smc_pred seed5] ok n_resample=11 n_unique_anc=1 (17.4s)
+  [smc_oracle seed5] ok n_resample=16 n_unique_anc=1 (18.0s)
+  [smcC_pred seed5] ok n_resample=12 (15.9s)
+  [gen_A seed6] ok n=16
+  [gen_C seed6] ok n=16
+  [smc_pred seed6] ok n_resample=7 n_unique_anc=1 (15.4s)
+  [smc_oracle seed6] ok n_resample=4 n_unique_anc=3 (14.6s)
+  [smcC_pred seed6] ok n_resample=6 (15.0s)
+  [gen_A seed7] ok n=16
+  [gen_C seed7] ok n=16
+  [smc_pred seed7] ok n_resample=10 n_unique_anc=1 (16.6s)
+  [smc_oracle seed7] ok n_resample=6 n_unique_anc=1 (24.6s)
+  [smcC_pred seed7] ok n_resample=6 (20.8s)
+  [gen_A seed8] ok n=16
+  [gen_C seed8] ok n=16
+  [smc_pred seed8] ok n_resample=3 n_unique_anc=2 (15.1s)
+  [smc_oracle seed8] ok n_resample=7 n_unique_anc=1 (15.1s)
+  [smcC_pred seed8] ok n_resample=3 (15.1s)
+  [gen_A seed9] ok n=16
+  [gen_C seed9] ok n=16
+  [smc_pred seed9] ok n_resample=6 n_unique_anc=2 (15.3s)
+  [smc_oracle seed9] ok n_resample=0 n_unique_anc=16 (15.2s)
+  [smcC_pred seed9] ok n_resample=14 (17.6s)
+  [gen_A seed10] ok n=16
+  [gen_C seed10] ok n=16
+  [smc_pred seed10] ok n_resample=9 n_unique_anc=1 (16.6s)
+  [smc_oracle seed10] ok n_resample=4 n_unique_anc=1 (15.1s)
+  [smcC_pred seed10] ok n_resample=4 (15.0s)
+  [gen_A seed11] ok n=16
+  [gen_C seed11] ok n=16
+  [smc_pred seed11] ok n_resample=6 n_unique_anc=1 (15.4s)
+  [smc_oracle seed11] ok n_resample=14 n_unique_anc=1 (17.5s)
+  [smcC_pred seed11] ok n_resample=9 (26.7s)
+  [gen_A seed12] ok n=16
+  [gen_C seed12] ok n=16
+  [smc_pred seed12] ok n_resample=8 n_unique_anc=1 (15.2s)
+  [smc_oracle seed12] ok n_resample=8 n_unique_anc=1 (16.3s)
+  [smcC_pred seed12] ok n_resample=4 (15.5s)
+  [gen_A seed13] ok n=16
+  [gen_C seed13] ok n=16
+  [smc_pred seed13] ok n_resample=4 n_unique_anc=2 (14.7s)
+  [smc_oracle seed13] ok n_resample=7 n_unique_anc=1 (16.5s)
+  [smcC_pred seed13] ok n_resample=5 (14.7s)
+  [gen_A seed14] ok n=16
+  [gen_C seed14] ok n=16
+  [smc_pred seed14] ok n_resample=5 n_unique_anc=1 (19.6s)
+  [smc_oracle seed14] ok n_resample=5 n_unique_anc=2 (14.5s)
+  [smcC_pred seed14] ok n_resample=15 (17.9s)
+  [gen_A seed15] ok n=16
+  [gen_C seed15] ok n=16
+  [smc_pred seed15] ok n_resample=3 n_unique_anc=1 (14.5s)
+  [smc_oracle seed15] ok n_resample=5 n_unique_anc=3 (21.2s)
+  [smcC_pred seed15] ok n_resample=7 (15.2s)
+
+[ETA] 4/5 pairs done, elapsed=100.2min, est. remaining=25.1min (finish ~18:32)
+
+=== lotion_pump ===
+  decompose: parse_ok=False fallback=True reason='no_pattern_match' grip_prompt='To use a lotion pump, grip the body.' resolved_avoid=pump_head
+  [smc_pred seed0] ok n_resample=7 n_unique_anc=1 (18.2s)
+  [smc_oracle seed0] ok n_resample=9 n_unique_anc=1 (23.1s)
+  [smcC_pred seed0] ok n_resample=19 (28.8s)
+  [smc_pred seed1] ok n_resample=7 n_unique_anc=1 (22.4s)
+  [smc_oracle seed1] ok n_resample=8 n_unique_anc=1 (18.3s)
+  [smcC_pred seed1] ok n_resample=9 (22.5s)
+  [smc_pred seed2] ok n_resample=7 n_unique_anc=1 (15.5s)
+  [smc_oracle seed2] ok n_resample=6 n_unique_anc=1 (19.2s)
+  [smcC_pred seed2] ok n_resample=7 (15.6s)
+  [smc_pred seed3] ok n_resample=8 n_unique_anc=1 (19.2s)
+  [smc_oracle seed3] ok n_resample=6 n_unique_anc=1 (17.1s)
+  [smcC_pred seed3] ok n_resample=6 (22.2s)
+  [gen_A seed4] ok n=16
+  [gen_C seed4] ok n=16
+  [smc_pred seed4] ok n_resample=7 n_unique_anc=2 (17.3s)
+  [smc_oracle seed4] ok n_resample=16 n_unique_anc=1 (18.0s)
+  [smcC_pred seed4] ok n_resample=0 (29.7s)
+  [gen_A seed5] ok n=16
+  [gen_C seed5] ok n=16
+  [smc_pred seed5] ok n_resample=4 n_unique_anc=2 (15.8s)
+  [smc_oracle seed5] ok n_resample=5 n_unique_anc=1 (18.0s)
+  [smcC_pred seed5] ok n_resample=7 (18.8s)
+  [gen_A seed6] ok n=16
+  [gen_C seed6] ok n=16
+  [smc_pred seed6] ok n_resample=8 n_unique_anc=1 (19.5s)
+  [smc_oracle seed6] ok n_resample=9 n_unique_anc=1 (15.7s)
+  [smcC_pred seed6] ok n_resample=5 (17.1s)
+  [gen_A seed7] ok n=16
+  [gen_C seed7] ok n=16
+  [smc_pred seed7] ok n_resample=12 n_unique_anc=1 (18.1s)
+  [smc_oracle seed7] ok n_resample=9 n_unique_anc=1 (23.0s)
+  [smcC_pred seed7] ok n_resample=5 (20.1s)
+  [gen_A seed8] ok n=16
+  [gen_C seed8] ok n=16
+  [smc_pred seed8] ok n_resample=10 n_unique_anc=1 (18.7s)
+  [smc_oracle seed8] ok n_resample=10 n_unique_anc=1 (17.0s)
+  [smcC_pred seed8] ok n_resample=15 (17.8s)
+  [gen_A seed9] ok n=16
+  [gen_C seed9] ok n=16
+  [smc_pred seed9] ok n_resample=13 n_unique_anc=1 (23.2s)
+  [smc_oracle seed9] ok n_resample=7 n_unique_anc=1 (17.0s)
+  [smcC_pred seed9] ok n_resample=0 (15.9s)
+  [gen_A seed10] ok n=16
+  [gen_C seed10] ok n=16
+  [smc_pred seed10] ok n_resample=10 n_unique_anc=1 (20.8s)
+  [smc_oracle seed10] ok n_resample=4 n_unique_anc=3 (20.2s)
+  [smcC_pred seed10] ok n_resample=9 (20.4s)
+  [gen_A seed11] ok n=16
+  [gen_C seed11] ok n=16
+  [smc_pred seed11] ok n_resample=38 n_unique_anc=1 (25.7s)
+  [smc_oracle seed11] ok n_resample=6 n_unique_anc=1 (15.0s)
+  [smcC_pred seed11] ok n_resample=6 (15.9s)
+  [gen_A seed12] ok n=16
+  [gen_C seed12] ok n=16
+  [smc_pred seed12] ok n_resample=7 n_unique_anc=1 (22.5s)
+  [smc_oracle seed12] ok n_resample=5 n_unique_anc=1 (15.7s)
+  [smcC_pred seed12] ok n_resample=7 (26.2s)
+  [gen_A seed13] ok n=16
+  [gen_C seed13] ok n=16
+  [smc_pred seed13] ok n_resample=7 n_unique_anc=1 (17.0s)
+  [smc_oracle seed13] ok n_resample=8 n_unique_anc=1 (16.6s)
+  [smcC_pred seed13] ok n_resample=6 (18.4s)
+  [gen_A seed14] ok n=16
+  [gen_C seed14] ok n=16
+  [smc_pred seed14] ok n_resample=9 n_unique_anc=1 (19.2s)
+  [smc_oracle seed14] ok n_resample=10 n_unique_anc=1 (20.0s)
+  [smcC_pred seed14] ok n_resample=3 (16.5s)
+  [gen_A seed15] ok n=16
+  [gen_C seed15] ok n=16
+  [smc_pred seed15] ok n_resample=5 n_unique_anc=1 (15.6s)
+  [smc_oracle seed15] ok n_resample=5 n_unique_anc=1 (15.6s)
+  [smcC_pred seed15] ok n_resample=2 (16.7s)
+
+[ETA] 5/5 pairs done, elapsed=121.8min, est. remaining=0.0min (finish ~18:29)
+
+=== ALL PAIRS DONE ===

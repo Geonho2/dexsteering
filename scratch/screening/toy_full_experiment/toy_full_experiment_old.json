@@ -1,0 +1,66 @@
+{
+  "knife": {
+    "A": {
+      "FRC": 0.22247023809523808,
+      "leak_rate": 0.59375,
+      "violation_rate": 0.40625,
+      "target_rate": 0.7775297619047619,
+      "CD": 2.3028106689453125,
+      "Con": 0.05268596485257149,
+      "zero_contact_rate": 0.0,
+      "n_contacts_mean": 4.4375
+    },
+    "B": {
+      "FRC": 0.1375,
+      "leak_rate": 0.6875,
+      "violation_rate": 0.3125,
+      "target_rate": 0.8625,
+      "CD": 10.783330917358398,
+      "Con": 0.08333338052034378,
+      "zero_contact_rate": 0.0,
+      "n_contacts_mean": 3.84375
+    },
+    "C": {
+      "FRC": 0.22572964669738863,
+      "leak_rate": 0.65625,
+      "violation_rate": 0.34375,
+      "target_rate": 0.7742703533026114,
+      "CD": 3.141061305999756,
+      "Con": 0.0623813234269619,
+      "zero_contact_rate": 0.03125,
+      "n_contacts_mean": 3.4375
+    }
+  },
+  "mug": {
+    "A": {
+      "FRC": 0.8405555555555555,
+      "leak_rate": 0.0625,
+      "violation_rate": 0.9375,
+      "target_rate": 0.15944444444444447,
+      "CD": 4.687650680541992,
+      "Con": 0.06286982446908951,
+      "zero_contact_rate": 0.0625,
+      "n_contacts_mean": 3.96875
+    },
+    "B": {
+      "FRC": 0.6895833333333333,
+      "leak_rate": 0.03125,
+      "violation_rate": 0.96875,
+      "target_rate": 0.3104166666666667,
+      "CD": 20.896181106567383,
+      "Con": 0.12040888518095016,
+      "zero_contact_rate": 0.0,
+      "n_contacts_mean": 3.8125
+    },
+    "C": {
+      "FRC": 0.7701228878648233,
+      "leak_rate": 0.0625,
+      "violation_rate": 0.9375,
+      "target_rate": 0.22987711213517664,
+      "CD": 4.2443108558654785,
+      "Con": 0.0756893903017044,
+      "zero_contact_rate": 0.03125,
+      "n_contacts_mean": 4.46875
+    }
+  }
+}

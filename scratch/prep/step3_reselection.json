@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 11,
+    "old_selected": 1,
+    "new_selected": 0,
+    "n_gate_best": 4,
+    "violation_best": 0,
+    "min_dist_best": 0.01,
+    "population_success": 8,
+    "total_particles": 8
+  },
+  {
+    "seed": 22,
+    "old_selected": 0,
+    "new_selected": 0,
+    "n_gate_best": 5,
+    "violation_best": 0,
+    "min_dist_best": 0.01,
+    "population_success": 8,
+    "total_particles": 8
+  },
+  {
+    "seed": 33,
+    "old_selected": 6,
+    "new_selected": 0,
+    "n_gate_best": 3,
+    "violation_best": 0,
+    "min_dist_best": 0.01,
+    "population_success": 7,
+    "total_particles": 8
+  },
+  {
+    "seed": 44,
+    "old_selected": 7,
+    "new_selected": 1,
+    "n_gate_best": 5,
+    "violation_best": 0,
+    "min_dist_best": 0.01,
+    "population_success": 4,
+    "total_particles": 8
+  }
+]

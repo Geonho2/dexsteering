@@ -1,0 +1,81 @@
+{
+  "stage": "n8",
+  "seeds": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "candidates": {
+    "lm2_lp2": {
+      "per_pair_csr": {
+        "mug": 0.125,
+        "wineglass": 0.125,
+        "flashlight": 0.0,
+        "trigger_sprayer": 0.375,
+        "lotion_pump": 0.125
+      },
+      "csr_avg_4pair": 0.15625,
+      "csr_avg_5pair": 0.15,
+      "median_n_resample": 2.0,
+      "frac_activating": 0.775,
+      "median_n_unique_ancestors": 5.0,
+      "mean_action_std": 0.28944934487693097,
+      "miss_rate": 0.4086242299794661,
+      "miss_rate_n": 487,
+      "delta_vs_BoN_A_4pair": -0.25,
+      "d3_excluded": false
+    },
+    "lm4_lp2": {
+      "per_pair_csr": {
+        "mug": 0.125,
+        "wineglass": 0.75,
+        "flashlight": 0.0,
+        "trigger_sprayer": 0.25,
+        "lotion_pump": 0.125
+      },
+      "csr_avg_4pair": 0.28125,
+      "csr_avg_5pair": 0.25,
+      "median_n_resample": 2.0,
+      "frac_activating": 0.925,
+      "median_n_unique_ancestors": 5.0,
+      "mean_action_std": 0.28259283935498625,
+      "miss_rate": 0.40310077519379844,
+      "miss_rate_n": 516,
+      "delta_vs_BoN_A_4pair": -0.125,
+      "d3_excluded": false
+    }
+  },
+  "baseline_BoN_A": {
+    "per_pair": {
+      "mug": 0.125,
+      "wineglass": 0.625,
+      "flashlight": 0.125,
+      "trigger_sprayer": 0.5,
+      "lotion_pump": 0.375
+    },
+    "avg_4pair": 0.40625,
+    "avg_5pair": 0.35
+  },
+  "D2": {
+    "S_star": "lm4_lp2",
+    "verdict": "reframe",
+    "note": ""
+  },
+  "D5": {
+    "smc_star_csr_4pair": 0.28125,
+    "budget_curve_4pair": {
+      "BoN@2": 0.296015625,
+      "BoN@4": 0.397578125,
+      "BoN@8": 0.47546875,
+      "BoN@16": 0.46875,
+      "BoN@32(pseudo)": 0.455
+    },
+    "crossing_k": 2,
+    "note": "smallest BoN@k whose CSR >= SMC(S*)@16"
+  }
+}

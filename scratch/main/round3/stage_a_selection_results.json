@@ -1,0 +1,772 @@
+{
+  "cells": {
+    "flashlight": {
+      "gen_A": {
+        "oracle_upper": 0.875,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.24730118337332327
+      },
+      "gen_C": {
+        "oracle_upper": 0.375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.13500110012554728
+      },
+      "smc_pred": {
+        "oracle_upper": 0.4375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0625
+        },
+        "R1": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0625
+        },
+        "R2": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0625
+        },
+        "R3a": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.0625
+        },
+        "R3b": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.0625
+        },
+        "R3c": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.0625
+        },
+        "q1_sim_corr": 0.08405661317949813
+      },
+      "smc_oracle": {
+        "oracle_upper": 0.375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0625
+        },
+        "R1": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0625
+        },
+        "R2": {
+          "CSR": 0.0,
+          "fallback_rate": 0.0625
+        },
+        "R3a": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0625
+        },
+        "R3b": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0625
+        },
+        "R3c": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0625
+        },
+        "q1_sim_corr": 0.08167723392349564
+      },
+      "smcC_pred": {
+        "oracle_upper": 0.5,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.125,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.13264585825660602
+      }
+    },
+    "lotion_pump": {
+      "gen_A": {
+        "oracle_upper": 0.9375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.6875,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.375,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.22184892710708548
+      },
+      "gen_C": {
+        "oracle_upper": 0.6875,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.25
+        },
+        "R1": {
+          "CSR": 0.25,
+          "fallback_rate": 0.25
+        },
+        "R2": {
+          "CSR": 0.25,
+          "fallback_rate": 0.25
+        },
+        "R3a": {
+          "CSR": 0.25,
+          "fallback_rate": 0.25
+        },
+        "R3b": {
+          "CSR": 0.25,
+          "fallback_rate": 0.25
+        },
+        "R3c": {
+          "CSR": 0.25,
+          "fallback_rate": 0.25
+        },
+        "q1_sim_corr": 0.16198700125718973
+      },
+      "smc_pred": {
+        "oracle_upper": 0.75,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.25,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.25,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.25,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.14071716817286317
+      },
+      "smc_oracle": {
+        "oracle_upper": 0.75,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.25,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.18347279937366778
+      },
+      "smcC_pred": {
+        "oracle_upper": 0.9375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.375,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.25,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.18222476114217126
+      }
+    },
+    "mug": {
+      "gen_A": {
+        "oracle_upper": 0.6875,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.1875
+        },
+        "R1": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.1875
+        },
+        "R2": {
+          "CSR": 0.5,
+          "fallback_rate": 0.1875
+        },
+        "R3a": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.1875
+        },
+        "R3b": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.1875
+        },
+        "R3c": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.1875
+        },
+        "q1_sim_corr": 0.10852647603788976
+      },
+      "gen_C": {
+        "oracle_upper": 0.25,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "R1": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R2": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R3a": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R3b": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R3c": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "q1_sim_corr": -0.08112671300998749
+      },
+      "smc_pred": {
+        "oracle_upper": 0.375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R1": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R2": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R3a": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R3b": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "R3c": {
+          "CSR": 0.125,
+          "fallback_rate": 0.625
+        },
+        "q1_sim_corr": 0.07905489667948329
+      },
+      "smc_oracle": {
+        "oracle_upper": 0.25,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "R1": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "R2": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "R3a": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "R3b": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "R3c": {
+          "CSR": 0.0625,
+          "fallback_rate": 0.625
+        },
+        "q1_sim_corr": 0.13629810848491716
+      },
+      "smcC_pred": {
+        "oracle_upper": 0.5625,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.125,
+          "fallback_rate": 0.6875
+        },
+        "R1": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.6875
+        },
+        "R2": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.6875
+        },
+        "R3a": {
+          "CSR": 0.25,
+          "fallback_rate": 0.6875
+        },
+        "R3b": {
+          "CSR": 0.25,
+          "fallback_rate": 0.6875
+        },
+        "R3c": {
+          "CSR": 0.25,
+          "fallback_rate": 0.6875
+        },
+        "q1_sim_corr": 0.12661315879817664
+      }
+    },
+    "trigger_sprayer": {
+      "gen_A": {
+        "oracle_upper": 1.0,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.5,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.5625,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.1347119586115058
+      },
+      "gen_C": {
+        "oracle_upper": 0.8125,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.125
+        },
+        "R1": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.125
+        },
+        "R2": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.125
+        },
+        "R3a": {
+          "CSR": 0.5,
+          "fallback_rate": 0.125
+        },
+        "R3b": {
+          "CSR": 0.5,
+          "fallback_rate": 0.125
+        },
+        "R3c": {
+          "CSR": 0.5,
+          "fallback_rate": 0.125
+        },
+        "q1_sim_corr": 0.2193232958838349
+      },
+      "smc_pred": {
+        "oracle_upper": 0.9375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.5,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.3125,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.24282919152346272
+      },
+      "smc_oracle": {
+        "oracle_upper": 1.0,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.375,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.625,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.5,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.5,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.5,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.24962065339530665
+      },
+      "smcC_pred": {
+        "oracle_upper": 0.9375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.375,
+          "fallback_rate": 0.0
+        },
+        "R1": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.0
+        },
+        "R2": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.0
+        },
+        "R3a": {
+          "CSR": 0.625,
+          "fallback_rate": 0.0
+        },
+        "R3b": {
+          "CSR": 0.625,
+          "fallback_rate": 0.0
+        },
+        "R3c": {
+          "CSR": 0.625,
+          "fallback_rate": 0.0
+        },
+        "q1_sim_corr": 0.3266667400833698
+      }
+    },
+    "wineglass": {
+      "gen_A": {
+        "oracle_upper": 0.9375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.625,
+          "fallback_rate": 0.0625
+        },
+        "R1": {
+          "CSR": 0.6875,
+          "fallback_rate": 0.0625
+        },
+        "R2": {
+          "CSR": 0.6875,
+          "fallback_rate": 0.0625
+        },
+        "R3a": {
+          "CSR": 0.8125,
+          "fallback_rate": 0.0625
+        },
+        "R3b": {
+          "CSR": 0.8125,
+          "fallback_rate": 0.0625
+        },
+        "R3c": {
+          "CSR": 0.8125,
+          "fallback_rate": 0.0625
+        },
+        "q1_sim_corr": 0.024589411902806002
+      },
+      "gen_C": {
+        "oracle_upper": 1.0,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.75,
+          "fallback_rate": 0.0625
+        },
+        "R1": {
+          "CSR": 0.75,
+          "fallback_rate": 0.0625
+        },
+        "R2": {
+          "CSR": 0.75,
+          "fallback_rate": 0.0625
+        },
+        "R3a": {
+          "CSR": 0.875,
+          "fallback_rate": 0.0625
+        },
+        "R3b": {
+          "CSR": 0.875,
+          "fallback_rate": 0.0625
+        },
+        "R3c": {
+          "CSR": 0.8125,
+          "fallback_rate": 0.0625
+        },
+        "q1_sim_corr": -0.21929081367911668
+      },
+      "smc_pred": {
+        "oracle_upper": 0.9375,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.4375,
+          "fallback_rate": 0.3125
+        },
+        "R1": {
+          "CSR": 0.5,
+          "fallback_rate": 0.3125
+        },
+        "R2": {
+          "CSR": 0.5,
+          "fallback_rate": 0.3125
+        },
+        "R3a": {
+          "CSR": 0.5,
+          "fallback_rate": 0.3125
+        },
+        "R3b": {
+          "CSR": 0.5,
+          "fallback_rate": 0.3125
+        },
+        "R3c": {
+          "CSR": 0.5,
+          "fallback_rate": 0.3125
+        },
+        "q1_sim_corr": 0.015729766047781105
+      },
+      "smc_oracle": {
+        "oracle_upper": 0.625,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.5625
+        },
+        "R1": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.5625
+        },
+        "R2": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.5625
+        },
+        "R3a": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.5625
+        },
+        "R3b": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.5625
+        },
+        "R3c": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.5625
+        },
+        "q1_sim_corr": -0.09882566406703094
+      },
+      "smcC_pred": {
+        "oracle_upper": 0.75,
+        "n_seeds": 16,
+        "R0": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.625
+        },
+        "R1": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.625
+        },
+        "R2": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.625
+        },
+        "R3a": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.625
+        },
+        "R3b": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.625
+        },
+        "R3c": {
+          "CSR": 0.1875,
+          "fallback_rate": 0.625
+        },
+        "q1_sim_corr": -0.15588113334718975
+      }
+    }
+  },
+  "verdicts": {
+    "R3a": {
+      "avg_recovery": 0.1412100122100122,
+      "n_cells_with_headroom": 25,
+      "worst_regression": {
+        "pair": "lotion_pump",
+        "pool": "gen_A",
+        "delta": -0.125
+      },
+      "passes_regression_guard": true
+    },
+    "R3b": {
+      "avg_recovery": 0.1412100122100122,
+      "n_cells_with_headroom": 25,
+      "worst_regression": {
+        "pair": "lotion_pump",
+        "pool": "gen_A",
+        "delta": -0.125
+      },
+      "passes_regression_guard": true
+    },
+    "R3c": {
+      "avg_recovery": 0.1312100122100122,
+      "n_cells_with_headroom": 25,
+      "worst_regression": {
+        "pair": "lotion_pump",
+        "pool": "gen_A",
+        "delta": -0.125
+      },
+      "passes_regression_guard": true
+    }
+  },
+  "adopted": "R3a"
+}

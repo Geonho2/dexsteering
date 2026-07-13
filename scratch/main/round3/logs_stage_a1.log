@@ -1,0 +1,6 @@
+[   78.5s] mug: 1280 samples done
+[  157.2s] wineglass: 1536 samples done
+[  204.4s] flashlight: 1536 samples done
+[  274.7s] trigger_sprayer: 1280 samples done
+[  337.4s] lotion_pump: 1280 samples done
+saved -> /workspace/dexter/scratch/main/round3/analytic_scores.json  (total 337.4s)

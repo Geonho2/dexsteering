@@ -1,0 +1,27 @@
+=== mug ===
+  gen_A        oracle_upper=0.500  rule=0.000  gap=0.500  (n_seeds=4)
+  gen_C        oracle_upper=0.500  rule=0.000  gap=0.500  (n_seeds=4)
+  smc_pred     oracle_upper=0.750  rule=0.250  gap=0.500  (n_seeds=4)
+  smc_oracle   oracle_upper=0.500  rule=0.000  gap=0.500  (n_seeds=4)
+=== wineglass ===
+  gen_A        oracle_upper=0.750  rule=0.500  gap=0.250  (n_seeds=4)
+  gen_C        oracle_upper=1.000  rule=0.250  gap=0.750  (n_seeds=4)
+  smc_pred     oracle_upper=1.000  rule=0.250  gap=0.750  (n_seeds=4)
+  smc_oracle   oracle_upper=0.750  rule=0.000  gap=0.750  (n_seeds=4)
+=== flashlight ===
+  gen_A        oracle_upper=0.750  rule=0.000  gap=0.750  (n_seeds=4)
+  gen_C        oracle_upper=0.500  rule=0.000  gap=0.500  (n_seeds=4)
+  smc_pred     oracle_upper=0.250  rule=0.000  gap=0.250  (n_seeds=4)
+  smc_oracle   oracle_upper=0.250  rule=0.250  gap=0.000  (n_seeds=4)
+=== trigger_sprayer ===
+  gen_A        oracle_upper=1.000  rule=0.500  gap=0.500  (n_seeds=4)
+  gen_C        oracle_upper=1.000  rule=1.000  gap=0.000  (n_seeds=4)
+  smc_pred     oracle_upper=1.000  rule=0.500  gap=0.500  (n_seeds=4)
+  smc_oracle   oracle_upper=1.000  rule=0.500  gap=0.500  (n_seeds=4)
+=== lotion_pump ===
+  gen_A        oracle_upper=1.000  rule=0.500  gap=0.500  (n_seeds=4)
+  gen_C        oracle_upper=0.250  rule=0.000  gap=0.250  (n_seeds=4)
+  smc_pred     oracle_upper=0.750  rule=0.000  gap=0.750  (n_seeds=4)
+  smc_oracle   oracle_upper=0.750  rule=0.000  gap=0.750  (n_seeds=4)
+
+saved -> /workspace/dexter/scratch/main/round2/diag/d_a_headroom.json

@@ -13,7 +13,7 @@ authors = [
     {name = "Dexter Team"}
 ]
 dependencies = [
-    "torch==2.8.0",
+    "torch==2.6.0",
     "transformers>=4.53.0,<5",
     "accelerate>=1.2.0",
     "timm>=1.0.0",
@@ -28,6 +28,7 @@ dependencies = [
     "tqdm>=4.66.0",
     "datasets>=3.0.0",
     "setuptools",
+    "wheel",
     "easydict",
     "plyfile",
     "lxml",
@@ -64,8 +65,9 @@ where = ["src"]
 
 # --- uv: resolve the CUDA/source-built deps in a single `uv sync` ---------------
 # These packages compile against the installed torch, so they must build without
-# isolation (using the project env). uv does a two-phase install: torch (and the
-# other isolated deps) install first, then these build against it.
+# isolation (using the project env, not a temp build env). Because of that, the
+# Dockerfile seeds .venv with setuptools/wheel/torch via `uv pip install` before
+# running `uv sync`, so these packages have something real to build against.
 [tool.uv]
 no-build-isolation-package = [
     "pointops",
@@ -82,12 +84,23 @@ pytorch3d = { git = "https://github.com/facebookresearch/pytorch3d.git" }
 csdf = { path = "thirdparty/csdf", editable = true }
 pytorch-kinematics = { path = "thirdparty/pytorch_kinematics", editable = true }
 torch-scatter = { index = "pyg" }
+torch = { index = "pytorch-cu118" }
+torchvision = { index = "pytorch-cu118" }
 
 # torch-scatter ships prebuilt wheels on a flat (find-links style) index.
 [[tool.uv.index]]
 name = "pyg"
-url = "https://data.pyg.org/whl/torch-2.8.0+cu128.html"
+url = "https://data.pyg.org/whl/torch-2.6.0+cu118.html"
 format = "flat"
+explicit = true
+
+# CUDA 11.8 build of torch, pinned locally because this machine's NVIDIA driver
+# (515.43.04) predates CUDA 12 support -- torch's default PyPI build (cu124+) fails
+# with "unsupported display driver / cuda driver combination". Revert to the
+# default torch==2.8.0+cu128 pin if moving to a host with driver >=525.
+[[tool.uv.index]]
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
 explicit = true
 
 [tool.ruff]

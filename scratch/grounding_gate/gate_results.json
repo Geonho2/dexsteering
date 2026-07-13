@@ -1,0 +1,3337 @@
+{
+  "task_a": {
+    "per_object": [
+      {
+        "obj_id": "A01001",
+        "category": "trigger_sprayer",
+        "n_points_used": 9973,
+        "n_parts": 4,
+        "acc_norm": 0.9989974937343359,
+        "acc_raw": 0.9989974937343359
+      },
+      {
+        "obj_id": "A02029",
+        "category": "lotion_bottle",
+        "n_points_used": 9975,
+        "n_parts": 3,
+        "acc_norm": 0.9969924812030075,
+        "acc_raw": 0.9984962406015038
+      },
+      {
+        "obj_id": "A02032",
+        "category": "lotion_bottle",
+        "n_points_used": 9972,
+        "n_parts": 3,
+        "acc_norm": 0.995987963891675,
+        "acc_raw": 0.9979939819458375
+      },
+      {
+        "obj_id": "A15015",
+        "category": "cylinder_bottle",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9984984984984985
+      },
+      {
+        "obj_id": "A16013",
+        "category": "bottle",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 0.9984977466199298,
+        "acc_raw": 0.9984977466199298
+      },
+      {
+        "obj_id": "C28001",
+        "category": "lightbulb",
+        "n_points_used": 9976,
+        "n_parts": 2,
+        "acc_norm": 0.9994987468671679,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "C42001",
+        "category": "binoculars",
+        "n_points_used": 9960,
+        "n_parts": 2,
+        "acc_norm": 0.9974899598393574,
+        "acc_raw": 0.9994979919678715
+      },
+      {
+        "obj_id": "C43001",
+        "category": "game_controller",
+        "n_points_used": 9959,
+        "n_parts": 2,
+        "acc_norm": 0.9939759036144579,
+        "acc_raw": 0.9969879518072289
+      },
+      {
+        "obj_id": "O01000",
+        "category": "trigger_sprayer",
+        "n_points_used": 9965,
+        "n_parts": 4,
+        "acc_norm": 0.9969894631209232,
+        "acc_raw": 0.9979929754139488
+      },
+      {
+        "obj_id": "O03002",
+        "category": "squeeze_tube",
+        "n_points_used": 9980,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "O24001",
+        "category": "wrench",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "O36002",
+        "category": "pincer",
+        "n_points_used": 9981,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.999498997995992
+      },
+      {
+        "obj_id": "S10011",
+        "category": "mug",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.994994994994995
+      },
+      {
+        "obj_id": "S10012",
+        "category": "mug",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.994994994994995,
+        "acc_raw": 0.996996996996997
+      },
+      {
+        "obj_id": "S10023",
+        "category": "mug",
+        "n_points_used": 9975,
+        "n_parts": 2,
+        "acc_norm": 0.9969924812030075,
+        "acc_raw": 0.9929824561403509
+      },
+      {
+        "obj_id": "S16003",
+        "category": "bottle",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "Y27035",
+        "category": "power_drill",
+        "n_points_used": 9939,
+        "n_parts": 5,
+        "acc_norm": 0.9929577464788732,
+        "acc_raw": 0.9989939637826962
+      },
+      {
+        "obj_id": "Y29040",
+        "category": "marker",
+        "n_points_used": 9962,
+        "n_parts": 2,
+        "acc_norm": 0.998995983935743,
+        "acc_raw": 0.998995983935743
+      },
+      {
+        "obj_id": "Y35037",
+        "category": "scissor",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9989994997498749
+      },
+      {
+        "obj_id": "a20500",
+        "category": "knife",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 0.9989994997498749,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "a20510",
+        "category": "knife",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "a29111",
+        "category": "marker",
+        "n_points_used": 9966,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994982438534872
+      },
+      {
+        "obj_id": "a29113",
+        "category": "marker",
+        "n_points_used": 9956,
+        "n_parts": 2,
+        "acc_norm": 0.9994977398292315,
+        "acc_raw": 0.9989954796584631
+      },
+      {
+        "obj_id": "a29114",
+        "category": "marker",
+        "n_points_used": 9958,
+        "n_parts": 2,
+        "acc_norm": 0.9979919678714859,
+        "acc_raw": 0.9994979919678715
+      },
+      {
+        "obj_id": "a29202",
+        "category": "marker",
+        "n_points_used": 9895,
+        "n_parts": 2,
+        "acc_norm": 0.9979787771601819,
+        "acc_raw": 0.9974734714502274
+      },
+      {
+        "obj_id": "a29214",
+        "category": "marker",
+        "n_points_used": 9948,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a29220",
+        "category": "marker",
+        "n_points_used": 9974,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a29221",
+        "category": "marker",
+        "n_points_used": 9980,
+        "n_parts": 2,
+        "acc_norm": 0.999498997995992,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a29223",
+        "category": "marker",
+        "n_points_used": 9978,
+        "n_parts": 2,
+        "acc_norm": 0.9974949899799599,
+        "acc_raw": 0.998496993987976
+      },
+      {
+        "obj_id": "a29231",
+        "category": "marker",
+        "n_points_used": 9964,
+        "n_parts": 2,
+        "acc_norm": 0.9994982438534872,
+        "acc_raw": 0.9994982438534872
+      },
+      {
+        "obj_id": "a29232",
+        "category": "marker",
+        "n_points_used": 9980,
+        "n_parts": 2,
+        "acc_norm": 0.999498997995992,
+        "acc_raw": 0.998997995991984
+      },
+      {
+        "obj_id": "a29234",
+        "category": "marker",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a29241",
+        "category": "marker",
+        "n_points_used": 9975,
+        "n_parts": 2,
+        "acc_norm": 0.9994987468671679,
+        "acc_raw": 0.9989974937343359
+      },
+      {
+        "obj_id": "a40106",
+        "category": "eyeglasses",
+        "n_points_used": 9985,
+        "n_parts": 3,
+        "acc_norm": 0.9984977466199298,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "a40108",
+        "category": "eyeglasses",
+        "n_points_used": 9980,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9979959919839679
+      },
+      {
+        "obj_id": "a40110",
+        "category": "eyeglasses",
+        "n_points_used": 9992,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a40114",
+        "category": "eyeglasses",
+        "n_points_used": 9990,
+        "n_parts": 3,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "a40121",
+        "category": "eyeglasses",
+        "n_points_used": 9985,
+        "n_parts": 3,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "a40139",
+        "category": "eyeglasses",
+        "n_points_used": 9993,
+        "n_parts": 3,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "a40141",
+        "category": "eyeglasses",
+        "n_points_used": 9994,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "a40149",
+        "category": "eyeglasses",
+        "n_points_used": 9993,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a40153",
+        "category": "eyeglasses",
+        "n_points_used": 9992,
+        "n_parts": 3,
+        "acc_norm": 0.9984984984984985,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "a40154",
+        "category": "eyeglasses",
+        "n_points_used": 9994,
+        "n_parts": 3,
+        "acc_norm": 0.9989994997498749,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a40155",
+        "category": "eyeglasses",
+        "n_points_used": 9989,
+        "n_parts": 3,
+        "acc_norm": 0.9984984984984985,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "a40156",
+        "category": "eyeglasses",
+        "n_points_used": 9997,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "a40163",
+        "category": "eyeglasses",
+        "n_points_used": 9988,
+        "n_parts": 3,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o13100",
+        "category": "teapot",
+        "n_points_used": 9955,
+        "n_parts": 4,
+        "acc_norm": 0.9994977398292315,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o13106",
+        "category": "teapot",
+        "n_points_used": 9957,
+        "n_parts": 4,
+        "acc_norm": 0.9949773982923155,
+        "acc_raw": 0.9989954796584631
+      },
+      {
+        "obj_id": "o13112",
+        "category": "teapot",
+        "n_points_used": 9962,
+        "n_parts": 4,
+        "acc_norm": 0.998995983935743,
+        "acc_raw": 0.9979919678714859
+      },
+      {
+        "obj_id": "o13115",
+        "category": "teapot",
+        "n_points_used": 9965,
+        "n_parts": 4,
+        "acc_norm": 0.9969894631209232,
+        "acc_raw": 0.9984947315604616
+      },
+      {
+        "obj_id": "o14104",
+        "category": "wineglass",
+        "n_points_used": 9971,
+        "n_parts": 3,
+        "acc_norm": 0.9989969909729187,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o14105",
+        "category": "wineglass",
+        "n_points_used": 9981,
+        "n_parts": 3,
+        "acc_norm": 0.999498997995992,
+        "acc_raw": 0.999498997995992
+      },
+      {
+        "obj_id": "o14106",
+        "category": "wineglass",
+        "n_points_used": 9974,
+        "n_parts": 3,
+        "acc_norm": 0.9979949874686717,
+        "acc_raw": 0.9979949874686717
+      },
+      {
+        "obj_id": "o14109",
+        "category": "wineglass",
+        "n_points_used": 9976,
+        "n_parts": 3,
+        "acc_norm": 0.9989974937343359,
+        "acc_raw": 0.9989974937343359
+      },
+      {
+        "obj_id": "o21101",
+        "category": "screwdriver",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9989994997498749
+      },
+      {
+        "obj_id": "o22102",
+        "category": "hammer",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "o22105",
+        "category": "hammer",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o22108",
+        "category": "hammer",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "o23103",
+        "category": "flashlight",
+        "n_points_used": 9980,
+        "n_parts": 2,
+        "acc_norm": 0.998997995991984,
+        "acc_raw": 0.998496993987976
+      },
+      {
+        "obj_id": "o23104",
+        "category": "flashlight",
+        "n_points_used": 9980,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o23105",
+        "category": "flashlight",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "o25101",
+        "category": "toothbrush",
+        "n_points_used": 9974,
+        "n_parts": 2,
+        "acc_norm": 0.9989974937343359,
+        "acc_raw": 0.9989974937343359
+      },
+      {
+        "obj_id": "o26102",
+        "category": "frying_pan",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o28107",
+        "category": "lightbulb",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o40210",
+        "category": "eyeglasses",
+        "n_points_used": 9988,
+        "n_parts": 3,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "o40213",
+        "category": "eyeglasses",
+        "n_points_used": 9996,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o40216",
+        "category": "eyeglasses",
+        "n_points_used": 9987,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o40225",
+        "category": "eyeglasses",
+        "n_points_used": 9982,
+        "n_parts": 3,
+        "acc_norm": 0.998997995991984,
+        "acc_raw": 0.999498997995992
+      },
+      {
+        "obj_id": "o40227",
+        "category": "eyeglasses",
+        "n_points_used": 9965,
+        "n_parts": 3,
+        "acc_norm": 0.994982438534872,
+        "acc_raw": 0.997491219267436
+      },
+      {
+        "obj_id": "o40231",
+        "category": "eyeglasses",
+        "n_points_used": 9987,
+        "n_parts": 3,
+        "acc_norm": 0.9974962443665498,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "o40235",
+        "category": "eyeglasses",
+        "n_points_used": 9993,
+        "n_parts": 3,
+        "acc_norm": 0.9984992496248124,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "o40236",
+        "category": "eyeglasses",
+        "n_points_used": 9990,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "o42101",
+        "category": "binoculars",
+        "n_points_used": 9978,
+        "n_parts": 2,
+        "acc_norm": 0.998496993987976,
+        "acc_raw": 0.998997995991984
+      },
+      {
+        "obj_id": "o42102",
+        "category": "binoculars",
+        "n_points_used": 9958,
+        "n_parts": 2,
+        "acc_norm": 0.9974899598393574,
+        "acc_raw": 0.9984939759036144
+      },
+      {
+        "obj_id": "o42115",
+        "category": "binoculars",
+        "n_points_used": 9988,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "o42116",
+        "category": "binoculars",
+        "n_points_used": 9933,
+        "n_parts": 2,
+        "acc_norm": 0.9994967287367891,
+        "acc_raw": 0.9989934574735783
+      },
+      {
+        "obj_id": "o42131",
+        "category": "binoculars",
+        "n_points_used": 9972,
+        "n_parts": 2,
+        "acc_norm": 0.9989969909729187,
+        "acc_raw": 0.9994984954864594
+      },
+      {
+        "obj_id": "o43102",
+        "category": "game_controller",
+        "n_points_used": 9965,
+        "n_parts": 2,
+        "acc_norm": 0.9944806823883593,
+        "acc_raw": 0.9994982438534872
+      },
+      {
+        "obj_id": "o51100",
+        "category": "mouse",
+        "n_points_used": 9956,
+        "n_parts": 2,
+        "acc_norm": 0.9959819186338523,
+        "acc_raw": 0.9989954796584631
+      },
+      {
+        "obj_id": "s02102",
+        "category": "lotion_bottle",
+        "n_points_used": 10000,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s02103",
+        "category": "lotion_bottle",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9984992496248124
+      },
+      {
+        "obj_id": "s10111",
+        "category": "mug",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "s10117",
+        "category": "mug",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.9984977466199298,
+        "acc_raw": 0.9984977466199298
+      },
+      {
+        "obj_id": "s10118",
+        "category": "mug",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "s10122",
+        "category": "mug",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9989994997498749
+      },
+      {
+        "obj_id": "s10127",
+        "category": "mug",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.996996996996997
+      },
+      {
+        "obj_id": "s10128",
+        "category": "mug",
+        "n_points_used": 9989,
+        "n_parts": 2,
+        "acc_norm": 0.997997997997998,
+        "acc_raw": 0.9914914914914915
+      },
+      {
+        "obj_id": "s10131",
+        "category": "mug",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 0.9974962443665498,
+        "acc_raw": 0.9939909864797196
+      },
+      {
+        "obj_id": "s10138",
+        "category": "mug",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s10139",
+        "category": "mug",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9984984984984985
+      },
+      {
+        "obj_id": "s10160",
+        "category": "mug",
+        "n_points_used": 10000,
+        "n_parts": 2,
+        "acc_norm": 0.9995,
+        "acc_raw": 0.999
+      },
+      {
+        "obj_id": "s10165",
+        "category": "mug",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.9979969954932398
+      },
+      {
+        "obj_id": "s10166",
+        "category": "mug",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9989994997498749
+      },
+      {
+        "obj_id": "s10168",
+        "category": "mug",
+        "n_points_used": 9960,
+        "n_parts": 2,
+        "acc_norm": 0.9974899598393574,
+        "acc_raw": 0.9924698795180723
+      },
+      {
+        "obj_id": "s10172",
+        "category": "mug",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 0.9989994997498749,
+        "acc_raw": 0.9969984992496248
+      },
+      {
+        "obj_id": "s10173",
+        "category": "mug",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s10179",
+        "category": "mug",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.9894842263395093
+      },
+      {
+        "obj_id": "s10189",
+        "category": "mug",
+        "n_points_used": 9978,
+        "n_parts": 2,
+        "acc_norm": 0.998496993987976,
+        "acc_raw": 0.996993987975952
+      },
+      {
+        "obj_id": "s10201",
+        "category": "mug",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.997997997997998
+      },
+      {
+        "obj_id": "s10211",
+        "category": "mug",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.9834752128192289
+      },
+      {
+        "obj_id": "s10214",
+        "category": "mug",
+        "n_points_used": 9962,
+        "n_parts": 2,
+        "acc_norm": 0.9994979919678715,
+        "acc_raw": 0.9969879518072289
+      },
+      {
+        "obj_id": "s10216",
+        "category": "mug",
+        "n_points_used": 9981,
+        "n_parts": 2,
+        "acc_norm": 0.9979959919839679,
+        "acc_raw": 0.9904809619238477
+      },
+      {
+        "obj_id": "s10221",
+        "category": "mug",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 0.9969954932398598,
+        "acc_raw": 0.9919879819729595
+      },
+      {
+        "obj_id": "s10222",
+        "category": "mug",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s10224",
+        "category": "mug",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.9964964964964965
+      },
+      {
+        "obj_id": "s10225",
+        "category": "mug",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 0.997997997997998,
+        "acc_raw": 0.991991991991992
+      },
+      {
+        "obj_id": "s10227",
+        "category": "mug",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9979989994997499
+      },
+      {
+        "obj_id": "s10229",
+        "category": "mug",
+        "n_points_used": 9978,
+        "n_parts": 2,
+        "acc_norm": 0.999498997995992,
+        "acc_raw": 0.9979959919839679
+      },
+      {
+        "obj_id": "s10232",
+        "category": "mug",
+        "n_points_used": 9989,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s10243",
+        "category": "mug",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 0.9989994997498749,
+        "acc_raw": 0.9959979989994997
+      },
+      {
+        "obj_id": "s15101",
+        "category": "cylinder_bottle",
+        "n_points_used": 9994,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15103",
+        "category": "cylinder_bottle",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s15113",
+        "category": "cylinder_bottle",
+        "n_points_used": 9933,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15119",
+        "category": "cylinder_bottle",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "s15126",
+        "category": "cylinder_bottle",
+        "n_points_used": 9853,
+        "n_parts": 2,
+        "acc_norm": 0.9989852866565195,
+        "acc_raw": 0.9979705733130391
+      },
+      {
+        "obj_id": "s15130",
+        "category": "cylinder_bottle",
+        "n_points_used": 9973,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15138",
+        "category": "cylinder_bottle",
+        "n_points_used": 9961,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.998995983935743
+      },
+      {
+        "obj_id": "s15150",
+        "category": "cylinder_bottle",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15151",
+        "category": "cylinder_bottle",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9984984984984985
+      },
+      {
+        "obj_id": "s15153",
+        "category": "cylinder_bottle",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "s15160",
+        "category": "cylinder_bottle",
+        "n_points_used": 9953,
+        "n_parts": 2,
+        "acc_norm": 0.9984932194876946,
+        "acc_raw": 0.9984932194876946
+      },
+      {
+        "obj_id": "s15171",
+        "category": "cylinder_bottle",
+        "n_points_used": 9929,
+        "n_parts": 2,
+        "acc_norm": 0.9984894259818731,
+        "acc_raw": 0.9984894259818731
+      },
+      {
+        "obj_id": "s15173",
+        "category": "cylinder_bottle",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15174",
+        "category": "cylinder_bottle",
+        "n_points_used": 9902,
+        "n_parts": 2,
+        "acc_norm": 0.998989898989899,
+        "acc_raw": 0.998989898989899
+      },
+      {
+        "obj_id": "s15180",
+        "category": "cylinder_bottle",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s15184",
+        "category": "cylinder_bottle",
+        "n_points_used": 9929,
+        "n_parts": 2,
+        "acc_norm": 0.9979859013091642,
+        "acc_raw": 0.9969788519637462
+      },
+      {
+        "obj_id": "s15197",
+        "category": "cylinder_bottle",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15202",
+        "category": "cylinder_bottle",
+        "n_points_used": 9904,
+        "n_parts": 2,
+        "acc_norm": 0.9974760222110045,
+        "acc_raw": 0.9989904088844018
+      },
+      {
+        "obj_id": "s15220",
+        "category": "cylinder_bottle",
+        "n_points_used": 9982,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15221",
+        "category": "cylinder_bottle",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.9974962443665498
+      },
+      {
+        "obj_id": "s15223",
+        "category": "cylinder_bottle",
+        "n_points_used": 9965,
+        "n_parts": 2,
+        "acc_norm": 0.9979929754139488,
+        "acc_raw": 0.9984947315604616
+      },
+      {
+        "obj_id": "s15234",
+        "category": "cylinder_bottle",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "s15247",
+        "category": "cylinder_bottle",
+        "n_points_used": 9947,
+        "n_parts": 2,
+        "acc_norm": 0.995475113122172,
+        "acc_raw": 0.9738562091503268
+      },
+      {
+        "obj_id": "s15248",
+        "category": "cylinder_bottle",
+        "n_points_used": 9982,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9974949899799599
+      },
+      {
+        "obj_id": "s15261",
+        "category": "cylinder_bottle",
+        "n_points_used": 9953,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9874434957307886
+      },
+      {
+        "obj_id": "s15262",
+        "category": "cylinder_bottle",
+        "n_points_used": 9967,
+        "n_parts": 2,
+        "acc_norm": 0.9994982438534872,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15264",
+        "category": "cylinder_bottle",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15266",
+        "category": "cylinder_bottle",
+        "n_points_used": 9995,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15267",
+        "category": "cylinder_bottle",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15275",
+        "category": "cylinder_bottle",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15285",
+        "category": "cylinder_bottle",
+        "n_points_used": 9758,
+        "n_parts": 2,
+        "acc_norm": 0.9964139344262295,
+        "acc_raw": 0.9933401639344263
+      },
+      {
+        "obj_id": "s15292",
+        "category": "cylinder_bottle",
+        "n_points_used": 9978,
+        "n_parts": 2,
+        "acc_norm": 0.999498997995992,
+        "acc_raw": 0.999498997995992
+      },
+      {
+        "obj_id": "s15296",
+        "category": "cylinder_bottle",
+        "n_points_used": 9880,
+        "n_parts": 2,
+        "acc_norm": 0.9984817813765182,
+        "acc_raw": 0.9822874493927125
+      },
+      {
+        "obj_id": "s15306",
+        "category": "cylinder_bottle",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s15309",
+        "category": "cylinder_bottle",
+        "n_points_used": 9890,
+        "n_parts": 2,
+        "acc_norm": 0.9994944388270981,
+        "acc_raw": 0.9979777553083923
+      },
+      {
+        "obj_id": "s15311",
+        "category": "cylinder_bottle",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 0.9984977466199298,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15320",
+        "category": "cylinder_bottle",
+        "n_points_used": 9995,
+        "n_parts": 2,
+        "acc_norm": 0.9984992496248124,
+        "acc_raw": 0.9929964982491246
+      },
+      {
+        "obj_id": "s15329",
+        "category": "cylinder_bottle",
+        "n_points_used": 9965,
+        "n_parts": 2,
+        "acc_norm": 0.9989964877069744,
+        "acc_raw": 0.9989964877069744
+      },
+      {
+        "obj_id": "s15331",
+        "category": "cylinder_bottle",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15335",
+        "category": "cylinder_bottle",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15336",
+        "category": "cylinder_bottle",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s15338",
+        "category": "cylinder_bottle",
+        "n_points_used": 9994,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15343",
+        "category": "cylinder_bottle",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.9984984984984985
+      },
+      {
+        "obj_id": "s15345",
+        "category": "cylinder_bottle",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15348",
+        "category": "cylinder_bottle",
+        "n_points_used": 9995,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s15353",
+        "category": "cylinder_bottle",
+        "n_points_used": 9967,
+        "n_parts": 2,
+        "acc_norm": 0.9994982438534872,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15355",
+        "category": "cylinder_bottle",
+        "n_points_used": 9979,
+        "n_parts": 2,
+        "acc_norm": 0.999498997995992,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15358",
+        "category": "cylinder_bottle",
+        "n_points_used": 9903,
+        "n_parts": 2,
+        "acc_norm": 0.9984856133266027,
+        "acc_raw": 0.9984856133266027
+      },
+      {
+        "obj_id": "s15360",
+        "category": "cylinder_bottle",
+        "n_points_used": 9999,
+        "n_parts": 2,
+        "acc_norm": 0.9995,
+        "acc_raw": 0.9985
+      },
+      {
+        "obj_id": "s15361",
+        "category": "cylinder_bottle",
+        "n_points_used": 9972,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15362",
+        "category": "cylinder_bottle",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s15364",
+        "category": "cylinder_bottle",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15371",
+        "category": "cylinder_bottle",
+        "n_points_used": 9979,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15401",
+        "category": "cylinder_bottle",
+        "n_points_used": 9966,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994982438534872
+      },
+      {
+        "obj_id": "s15407",
+        "category": "cylinder_bottle",
+        "n_points_used": 9982,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15411",
+        "category": "cylinder_bottle",
+        "n_points_used": 9955,
+        "n_parts": 2,
+        "acc_norm": 0.9989954796584631,
+        "acc_raw": 0.9994977398292315
+      },
+      {
+        "obj_id": "s15422",
+        "category": "cylinder_bottle",
+        "n_points_used": 9903,
+        "n_parts": 2,
+        "acc_norm": 0.9984856133266027,
+        "acc_raw": 0.9969712266532055
+      },
+      {
+        "obj_id": "s15433",
+        "category": "cylinder_bottle",
+        "n_points_used": 9994,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15434",
+        "category": "cylinder_bottle",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s15441",
+        "category": "cylinder_bottle",
+        "n_points_used": 9932,
+        "n_parts": 2,
+        "acc_norm": 0.999496475327291,
+        "acc_raw": 0.998992950654582
+      },
+      {
+        "obj_id": "s15444",
+        "category": "cylinder_bottle",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s15457",
+        "category": "cylinder_bottle",
+        "n_points_used": 9982,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.999498997995992
+      },
+      {
+        "obj_id": "s15461",
+        "category": "cylinder_bottle",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9964964964964965
+      },
+      {
+        "obj_id": "s15470",
+        "category": "cylinder_bottle",
+        "n_points_used": 9875,
+        "n_parts": 2,
+        "acc_norm": 0.9959493670886076,
+        "acc_raw": 0.9949367088607595
+      },
+      {
+        "obj_id": "s15471",
+        "category": "cylinder_bottle",
+        "n_points_used": 9988,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s15476",
+        "category": "cylinder_bottle",
+        "n_points_used": 9962,
+        "n_parts": 2,
+        "acc_norm": 0.9984939759036144,
+        "acc_raw": 0.9959839357429718
+      },
+      {
+        "obj_id": "s15480",
+        "category": "cylinder_bottle",
+        "n_points_used": 9977,
+        "n_parts": 2,
+        "acc_norm": 0.9989974937343359,
+        "acc_raw": 0.9984962406015038
+      },
+      {
+        "obj_id": "s15508",
+        "category": "cylinder_bottle",
+        "n_points_used": 9967,
+        "n_parts": 2,
+        "acc_norm": 0.9994982438534872,
+        "acc_raw": 0.9994982438534872
+      },
+      {
+        "obj_id": "s15513",
+        "category": "cylinder_bottle",
+        "n_points_used": 9851,
+        "n_parts": 2,
+        "acc_norm": 0.9964467005076142,
+        "acc_raw": 0.9766497461928934
+      },
+      {
+        "obj_id": "s15565",
+        "category": "cylinder_bottle",
+        "n_points_used": 9940,
+        "n_parts": 2,
+        "acc_norm": 0.9979879275653923,
+        "acc_raw": 0.9994969818913481
+      },
+      {
+        "obj_id": "s15576",
+        "category": "cylinder_bottle",
+        "n_points_used": 9955,
+        "n_parts": 2,
+        "acc_norm": 0.9989954796584631,
+        "acc_raw": 0.9984932194876946
+      },
+      {
+        "obj_id": "s15578",
+        "category": "cylinder_bottle",
+        "n_points_used": 9995,
+        "n_parts": 2,
+        "acc_norm": 0.9989994997498749,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15592",
+        "category": "cylinder_bottle",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15595",
+        "category": "cylinder_bottle",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15597",
+        "category": "cylinder_bottle",
+        "n_points_used": 9965,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15606",
+        "category": "cylinder_bottle",
+        "n_points_used": 9953,
+        "n_parts": 2,
+        "acc_norm": 0.9994977398292315,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15616",
+        "category": "cylinder_bottle",
+        "n_points_used": 9957,
+        "n_parts": 2,
+        "acc_norm": 0.9994977398292315,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15617",
+        "category": "cylinder_bottle",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s15620",
+        "category": "cylinder_bottle",
+        "n_points_used": 9950,
+        "n_parts": 2,
+        "acc_norm": 0.9994974874371859,
+        "acc_raw": 0.9989949748743718
+      },
+      {
+        "obj_id": "s15639",
+        "category": "cylinder_bottle",
+        "n_points_used": 9933,
+        "n_parts": 2,
+        "acc_norm": 0.9984901862103673,
+        "acc_raw": 0.9994967287367891
+      },
+      {
+        "obj_id": "s15647",
+        "category": "cylinder_bottle",
+        "n_points_used": 9981,
+        "n_parts": 2,
+        "acc_norm": 0.998496993987976,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s15648",
+        "category": "cylinder_bottle",
+        "n_points_used": 9957,
+        "n_parts": 2,
+        "acc_norm": 0.9979909593169262,
+        "acc_raw": 0.9969864389753893
+      },
+      {
+        "obj_id": "s16107",
+        "category": "bottle",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9984984984984985
+      },
+      {
+        "obj_id": "s16115",
+        "category": "bottle",
+        "n_points_used": 9975,
+        "n_parts": 3,
+        "acc_norm": 0.9979949874686717,
+        "acc_raw": 0.9979949874686717
+      },
+      {
+        "obj_id": "s16123",
+        "category": "bottle",
+        "n_points_used": 9998,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s16124",
+        "category": "bottle",
+        "n_points_used": 9788,
+        "n_parts": 2,
+        "acc_norm": 0.9959141981613892,
+        "acc_raw": 0.965270684371808
+      },
+      {
+        "obj_id": "s16126",
+        "category": "bottle",
+        "n_points_used": 9920,
+        "n_parts": 2,
+        "acc_norm": 0.9924395161290323,
+        "acc_raw": 0.9768145161290323
+      },
+      {
+        "obj_id": "s16129",
+        "category": "bottle",
+        "n_points_used": 9910,
+        "n_parts": 2,
+        "acc_norm": 0.9969727547931383,
+        "acc_raw": 0.9959636730575177
+      },
+      {
+        "obj_id": "s16135",
+        "category": "bottle",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 0.9989994997498749,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s20101",
+        "category": "knife",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20102",
+        "category": "knife",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20104",
+        "category": "knife",
+        "n_points_used": 9994,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s20110",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s20114",
+        "category": "knife",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20120",
+        "category": "knife",
+        "n_points_used": 9973,
+        "n_parts": 2,
+        "acc_norm": 0.9994987468671679,
+        "acc_raw": 0.9929824561403509
+      },
+      {
+        "obj_id": "s20121",
+        "category": "knife",
+        "n_points_used": 10000,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20128",
+        "category": "knife",
+        "n_points_used": 9988,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "s20132",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s20137",
+        "category": "knife",
+        "n_points_used": 9994,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20146",
+        "category": "knife",
+        "n_points_used": 9984,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20148",
+        "category": "knife",
+        "n_points_used": 9994,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s20153",
+        "category": "knife",
+        "n_points_used": 9985,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "s20154",
+        "category": "knife",
+        "n_points_used": 9989,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9884884884884885
+      },
+      {
+        "obj_id": "s20157",
+        "category": "knife",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s20173",
+        "category": "knife",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "s20178",
+        "category": "knife",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9989994997498749
+      },
+      {
+        "obj_id": "s20185",
+        "category": "knife",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99949924887331
+      },
+      {
+        "obj_id": "s20193",
+        "category": "knife",
+        "n_points_used": 9989,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "s20197",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s20199",
+        "category": "knife",
+        "n_points_used": 9988,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s20200",
+        "category": "knife",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.9959939909864797
+      },
+      {
+        "obj_id": "s20201",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20206",
+        "category": "knife",
+        "n_points_used": 9989,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20214",
+        "category": "knife",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.9959939909864797
+      },
+      {
+        "obj_id": "s20219",
+        "category": "knife",
+        "n_points_used": 9996,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s20237",
+        "category": "knife",
+        "n_points_used": 9984,
+        "n_parts": 2,
+        "acc_norm": 0.9969954932398598,
+        "acc_raw": 0.9924887330996495
+      },
+      {
+        "obj_id": "s20240",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s20244",
+        "category": "knife",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20247",
+        "category": "knife",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 0.99899849774662
+      },
+      {
+        "obj_id": "s20250",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 0.99899849774662,
+        "acc_raw": 0.9964947421131698
+      },
+      {
+        "obj_id": "s20257",
+        "category": "knife",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 0.9994994994994995,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "s20258",
+        "category": "knife",
+        "n_points_used": 9995,
+        "n_parts": 2,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s20261",
+        "category": "knife",
+        "n_points_used": 9986,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20276",
+        "category": "knife",
+        "n_points_used": 9974,
+        "n_parts": 2,
+        "acc_norm": 0.9994987468671679,
+        "acc_raw": 0.9939849624060151
+      },
+      {
+        "obj_id": "s20279",
+        "category": "knife",
+        "n_points_used": 9993,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20282",
+        "category": "knife",
+        "n_points_used": 9988,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s20284",
+        "category": "knife",
+        "n_points_used": 9991,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9984984984984985
+      },
+      {
+        "obj_id": "s20286",
+        "category": "knife",
+        "n_points_used": 9995,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20288",
+        "category": "knife",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9974974974974975
+      },
+      {
+        "obj_id": "s20297",
+        "category": "knife",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9944944944944945
+      },
+      {
+        "obj_id": "s20301",
+        "category": "knife",
+        "n_points_used": 9984,
+        "n_parts": 2,
+        "acc_norm": 0.99949924887331,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20305",
+        "category": "knife",
+        "n_points_used": 9987,
+        "n_parts": 2,
+        "acc_norm": 0.9984977466199298,
+        "acc_raw": 0.9979969954932398
+      },
+      {
+        "obj_id": "s20306",
+        "category": "knife",
+        "n_points_used": 9999,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20307",
+        "category": "knife",
+        "n_points_used": 9983,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20316",
+        "category": "knife",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.997997997997998
+      },
+      {
+        "obj_id": "s20317",
+        "category": "knife",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.998998998998999
+      },
+      {
+        "obj_id": "s20319",
+        "category": "knife",
+        "n_points_used": 9992,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s20326",
+        "category": "knife",
+        "n_points_used": 9979,
+        "n_parts": 2,
+        "acc_norm": 0.998997995991984,
+        "acc_raw": 0.9954909819639278
+      },
+      {
+        "obj_id": "s20334",
+        "category": "knife",
+        "n_points_used": 9976,
+        "n_parts": 2,
+        "acc_norm": 0.9994987468671679,
+        "acc_raw": 0.9984962406015038
+      },
+      {
+        "obj_id": "s20340",
+        "category": "knife",
+        "n_points_used": 9990,
+        "n_parts": 2,
+        "acc_norm": 0.998998998998999,
+        "acc_raw": 0.9974974974974975
+      },
+      {
+        "obj_id": "s20352",
+        "category": "knife",
+        "n_points_used": 9998,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s20353",
+        "category": "knife",
+        "n_points_used": 9997,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s20354",
+        "category": "knife",
+        "n_points_used": 9998,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9995
+      },
+      {
+        "obj_id": "s20361",
+        "category": "knife",
+        "n_points_used": 9999,
+        "n_parts": 2,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9995
+      },
+      {
+        "obj_id": "s41107",
+        "category": "headphones",
+        "n_points_used": 9990,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994994994994995
+      },
+      {
+        "obj_id": "s41112",
+        "category": "headphones",
+        "n_points_used": 9983,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s41117",
+        "category": "headphones",
+        "n_points_used": 9974,
+        "n_parts": 3,
+        "acc_norm": 0.9974937343358395,
+        "acc_raw": 0.9969924812030075
+      },
+      {
+        "obj_id": "s41118",
+        "category": "headphones",
+        "n_points_used": 9997,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 1.0
+      },
+      {
+        "obj_id": "s41119",
+        "category": "headphones",
+        "n_points_used": 9970,
+        "n_parts": 3,
+        "acc_norm": 0.9984954864593781,
+        "acc_raw": 0.9989969909729187
+      },
+      {
+        "obj_id": "s41126",
+        "category": "headphones",
+        "n_points_used": 9996,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s41131",
+        "category": "headphones",
+        "n_points_used": 9993,
+        "n_parts": 3,
+        "acc_norm": 0.9994997498749375,
+        "acc_raw": 0.9994997498749375
+      },
+      {
+        "obj_id": "s41139",
+        "category": "headphones",
+        "n_points_used": 9971,
+        "n_parts": 3,
+        "acc_norm": 1.0,
+        "acc_raw": 0.9984954864593781
+      },
+      {
+        "obj_id": "s41145",
+        "category": "headphones",
+        "n_points_used": 9973,
+        "n_parts": 3,
+        "acc_norm": 0.9984962406015038,
+        "acc_raw": 0.9994987468671679
+      },
+      {
+        "obj_id": "s50103",
+        "category": "camera",
+        "n_points_used": 9952,
+        "n_parts": 3,
+        "acc_norm": 0.9959798994974874,
+        "acc_raw": 0.9984924623115577
+      },
+      {
+        "obj_id": "s50111",
+        "category": "camera",
+        "n_points_used": 9933,
+        "n_parts": 3,
+        "acc_norm": 0.995973829894313,
+        "acc_raw": 0.9989934574735783
+      },
+      {
+        "obj_id": "s50117",
+        "category": "camera",
+        "n_points_used": 9932,
+        "n_parts": 3,
+        "acc_norm": 0.9959718026183283,
+        "acc_raw": 0.9969788519637462
+      },
+      {
+        "obj_id": "s50127",
+        "category": "camera",
+        "n_points_used": 9943,
+        "n_parts": 3,
+        "acc_norm": 0.995475113122172,
+        "acc_raw": 0.9984917043740573
+      },
+      {
+        "obj_id": "s50128",
+        "category": "camera",
+        "n_points_used": 9927,
+        "n_parts": 3,
+        "acc_norm": 0.9984886649874055,
+        "acc_raw": 0.998992443324937
+      },
+      {
+        "obj_id": "s50131",
+        "category": "camera",
+        "n_points_used": 9963,
+        "n_parts": 3,
+        "acc_norm": 0.9979929754139488,
+        "acc_raw": 0.9964877069744105
+      },
+      {
+        "obj_id": "s50142",
+        "category": "camera",
+        "n_points_used": 9927,
+        "n_parts": 3,
+        "acc_norm": 0.9954659949622167,
+        "acc_raw": 0.996977329974811
+      },
+      {
+        "obj_id": "s50146",
+        "category": "camera",
+        "n_points_used": 9953,
+        "n_parts": 3,
+        "acc_norm": 0.9979909593169262,
+        "acc_raw": 0.9979909593169262
+      },
+      {
+        "obj_id": "s50151",
+        "category": "camera",
+        "n_points_used": 9937,
+        "n_parts": 3,
+        "acc_norm": 0.9914443885254152,
+        "acc_raw": 0.9964771011575239
+      },
+      {
+        "obj_id": "s50155",
+        "category": "camera",
+        "n_points_used": 9952,
+        "n_parts": 3,
+        "acc_norm": 0.9979899497487437,
+        "acc_raw": 0.9984924623115577
+      },
+      {
+        "obj_id": "s50156",
+        "category": "camera",
+        "n_points_used": 9959,
+        "n_parts": 3,
+        "acc_norm": 0.9994979919678715,
+        "acc_raw": 0.998995983935743
+      }
+    ],
+    "skipped": [
+      {
+        "obj_id": "s10149",
+        "category": "mug",
+        "reason": "single-part after filtering (part_vocab=['mug_body'])"
+      },
+      {
+        "obj_id": "s11103",
+        "category": "cup",
+        "reason": "single-part after filtering (part_vocab=['cup_body'])"
+      },
+      {
+        "obj_id": "s11106",
+        "category": "cup",
+        "reason": "single-part after filtering (part_vocab=['cup_body'])"
+      },
+      {
+        "obj_id": "s11117",
+        "category": "cup",
+        "reason": "single-part after filtering (part_vocab=['cup_body'])"
+      },
+      {
+        "obj_id": "s12108",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12111",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12114",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12115",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12116",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12119",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12127",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12138",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12141",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12142",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12145",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12156",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12165",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12167",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12171",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12178",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12182",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12191",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s12200",
+        "category": "bowl",
+        "reason": "single-part after filtering (part_vocab=['bowl_body'])"
+      },
+      {
+        "obj_id": "s15134",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15136",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15282",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15304",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15308",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15318",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15347",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15374",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15378",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15410",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15426",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15483",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15484",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15500",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15514",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15543",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15554",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15559",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15608",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15619",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s15644",
+        "category": "cylinder_bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      },
+      {
+        "obj_id": "s16128",
+        "category": "bottle",
+        "reason": "single-part after filtering (part_vocab=['bottle_body'])"
+      }
+    ],
+    "category_summary": {
+      "binoculars": {
+        "n_objects": 6,
+        "mean_acc_norm": 0.9985783554793164,
+        "mean_acc_raw": 0.9990801526370845
+      },
+      "bottle": {
+        "n_objects": 9,
+        "mean_acc_norm": 0.9977018834215939,
+        "mean_acc_raw": 0.9923931504185572
+      },
+      "camera": {
+        "n_objects": 11,
+        "mean_acc_norm": 0.9965701427322572,
+        "mean_acc_raw": 0.9979427693744408
+      },
+      "cylinder_bottle": {
+        "n_objects": 83,
+        "mean_acc_norm": 0.9992597672515237,
+        "mean_acc_raw": 0.9981175194134859
+      },
+      "eyeglasses": {
+        "n_objects": 21,
+        "mean_acc_norm": 0.9990459722144559,
+        "mean_acc_raw": 0.9994037237969169
+      },
+      "flashlight": {
+        "n_objects": 3,
+        "mean_acc_norm": 0.9994990816217647,
+        "mean_acc_raw": 0.9993320809537619
+      },
+      "frying_pan": {
+        "n_objects": 1,
+        "mean_acc_norm": 1.0,
+        "mean_acc_raw": 1.0
+      },
+      "game_controller": {
+        "n_objects": 2,
+        "mean_acc_norm": 0.9942282930014086,
+        "mean_acc_raw": 0.998243097830358
+      },
+      "hammer": {
+        "n_objects": 3,
+        "mean_acc_norm": 0.9998332499583125,
+        "mean_acc_raw": 0.9996664164581457
+      },
+      "headphones": {
+        "n_objects": 9,
+        "mean_acc_norm": 0.9993316901412955,
+        "mean_acc_raw": 0.9991647449724275
+      },
+      "knife": {
+        "n_objects": 57,
+        "mean_acc_norm": 0.9996398544877113,
+        "mean_acc_raw": 0.9985241806027796
+      },
+      "lightbulb": {
+        "n_objects": 2,
+        "mean_acc_norm": 0.9994992483710528,
+        "mean_acc_raw": 1.0
+      },
+      "lotion_bottle": {
+        "n_objects": 4,
+        "mean_acc_norm": 0.9982451112736707,
+        "mean_acc_raw": 0.9987473680430383
+      },
+      "marker": {
+        "n_objects": 13,
+        "mean_acc_norm": 0.999227265037634,
+        "mean_acc_raw": 0.9992655306487366
+      },
+      "mouse": {
+        "n_objects": 1,
+        "mean_acc_norm": 0.9959819186338523,
+        "mean_acc_raw": 0.9989954796584631
+      },
+      "mug": {
+        "n_objects": 32,
+        "mean_acc_norm": 0.9988419493806401,
+        "mean_acc_raw": 0.9960093385790025
+      },
+      "pincer": {
+        "n_objects": 1,
+        "mean_acc_norm": 1.0,
+        "mean_acc_raw": 0.999498997995992
+      },
+      "power_drill": {
+        "n_objects": 1,
+        "mean_acc_norm": 0.9929577464788732,
+        "mean_acc_raw": 0.9989939637826962
+      },
+      "scissor": {
+        "n_objects": 1,
+        "mean_acc_norm": 1.0,
+        "mean_acc_raw": 0.9989994997498749
+      },
+      "screwdriver": {
+        "n_objects": 1,
+        "mean_acc_norm": 0.9994997498749375,
+        "mean_acc_raw": 0.9989994997498749
+      },
+      "squeeze_tube": {
+        "n_objects": 1,
+        "mean_acc_norm": 1.0,
+        "mean_acc_raw": 1.0
+      },
+      "teapot": {
+        "n_objects": 4,
+        "mean_acc_norm": 0.9976151462945533,
+        "mean_acc_raw": 0.9988705447726026
+      },
+      "toothbrush": {
+        "n_objects": 1,
+        "mean_acc_norm": 0.9989974937343359,
+        "mean_acc_raw": 0.9989974937343359
+      },
+      "trigger_sprayer": {
+        "n_objects": 2,
+        "mean_acc_norm": 0.9979934784276295,
+        "mean_acc_raw": 0.9984952345741424
+      },
+      "wineglass": {
+        "n_objects": 4,
+        "mean_acc_norm": 0.9988721175429796,
+        "mean_acc_raw": 0.9991228697997498
+      },
+      "wrench": {
+        "n_objects": 1,
+        "mean_acc_norm": 0.9994994994994995,
+        "mean_acc_raw": 0.9994994994994995
+      }
+    },
+    "macro_mean_acc_norm": 0.998496885186896,
+    "macro_mean_acc_raw": 0.9987062752709988,
+    "micro_mean_acc_norm": 0.9989972388242803,
+    "micro_mean_acc_raw": 0.9980918010858099,
+    "n_objects_evaluated": 274,
+    "n_objects_skipped": 45
+  },
+  "task_b": {
+    "train_knife_objects": [
+      "C20001",
+      "S20001",
+      "S20005",
+      "S20021",
+      "S20022",
+      "a20501",
+      "a20502",
+      "a20503",
+      "a20504",
+      "a20505",
+      "a20506",
+      "a20507",
+      "a20508",
+      "a20511",
+      "a20512",
+      "a20513",
+      "a20514",
+      "a20515",
+      "a20516",
+      "a20517"
+    ],
+    "n_train_objects": 20,
+    "test_knife_objects": [
+      "a20500",
+      "a20510",
+      "s20101",
+      "s20102",
+      "s20104",
+      "s20110",
+      "s20114",
+      "s20120",
+      "s20121",
+      "s20128",
+      "s20132",
+      "s20137",
+      "s20146",
+      "s20148",
+      "s20153",
+      "s20154",
+      "s20157",
+      "s20173",
+      "s20178",
+      "s20185",
+      "s20193",
+      "s20197",
+      "s20199",
+      "s20200",
+      "s20201",
+      "s20206",
+      "s20214",
+      "s20219",
+      "s20237",
+      "s20240",
+      "s20244",
+      "s20247",
+      "s20250",
+      "s20257",
+      "s20258",
+      "s20261",
+      "s20276",
+      "s20279",
+      "s20282",
+      "s20284",
+      "s20286",
+      "s20288",
+      "s20297",
+      "s20301",
+      "s20305",
+      "s20306",
+      "s20307",
+      "s20316",
+      "s20317",
+      "s20319",
+      "s20326",
+      "s20334",
+      "s20340",
+      "s20352",
+      "s20353",
+      "s20354",
+      "s20361"
+    ],
+    "n_test_objects": 57,
+    "norm": {
+      "per_object": [
+        {
+          "obj_id": "a20500",
+          "acc": 0.9953981592637055
+        },
+        {
+          "obj_id": "a20510",
+          "acc": 0.9976965448172258
+        },
+        {
+          "obj_id": "s20101",
+          "acc": 0.918426583925533
+        },
+        {
+          "obj_id": "s20102",
+          "acc": 0.9959943921490086
+        },
+        {
+          "obj_id": "s20104",
+          "acc": 0.9524714828897338
+        },
+        {
+          "obj_id": "s20110",
+          "acc": 0.9536211559651407
+        },
+        {
+          "obj_id": "s20114",
+          "acc": 0.9648648648648649
+        },
+        {
+          "obj_id": "s20120",
+          "acc": 0.8526020254687656
+        },
+        {
+          "obj_id": "s20121",
+          "acc": 0.9968
+        },
+        {
+          "obj_id": "s20128",
+          "acc": 0.9529435322386864
+        },
+        {
+          "obj_id": "s20132",
+          "acc": 0.9905839927877391
+        },
+        {
+          "obj_id": "s20137",
+          "acc": 0.988893336001601
+        },
+        {
+          "obj_id": "s20146",
+          "acc": 0.9488181089743589
+        },
+        {
+          "obj_id": "s20148",
+          "acc": 0.9290574344606765
+        },
+        {
+          "obj_id": "s20153",
+          "acc": 0.9968953430145218
+        },
+        {
+          "obj_id": "s20154",
+          "acc": 0.9921914105516068
+        },
+        {
+          "obj_id": "s20157",
+          "acc": 0.9907917125412872
+        },
+        {
+          "obj_id": "s20173",
+          "acc": 0.9970962250926204
+        },
+        {
+          "obj_id": "s20178",
+          "acc": 0.9454618232762934
+        },
+        {
+          "obj_id": "s20185",
+          "acc": 0.992088924494292
+        },
+        {
+          "obj_id": "s20193",
+          "acc": 0.9917909700670737
+        },
+        {
+          "obj_id": "s20197",
+          "acc": 0.9916858659721527
+        },
+        {
+          "obj_id": "s20199",
+          "acc": 0.8630356427713256
+        },
+        {
+          "obj_id": "s20200",
+          "acc": 0.9900871132472214
+        },
+        {
+          "obj_id": "s20201",
+          "acc": 0.45877992587398575
+        },
+        {
+          "obj_id": "s20206",
+          "acc": 0.9860846931624787
+        },
+        {
+          "obj_id": "s20214",
+          "acc": 0.9708621207569841
+        },
+        {
+          "obj_id": "s20219",
+          "acc": 0.8982593037214885
+        },
+        {
+          "obj_id": "s20237",
+          "acc": 0.9854767628205128
+        },
+        {
+          "obj_id": "s20240",
+          "acc": 0.993388760893519
+        },
+        {
+          "obj_id": "s20244",
+          "acc": 0.9900900900900901
+        },
+        {
+          "obj_id": "s20247",
+          "acc": 0.9961950535696406
+        },
+        {
+          "obj_id": "s20250",
+          "acc": 0.9749574276269658
+        },
+        {
+          "obj_id": "s20257",
+          "acc": 0.883395055549995
+        },
+        {
+          "obj_id": "s20258",
+          "acc": 0.9706853426713357
+        },
+        {
+          "obj_id": "s20261",
+          "acc": 0.9816743440817144
+        },
+        {
+          "obj_id": "s20276",
+          "acc": 0.9011429717264888
+        },
+        {
+          "obj_id": "s20279",
+          "acc": 0.9932953067147003
+        },
+        {
+          "obj_id": "s20282",
+          "acc": 0.9768722466960352
+        },
+        {
+          "obj_id": "s20284",
+          "acc": 0.9953958562706435
+        },
+        {
+          "obj_id": "s20286",
+          "acc": 0.9747873936968484
+        },
+        {
+          "obj_id": "s20288",
+          "acc": 0.9943943943943944
+        },
+        {
+          "obj_id": "s20297",
+          "acc": 0.9309447558046438
+        },
+        {
+          "obj_id": "s20301",
+          "acc": 0.8363381410256411
+        },
+        {
+          "obj_id": "s20305",
+          "acc": 0.9717632922799639
+        },
+        {
+          "obj_id": "s20306",
+          "acc": 0.9881988198819882
+        },
+        {
+          "obj_id": "s20307",
+          "acc": 0.9953921666833617
+        },
+        {
+          "obj_id": "s20316",
+          "acc": 0.9101101101101101
+        },
+        {
+          "obj_id": "s20317",
+          "acc": 0.9544635708566853
+        },
+        {
+          "obj_id": "s20319",
+          "acc": 0.9821857485988791
+        },
+        {
+          "obj_id": "s20326",
+          "acc": 0.981561278685239
+        },
+        {
+          "obj_id": "s20334",
+          "acc": 0.9830593424218124
+        },
+        {
+          "obj_id": "s20340",
+          "acc": 0.9915915915915916
+        },
+        {
+          "obj_id": "s20352",
+          "acc": 0.9972994598919784
+        },
+        {
+          "obj_id": "s20353",
+          "acc": 0.9729918975692707
+        },
+        {
+          "obj_id": "s20354",
+          "acc": 0.9957991598319664
+        },
+        {
+          "obj_id": "s20361",
+          "acc": 0.9941994199419942
+        }
+      ],
+      "mean_acc": 0.9579110956197961
+    },
+    "raw": {
+      "per_object": [
+        {
+          "obj_id": "a20500",
+          "acc": 0.9767907162865146
+        },
+        {
+          "obj_id": "a20510",
+          "acc": 0.9811717576364547
+        },
+        {
+          "obj_id": "s20101",
+          "acc": 0.708337503753378
+        },
+        {
+          "obj_id": "s20102",
+          "acc": 0.8581013418786301
+        },
+        {
+          "obj_id": "s20104",
+          "acc": 0.8303982389433661
+        },
+        {
+          "obj_id": "s20110",
+          "acc": 0.7857357507763197
+        },
+        {
+          "obj_id": "s20114",
+          "acc": 0.8776776776776777
+        },
+        {
+          "obj_id": "s20120",
+          "acc": 0.8291386744209366
+        },
+        {
+          "obj_id": "s20121",
+          "acc": 0.938
+        },
+        {
+          "obj_id": "s20128",
+          "acc": 0.7008410092110533
+        },
+        {
+          "obj_id": "s20132",
+          "acc": 0.6514073925673646
+        },
+        {
+          "obj_id": "s20137",
+          "acc": 0.7926756053632179
+        },
+        {
+          "obj_id": "s20146",
+          "acc": 0.7902644230769231
+        },
+        {
+          "obj_id": "s20148",
+          "acc": 0.8042825695417251
+        },
+        {
+          "obj_id": "s20153",
+          "acc": 0.8764146219328993
+        },
+        {
+          "obj_id": "s20154",
+          "acc": 0.9145059565522075
+        },
+        {
+          "obj_id": "s20157",
+          "acc": 0.7906115503953558
+        },
+        {
+          "obj_id": "s20173",
+          "acc": 0.770802042655452
+        },
+        {
+          "obj_id": "s20178",
+          "acc": 0.8460922645852097
+        },
+        {
+          "obj_id": "s20185",
+          "acc": 0.8776286801522131
+        },
+        {
+          "obj_id": "s20193",
+          "acc": 0.9183101411552708
+        },
+        {
+          "obj_id": "s20197",
+          "acc": 0.7677050986677352
+        },
+        {
+          "obj_id": "s20199",
+          "acc": 0.6094313175810974
+        },
+        {
+          "obj_id": "s20200",
+          "acc": 0.7911284670071093
+        },
+        {
+          "obj_id": "s20201",
+          "acc": 0.622458178904137
+        },
+        {
+          "obj_id": "s20206",
+          "acc": 0.5823405746320953
+        },
+        {
+          "obj_id": "s20214",
+          "acc": 0.5950735956743767
+        },
+        {
+          "obj_id": "s20219",
+          "acc": 0.907563025210084
+        },
+        {
+          "obj_id": "s20237",
+          "acc": 0.9468149038461539
+        },
+        {
+          "obj_id": "s20240",
+          "acc": 0.8467394570770309
+        },
+        {
+          "obj_id": "s20244",
+          "acc": 0.9098098098098099
+        },
+        {
+          "obj_id": "s20247",
+          "acc": 0.8653249223991188
+        },
+        {
+          "obj_id": "s20250",
+          "acc": 0.8114795151757989
+        },
+        {
+          "obj_id": "s20257",
+          "acc": 0.9566609948954059
+        },
+        {
+          "obj_id": "s20258",
+          "acc": 0.8302151075537769
+        },
+        {
+          "obj_id": "s20261",
+          "acc": 0.8852393350690967
+        },
+        {
+          "obj_id": "s20276",
+          "acc": 0.7700020052135552
+        },
+        {
+          "obj_id": "s20279",
+          "acc": 0.8389872911037727
+        },
+        {
+          "obj_id": "s20282",
+          "acc": 0.46365638766519823
+        },
+        {
+          "obj_id": "s20284",
+          "acc": 0.9518566710039035
+        },
+        {
+          "obj_id": "s20286",
+          "acc": 0.8255127563781891
+        },
+        {
+          "obj_id": "s20288",
+          "acc": 0.8726726726726727
+        },
+        {
+          "obj_id": "s20297",
+          "acc": 0.8075460368294636
+        },
+        {
+          "obj_id": "s20301",
+          "acc": 0.5510817307692307
+        },
+        {
+          "obj_id": "s20305",
+          "acc": 0.693000901171523
+        },
+        {
+          "obj_id": "s20306",
+          "acc": 0.9387938793879388
+        },
+        {
+          "obj_id": "s20307",
+          "acc": 0.8746869678453371
+        },
+        {
+          "obj_id": "s20316",
+          "acc": 0.6047047047047047
+        },
+        {
+          "obj_id": "s20317",
+          "acc": 0.8435748598879104
+        },
+        {
+          "obj_id": "s20319",
+          "acc": 0.8914131305044035
+        },
+        {
+          "obj_id": "s20326",
+          "acc": 0.8437719210341718
+        },
+        {
+          "obj_id": "s20334",
+          "acc": 0.9526864474739375
+        },
+        {
+          "obj_id": "s20340",
+          "acc": 0.8374374374374375
+        },
+        {
+          "obj_id": "s20352",
+          "acc": 0.8968793758751751
+        },
+        {
+          "obj_id": "s20353",
+          "acc": 0.7384215264579373
+        },
+        {
+          "obj_id": "s20354",
+          "acc": 0.6773354670934186
+        },
+        {
+          "obj_id": "s20361",
+          "acc": 0.9317931793179318
+        }
+      ],
+      "mean_acc": 0.811455922313909
+    }
+  },
+  "task_c": {
+    "objects": [
+      {
+        "obj_id": "C20001",
+        "n_boundary_points": 17,
+        "n_unanimous_points": 9983,
+        "n_centroid_matches_knn_vote": 10,
+        "frac_centroid_matches_knn_vote": 0.5882352941176471,
+        "part_names": [
+          "knife_blade",
+          "knife_handle"
+        ],
+        "detail_sample": [
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": true
+          }
+        ]
+      },
+      {
+        "obj_id": "S20001",
+        "n_boundary_points": 14,
+        "n_unanimous_points": 9986,
+        "n_centroid_matches_knn_vote": 4,
+        "frac_centroid_matches_knn_vote": 0.2857142857142857,
+        "part_names": [
+          "knife_blade",
+          "knife_handle"
+        ],
+        "detail_sample": [
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.6000000238418579,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.800000011920929,
+            "match": true
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.6000000238418579,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_handle",
+            "nearest_centroid": "knife_blade",
+            "agreement": 0.800000011920929,
+            "match": false
+          },
+          {
+            "knn_vote_label": "knife_blade",
+            "nearest_centroid": "knife_handle",
+            "agreement": 0.800000011920929,
+            "match": false
+          }
+        ]
+      }
+    ],
+    "n_candidates_considered": 285,
+    "n_objects_visualized": 2
+  },
+  "verdict": {
+    "a_pass_ge_95pct": true,
+    "b_pass_ge_85pct": true,
+    "verdict": "GO"
+  }
+}

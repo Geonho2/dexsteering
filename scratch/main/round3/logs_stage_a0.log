@@ -1,0 +1,40 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+=== mug ===
+  gen_A: 16 seeds
+  gen_C: 16 seeds
+  smcC_pred: 16 seeds
+  smc_oracle: 16 seeds
+  smc_pred: 16 seeds
+=== wineglass ===
+  gen_A: 16 seeds
+  gen_C: 16 seeds
+  smcC_pred: 16 seeds
+  smc_oracle: 16 seeds
+  smc_pred: 16 seeds
+  smc_pred_lam1: 8 seeds
+  smc_pred_lam4: 8 seeds
+=== flashlight ===
+  gen_A: 16 seeds
+  gen_C: 16 seeds
+  smcC_pred: 16 seeds
+  smc_oracle: 16 seeds
+  smc_pred: 16 seeds
+  smc_pred_lam1: 8 seeds
+  smc_pred_lam4: 8 seeds
+=== trigger_sprayer ===
+  gen_A: 16 seeds
+  gen_C: 16 seeds
+  smcC_pred: 16 seeds
+  smc_oracle: 16 seeds
+  smc_pred: 16 seeds
+=== lotion_pump ===
+  gen_A: 16 seeds
+  gen_C: 16 seeds
+  smcC_pred: 16 seeds
+  smc_oracle: 16 seeds
+  smc_pred: 16 seeds
+saved -> /workspace/dexter/scratch/main/round3/gt_metrics.json

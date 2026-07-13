@@ -1,0 +1,12 @@
+{
+  "prompt_C": "To grasp a wineglass, use three fingers to hold the stem securely. Avoid touching the bowl.",
+  "parse_ok": false,
+  "pattern_id": -1,
+  "grasping_part_raw": "",
+  "forbidden_part_raw": "",
+  "resolved_target": "wineglass_stem",
+  "resolved_avoid": "wineglass_bowl",
+  "grip_prompt": "To use a wineglass, grip the stem.",
+  "used_fallback": true,
+  "fallback_reason": "no_pattern_match"
+}

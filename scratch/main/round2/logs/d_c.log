@@ -1,0 +1,17 @@
+=== mug ===
+  gen_A    n= 64  P(clean)=0.156  P(sim-success)=0.547  P(both)=0.031
+  gen_C    n= 64  P(clean)=0.078  P(sim-success)=0.609  P(both)=0.031
+=== wineglass ===
+  gen_A    n= 64  P(clean)=0.375  P(sim-success)=0.516  P(both)=0.172
+  gen_C    n= 64  P(clean)=0.312  P(sim-success)=0.609  P(both)=0.203
+=== flashlight ===
+  gen_A    n= 64  P(clean)=0.828  P(sim-success)=0.188  P(both)=0.141
+  gen_C    n= 64  P(clean)=0.484  P(sim-success)=0.109  P(both)=0.078
+=== trigger_sprayer ===
+  gen_A    n= 64  P(clean)=0.469  P(sim-success)=0.641  P(both)=0.344
+  gen_C    n= 64  P(clean)=0.188  P(sim-success)=0.594  P(both)=0.094
+=== lotion_pump ===
+  gen_A    n= 64  P(clean)=0.328  P(sim-success)=0.516  P(both)=0.156
+  gen_C    n= 64  P(clean)=0.172  P(sim-success)=0.406  P(both)=0.016
+
+saved -> /workspace/dexter/scratch/main/round2/diag/d_c_population.json

@@ -1,0 +1,557 @@
+{
+  "accuracy": 0.9818181818181818,
+  "n_total": 55,
+  "n_correct": 54,
+  "detail": [
+    {
+      "entry_idx": 0,
+      "link": "rh_ffmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.014380605891346931,
+      "score_handle": 0.5531160831451416,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 0,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.009002212435007095,
+      "score_handle": 0.09982844442129135,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 0,
+      "link": "rh_rfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.008330856449902058,
+      "score_handle": 0.9934645295143127,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 0,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.029278689995408058,
+      "score_handle": 0.9962295889854431,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 1,
+      "link": "rh_ffmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0005729380063712597,
+      "score_handle": 0.29300612211227417,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 1,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.004427740816026926,
+      "score_handle": 0.9339662194252014,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 1,
+      "link": "rh_mfproximal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.042055170983076096,
+      "score_handle": 0.9620493054389954,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 1,
+      "link": "rh_lfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.007502935826778412,
+      "score_handle": 0.9953567385673523,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 1,
+      "link": "rh_thdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.004813963547348976,
+      "score_handle": 0.9884103536605835,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 2,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.993209183216095,
+      "score_handle": 0.0010119341313838959,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 2,
+      "link": "rh_mfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0008317774045281112,
+      "score_handle": 0.8056682348251343,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 3,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.512245774269104,
+      "score_handle": 0.4269065260887146,
+      "predicted": "knife_blade",
+      "correct": false
+    },
+    {
+      "entry_idx": 3,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9770511984825134,
+      "score_handle": 0.23110492527484894,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 3,
+      "link": "rh_mfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0015372817870229483,
+      "score_handle": 0.36725306510925293,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 4,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9987496137619019,
+      "score_handle": 0.00207877648063004,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 4,
+      "link": "rh_mfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.00029170719790272415,
+      "score_handle": 0.04900844767689705,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 4,
+      "link": "rh_mfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0006983674829825759,
+      "score_handle": 0.4447084665298462,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 4,
+      "link": "rh_lfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.019358288496732712,
+      "score_handle": 0.991904079914093,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 4,
+      "link": "rh_thdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.005226755980402231,
+      "score_handle": 0.937925398349762,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 5,
+      "link": "rh_ffmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0024895286187529564,
+      "score_handle": 0.15528522431850433,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 5,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0010183864505961537,
+      "score_handle": 0.22895047068595886,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 5,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.024899721145629883,
+      "score_handle": 0.992966890335083,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 5,
+      "link": "rh_thdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.003624677425250411,
+      "score_handle": 0.9927258491516113,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 6,
+      "link": "rh_mfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.04293730482459068,
+      "score_handle": 0.9789327383041382,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 6,
+      "link": "rh_rfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.020508870482444763,
+      "score_handle": 0.9719296097755432,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 6,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.013173164799809456,
+      "score_handle": 0.9861012101173401,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 7,
+      "link": "rh_ffproximal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.07010308653116226,
+      "score_handle": 0.9811712503433228,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 7,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0025293445214629173,
+      "score_handle": 0.8273546099662781,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 7,
+      "link": "rh_mfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.031337860971689224,
+      "score_handle": 0.9928303360939026,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 7,
+      "link": "rh_rfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.007593214511871338,
+      "score_handle": 0.9933884143829346,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 7,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.02267916314303875,
+      "score_handle": 0.989709198474884,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 7,
+      "link": "rh_thdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0037193773314356804,
+      "score_handle": 0.9860867261886597,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 8,
+      "link": "rh_rfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.012295747175812721,
+      "score_handle": 0.9732306599617004,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 8,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.018646351993083954,
+      "score_handle": 0.9700837135314941,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 9,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9896238446235657,
+      "score_handle": 0.0010588121367618442,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 9,
+      "link": "rh_lfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.029013467952609062,
+      "score_handle": 0.9836855530738831,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 9,
+      "link": "rh_thdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.010504825972020626,
+      "score_handle": 0.9925752878189087,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 10,
+      "link": "rh_mfmiddle",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.08423921465873718,
+      "score_handle": 0.5616154074668884,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 10,
+      "link": "rh_mfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.10065716505050659,
+      "score_handle": 0.8601828217506409,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 10,
+      "link": "rh_rfproximal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.010953417047858238,
+      "score_handle": 0.9032816886901855,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 10,
+      "link": "rh_lfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.007777838036417961,
+      "score_handle": 0.9949156045913696,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 10,
+      "link": "rh_thdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.0032293107360601425,
+      "score_handle": 0.9902350902557373,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 11,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.005034670699387789,
+      "score_handle": 0.9664645791053772,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 11,
+      "link": "rh_thdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9971436858177185,
+      "score_handle": 0.0026170997880399227,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 12,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9990274906158447,
+      "score_handle": 0.0010713821975514293,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 12,
+      "link": "rh_mfdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.998482882976532,
+      "score_handle": 0.00041053121094591916,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 12,
+      "link": "rh_lfmetacarpal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9216968417167664,
+      "score_handle": 0.000672274618409574,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 12,
+      "link": "rh_thdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9973703622817993,
+      "score_handle": 0.0007935892208479345,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 13,
+      "link": "rh_ffmiddle",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9967898726463318,
+      "score_handle": 0.0068343267776072025,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 13,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9949960708618164,
+      "score_handle": 0.0020104905124753714,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 13,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.998607337474823,
+      "score_handle": 0.0004383655614219606,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 13,
+      "link": "rh_thdistal",
+      "gt_label": "knife_blade",
+      "gt_agreement": 1.0,
+      "score_blade": 0.9979956150054932,
+      "score_handle": 0.0006324198329821229,
+      "predicted": "knife_blade",
+      "correct": true
+    },
+    {
+      "entry_idx": 14,
+      "link": "rh_ffdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.014845109544694424,
+      "score_handle": 0.5563730001449585,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 14,
+      "link": "rh_rfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.01680089719593525,
+      "score_handle": 0.9961665272712708,
+      "predicted": "knife_handle",
+      "correct": true
+    },
+    {
+      "entry_idx": 14,
+      "link": "rh_lfdistal",
+      "gt_label": "knife_handle",
+      "gt_agreement": 1.0,
+      "score_blade": 0.01471162773668766,
+      "score_handle": 0.9958245754241943,
+      "predicted": "knife_handle",
+      "correct": true
+    }
+  ]
+}

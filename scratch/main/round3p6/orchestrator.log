@@ -1,0 +1,257 @@
+[2026-07-12 04:08:52] ORCH: Phase 3 generation start (candidates=lm2_lp2,lm4_lp2 seeds 0-7)
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+mug/smc_pred_hingebi_lm2_lp2/seed0 ok n_resample=0 n_unique_anc=16 (18.0s)
+mug/smc_pred_hingebi_lm2_lp2/seed1 ok n_resample=2 n_unique_anc=3 (15.2s)
+mug/smc_pred_hingebi_lm2_lp2/seed2 ok n_resample=2 n_unique_anc=7 (14.8s)
+mug/smc_pred_hingebi_lm2_lp2/seed3 ok n_resample=1 n_unique_anc=6 (14.6s)
+mug/smc_pred_hingebi_lm2_lp2/seed4 ok n_resample=2 n_unique_anc=5 (19.7s)
+mug/smc_pred_hingebi_lm2_lp2/seed5 ok n_resample=0 n_unique_anc=16 (25.3s)
+mug/smc_pred_hingebi_lm2_lp2/seed6 ok n_resample=0 n_unique_anc=16 (14.9s)
+mug/smc_pred_hingebi_lm2_lp2/seed7 ok n_resample=1 n_unique_anc=9 (14.6s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed1 ok n_resample=2 n_unique_anc=2 (19.5s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed2 ok n_resample=2 n_unique_anc=4 (15.7s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed3 ok n_resample=1 n_unique_anc=10 (20.8s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed4 ok n_resample=0 n_unique_anc=16 (18.0s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed5 ok n_resample=0 n_unique_anc=16 (16.8s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed6 ok n_resample=5 n_unique_anc=3 (17.3s)
+wineglass/smc_pred_hingebi_lm2_lp2/seed7 ok n_resample=4 n_unique_anc=2 (18.0s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed0 ok n_resample=0 n_unique_anc=16 (17.3s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed1 ok n_resample=3 n_unique_anc=4 (29.3s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed2 ok n_resample=0 n_unique_anc=16 (18.9s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed3 ok n_resample=2 n_unique_anc=2 (22.2s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed4 ok n_resample=0 n_unique_anc=16 (25.8s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed5 ok n_resample=0 n_unique_anc=16 (27.1s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed6 ok n_resample=3 n_unique_anc=3 (24.0s)
+flashlight/smc_pred_hingebi_lm2_lp2/seed7 ok n_resample=2 n_unique_anc=5 (20.2s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed0 ok n_resample=2 n_unique_anc=7 (12.8s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed1 ok n_resample=3 n_unique_anc=2 (14.2s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed2 ok n_resample=2 n_unique_anc=5 (13.8s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed3 ok n_resample=2 n_unique_anc=4 (14.0s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed4 ok n_resample=3 n_unique_anc=3 (14.3s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed5 ok n_resample=2 n_unique_anc=6 (13.7s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed6 ok n_resample=3 n_unique_anc=3 (14.0s)
+trigger_sprayer/smc_pred_hingebi_lm2_lp2/seed7 ok n_resample=5 n_unique_anc=1 (15.7s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed0 ok n_resample=2 n_unique_anc=5 (13.6s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed1 ok n_resample=1 n_unique_anc=12 (16.1s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed2 ok n_resample=3 n_unique_anc=3 (13.9s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed3 ok n_resample=2 n_unique_anc=2 (14.0s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed4 ok n_resample=5 n_unique_anc=1 (14.6s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed5 ok n_resample=2 n_unique_anc=6 (16.5s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed6 ok n_resample=3 n_unique_anc=3 (15.6s)
+lotion_pump/smc_pred_hingebi_lm2_lp2/seed7 ok n_resample=3 n_unique_anc=3 (14.1s)
+mug/smc_pred_hingebi_lm4_lp2/seed0 ok n_resample=1 n_unique_anc=7 (17.0s)
+mug/smc_pred_hingebi_lm4_lp2/seed1 ok n_resample=2 n_unique_anc=5 (16.2s)
+mug/smc_pred_hingebi_lm4_lp2/seed2 ok n_resample=2 n_unique_anc=6 (16.1s)
+mug/smc_pred_hingebi_lm4_lp2/seed3 ok n_resample=2 n_unique_anc=5 (14.0s)
+mug/smc_pred_hingebi_lm4_lp2/seed4 ok n_resample=2 n_unique_anc=6 (21.5s)
+mug/smc_pred_hingebi_lm4_lp2/seed5 ok n_resample=4 n_unique_anc=2 (29.1s)
+mug/smc_pred_hingebi_lm4_lp2/seed6 ok n_resample=1 n_unique_anc=7 (15.0s)
+mug/smc_pred_hingebi_lm4_lp2/seed7 ok n_resample=1 n_unique_anc=7 (15.3s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed0 ok n_resample=3 n_unique_anc=3 (17.6s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed1 ok n_resample=3 n_unique_anc=3 (17.8s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed2 ok n_resample=2 n_unique_anc=6 (17.1s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed3 ok n_resample=1 n_unique_anc=7 (15.6s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed4 ok n_resample=0 n_unique_anc=16 (22.2s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed5 ok n_resample=1 n_unique_anc=9 (17.8s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed6 ok n_resample=2 n_unique_anc=6 (18.3s)
+wineglass/smc_pred_hingebi_lm4_lp2/seed7 ok n_resample=3 n_unique_anc=3 (16.8s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed0 ok n_resample=0 n_unique_anc=16 (25.0s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed1 ok n_resample=3 n_unique_anc=3 (27.2s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed2 ok n_resample=0 n_unique_anc=16 (20.5s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed3 ok n_resample=2 n_unique_anc=3 (22.6s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed4 ok n_resample=1 n_unique_anc=9 (24.4s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed5 ok n_resample=2 n_unique_anc=5 (21.9s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed6 ok n_resample=1 n_unique_anc=6 (19.9s)
+flashlight/smc_pred_hingebi_lm4_lp2/seed7 ok n_resample=3 n_unique_anc=1 (23.0s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed0 ok n_resample=2 n_unique_anc=8 (17.4s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed1 ok n_resample=2 n_unique_anc=4 (13.4s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed2 ok n_resample=4 n_unique_anc=3 (15.9s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed3 ok n_resample=3 n_unique_anc=4 (13.8s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed4 ok n_resample=2 n_unique_anc=3 (15.7s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed5 ok n_resample=2 n_unique_anc=4 (13.9s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed6 ok n_resample=3 n_unique_anc=5 (19.1s)
+trigger_sprayer/smc_pred_hingebi_lm4_lp2/seed7 ok n_resample=2 n_unique_anc=5 (14.1s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed0 ok n_resample=2 n_unique_anc=6 (26.7s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed1 ok n_resample=3 n_unique_anc=4 (18.3s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed2 ok n_resample=1 n_unique_anc=9 (14.8s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed3 ok n_resample=2 n_unique_anc=4 (18.2s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed4 ok n_resample=2 n_unique_anc=6 (18.6s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed5 ok n_resample=1 n_unique_anc=9 (14.6s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed6 ok n_resample=3 n_unique_anc=3 (16.6s)
+lotion_pump/smc_pred_hingebi_lm4_lp2/seed7 ok n_resample=3 n_unique_anc=1 (16.8s)
+GENERATION COMPLETE (23.7 min) candidates=[(2, 2), (4, 2)] seeds=[0, 1, 2, 3, 4, 5, 6, 7]
+[2026-07-12 04:33:07] ORCH: Phase 4a Isaac eval
+Importing module 'gym_38' (/tmp/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /tmp/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+[p6_isaac] 80 pending
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/0 valid=7/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/1 valid=6/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/2 valid=4/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/3 valid=3/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/4 valid=1/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/5 valid=3/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/6 valid=5/16
+[p6_isaac] mug/smc_pred_hingebi_lm2_lp2/7 valid=5/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/0 valid=5/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/1 valid=8/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/2 valid=6/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/3 valid=5/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/4 valid=0/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/5 valid=2/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/6 valid=3/16
+[p6_isaac] mug/smc_pred_hingebi_lm4_lp2/7 valid=4/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/0 valid=2/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/1 valid=5/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/2 valid=7/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/3 valid=5/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/4 valid=6/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/5 valid=5/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/6 valid=7/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm2_lp2/7 valid=3/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/0 valid=5/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/1 valid=3/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/2 valid=5/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/3 valid=6/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/4 valid=7/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/5 valid=3/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/6 valid=3/16
+[p6_isaac] wineglass/smc_pred_hingebi_lm4_lp2/7 valid=6/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/0 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/1 valid=2/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/2 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/3 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/4 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/5 valid=2/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/6 valid=2/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm2_lp2/7 valid=1/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/0 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/1 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/2 valid=0/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/3 valid=1/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/4 valid=3/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/5 valid=1/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/6 valid=2/16
+[p6_isaac] flashlight/smc_pred_hingebi_lm4_lp2/7 valid=1/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/0 valid=8/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/1 valid=5/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/2 valid=8/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/3 valid=6/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/4 valid=6/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/5 valid=4/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/6 valid=2/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm2_lp2/7 valid=3/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/0 valid=2/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/1 valid=4/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/2 valid=5/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/3 valid=5/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/4 valid=6/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/5 valid=5/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/6 valid=4/16
+[p6_isaac] trigger_sprayer/smc_pred_hingebi_lm4_lp2/7 valid=4/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/0 valid=5/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/1 valid=2/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/2 valid=4/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/3 valid=2/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/4 valid=4/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/5 valid=2/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/6 valid=3/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm2_lp2/7 valid=2/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/0 valid=3/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/1 valid=5/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/2 valid=5/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/3 valid=5/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/4 valid=3/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/5 valid=5/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/6 valid=3/16
+[p6_isaac] lotion_pump/smc_pred_hingebi_lm4_lp2/7 valid=3/16
+[p6_isaac] done
+[2026-07-12 04:42:14] ORCH: Phase 4b GT metrics
+mug/smc_pred_hingebi_lm2_lp2: 8 seeds
+mug/smc_pred_hingebi_lm4_lp2: 8 seeds
+wineglass/smc_pred_hingebi_lm2_lp2: 8 seeds
+wineglass/smc_pred_hingebi_lm4_lp2: 8 seeds
+flashlight/smc_pred_hingebi_lm2_lp2: 8 seeds
+flashlight/smc_pred_hingebi_lm4_lp2: 8 seeds
+trigger_sprayer/smc_pred_hingebi_lm2_lp2: 8 seeds
+trigger_sprayer/smc_pred_hingebi_lm4_lp2: 8 seeds
+lotion_pump/smc_pred_hingebi_lm2_lp2: 8 seeds
+lotion_pump/smc_pred_hingebi_lm4_lp2: 8 seeds
+saved -> /workspace/dexter/scratch/main/round3p6/gt_metrics.json
+[2026-07-12 04:58:04] ORCH: Phase 4c Q1/pen
+[  16.7s] mug: 256 samples
+[  29.4s] wineglass: 256 samples
+[  37.0s] flashlight: 256 samples
+[  50.7s] trigger_sprayer: 256 samples
+[  62.5s] lotion_pump: 256 samples
+saved -> /workspace/dexter/scratch/main/round3p6/analytic_scores.json
+[2026-07-12 04:59:10] ORCH: Phase 5 judge N=8
+=== Phase 5 judge (n8) ===
+baseline BoN-A(R3a+T1) 4pair=0.406 5pair=0.350
+  lm2_lp2: CSR 4pair=0.156 (dBoN=-0.250)  med_nres=2 med_nuniq=5 d3_excl=False miss=0.409 astd=0.289
+  lm4_lp2: CSR 4pair=0.281 (dBoN=-0.125)  med_nres=2 med_nuniq=5 d3_excl=False miss=0.403 astd=0.283
+D2: S*=lm4_lp2 verdict=reframe
+D6_DECISION winner=NONE reason=reframe
+saved -> /workspace/dexter/scratch/main/round3p6/judge_n8.json
+[2026-07-12 04:59:10] ORCH: judge n8 -> D6_DECISION winner=NONE reason=reframe
+[2026-07-12 04:59:10] ORCH: D6 skipped (verdict reframe or no S*)
+[2026-07-12 04:59:10] ORCH: Phase 6 report + viz
+saved -> /workspace/dexter/scratch/main/round3p6/round3p6_report.md
+Traceback (most recent call last):
+  File "/workspace/dexter/scratch/main/round3p6/phase6_viz.py", line 193, in <module>
+    main()
+  File "/workspace/dexter/scratch/main/round3p6/phase6_viz.py", line 177, in main
+    part_secs, mismatches = particle_compare()
+                            ^^^^^^^^^^^^^^^^^^
+  File "/workspace/dexter/scratch/main/round3p6/phase6_viz.py", line 153, in particle_compare
+    bon_samp = json.loads((ROUND3 / pair / "gen_A" / seed / "samples.json").read_text())
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/dexter/scratch/main/round3/wineglass/gen_A/0/samples.json'
+[2026-07-12 04:59:22] ORCH: viz returned 1
+[2026-07-12 04:59:22] ORCH: ALL DONE

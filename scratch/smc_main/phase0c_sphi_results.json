@@ -1,0 +1,68 @@
+{
+  "knife": {
+    "scene": "S20001",
+    "target": "knife_handle",
+    "avoid": "knife_blade",
+    "n_total_xyzc": 10000,
+    "n_target_or_avoid": 10000,
+    "n_target": 8283,
+    "n_avoid": 1717,
+    "accuracy": 0.9954,
+    "iou_target": 0.9944551591128254,
+    "iou_avoid": 0.9737142857142858,
+    "n_mismatch": 46,
+    "iou_avoid_after_erosion_5mm": 1.0,
+    "acc_avoid_after_erosion_5mm": 1.0,
+    "mismatch_boundary_dist_mm": {
+      "n": 46,
+      "q25": 1.7863931770942232,
+      "median": 2.00902197651524,
+      "q75": 2.4125819055566216,
+      "max": 3.769947095926432
+    }
+  },
+  "mug": {
+    "scene": "S10001",
+    "target": "mug_handle",
+    "avoid": "mug_body",
+    "n_total_xyzc": 10000,
+    "n_target_or_avoid": 10000,
+    "n_target": 460,
+    "n_avoid": 9540,
+    "accuracy": 0.996,
+    "iou_target": 0.9136069114470843,
+    "iou_avoid": 0.9958233267202673,
+    "n_mismatch": 40,
+    "iou_avoid_after_erosion_5mm": 1.0,
+    "acc_avoid_after_erosion_5mm": 1.0,
+    "mismatch_boundary_dist_mm": {
+      "n": 40,
+      "q25": 2.4966639463133684,
+      "median": 2.659566124191667,
+      "q75": 2.842203075305718,
+      "max": 3.874289495752635
+    }
+  },
+  "wineglass": {
+    "scene": "C14001",
+    "target": "wineglass_stem",
+    "avoid": "wineglass_bowl",
+    "n_total_xyzc": 10000,
+    "n_target_or_avoid": 8506,
+    "n_target": 584,
+    "n_avoid": 7922,
+    "accuracy": 0.9977662826240301,
+    "iou_target": 0.9683860232945092,
+    "iou_avoid": 0.9976022211004543,
+    "n_mismatch": 19,
+    "iou_avoid_after_erosion_5mm": 1.0,
+    "acc_avoid_after_erosion_5mm": 1.0,
+    "mismatch_boundary_dist_mm": {
+      "n": 19,
+      "q25": 1.8394672737440145,
+      "median": 2.0657097521810055,
+      "q75": 2.564243920850545,
+      "max": 4.545420095825585
+    }
+  }
+}

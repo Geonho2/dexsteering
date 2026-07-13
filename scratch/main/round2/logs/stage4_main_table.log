@@ -1,0 +1,22 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+
+=== mug ===
+  R0 CSR: BoN-A(pred)=0.250 [0.062,0.438]  BoN-C(pred)=0.062 [0.000,0.188]  SMC(decompose-C)(pred)=0.125 [0.000,0.312]  SMC-C(pred)=0.125 [0.000,0.312]
+
+=== wineglass ===
+  R0 CSR: BoN-A(pred)=0.625 [0.375,0.875]  BoN-C(pred)=0.688 [0.438,0.875]  SMC(decompose-C)(pred)=0.438 [0.188,0.688]  SMC-C(pred)=0.188 [0.000,0.375]
+
+=== flashlight ===
+  R0 CSR: BoN-A(pred)=0.125 [0.000,0.312]  BoN-C(pred)=0.125 [0.000,0.312]  SMC(decompose-C)(pred)=0.000 [0.000,0.000]  SMC-C(pred)=0.125 [0.000,0.312]
+
+=== trigger_sprayer ===
+  R0 CSR: BoN-A(pred)=0.375 [0.125,0.625]  BoN-C(pred)=0.438 [0.188,0.688]  SMC(decompose-C)(pred)=0.438 [0.188,0.688]  SMC-C(pred)=0.375 [0.125,0.625]
+
+=== lotion_pump ===
+  R0 CSR: BoN-A(pred)=0.688 [0.438,0.875]  BoN-C(pred)=0.312 [0.123,0.562]  SMC(decompose-C)(pred)=0.312 [0.125,0.562]  SMC-C(pred)=0.375 [0.125,0.625]
+
+saved -> /workspace/dexter/scratch/main/round2/main_table_v2.json

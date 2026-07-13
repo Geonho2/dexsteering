@@ -1,0 +1,297 @@
+{
+  "seed": 777,
+  "n_pairs": 25,
+  "pairs": [
+    {
+      "rank": 0,
+      "cate_id": "headphones",
+      "scene": "s41134",
+      "oakbase_name": "headphones_s134",
+      "target": "left_ear_cap",
+      "avoid": "headband",
+      "prompt_C": "To use a headphones, grip the left ear cap for a secure hold. Avoid touching the headband.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 1,
+      "cate_id": "cylinder_bottle",
+      "scene": "s15448",
+      "oakbase_name": "cylinder_bottle_s448",
+      "target": "bottle_body",
+      "avoid": "bottle_cap",
+      "prompt_C": "To use a cylinder bottle, grip the bottle body for a secure hold. Avoid touching the bottle cap.",
+      "tau_obj_available": true,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 2,
+      "cate_id": "screwdriver",
+      "scene": "O21001",
+      "oakbase_name": "pittsburgh_screwdriver",
+      "target": "screwdriver_handle",
+      "avoid": "screwdriver_tip",
+      "prompt_C": "To use a screwdriver, grip the screwdriver handle for a secure hold. Avoid touching the screwdriver tip.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 3,
+      "cate_id": "pen",
+      "scene": "a29205",
+      "oakbase_name": "marker_pen8",
+      "target": "pen_body",
+      "avoid": "pen_head",
+      "prompt_C": "To use a pen, grip the pen body for a secure hold. Avoid touching the pen head.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 4,
+      "cate_id": "toothbrush",
+      "scene": "C25001",
+      "oakbase_name": "contactpose_toothbrush",
+      "target": "brush_handle",
+      "avoid": "brush_head",
+      "prompt_C": "To use a toothbrush, grip the brush handle for a secure hold. Avoid touching the brush head.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 5,
+      "cate_id": "teapot",
+      "scene": "C13001",
+      "oakbase_name": "contactpose_utah_teapot",
+      "target": "teapot_handle",
+      "avoid": "teapot_spout",
+      "prompt_C": "To use a teapot, grip the teapot handle for a secure hold. Avoid touching the teapot spout.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 6,
+      "cate_id": "knife",
+      "scene": "s20109",
+      "oakbase_name": "knife_s109",
+      "target": "knife_handle",
+      "avoid": "knife_blade",
+      "prompt_C": "To use a knife, grip the knife handle for a secure hold. Avoid touching the knife blade.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 7,
+      "cate_id": "hammer",
+      "scene": "C22001",
+      "oakbase_name": "contactpose_hammer",
+      "target": "hammer_grip",
+      "avoid": "hammer_head",
+      "prompt_C": "To use a hammer, grip the hammer grip for a secure hold. Avoid touching the hammer head.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 8,
+      "cate_id": "fryingpan",
+      "scene": "C26001",
+      "oakbase_name": "contactpose_fryingpan",
+      "target": "pan_handle",
+      "avoid": "pan_body",
+      "prompt_C": "To use a fryingpan, grip the pan handle for a secure hold. Avoid touching the pan body.",
+      "tau_obj_available": true,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 9,
+      "cate_id": "lightbulb",
+      "scene": "o28104",
+      "oakbase_name": "lightbulb_4",
+      "target": "lightbulb_connector",
+      "avoid": "bulb",
+      "prompt_C": "To use a lightbulb, grip the lightbulb connector for a secure hold. Avoid touching the bulb.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 10,
+      "cate_id": "gamecontroller",
+      "scene": "o43111",
+      "oakbase_name": "gamecontroller_maya12",
+      "target": "controller_handles",
+      "avoid": "controller_panel",
+      "prompt_C": "To use a gamecontroller, grip the controller handles for a secure hold. Avoid touching the controller panel.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 11,
+      "cate_id": "mouse",
+      "scene": "C51001",
+      "oakbase_name": "contactpose_mouse",
+      "target": "mouse_body",
+      "avoid": "mouse_control_buttons",
+      "prompt_C": "To use a mouse, grip the mouse body for a secure hold. Avoid touching the mouse control buttons.",
+      "tau_obj_available": true,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 12,
+      "cate_id": "power_drill",
+      "scene": "o27111",
+      "oakbase_name": "drill_11",
+      "target": "drill_grip",
+      "avoid": "drill_trigger",
+      "prompt_C": "To use a power drill, grip the drill grip for a secure hold. Avoid touching the drill trigger.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 13,
+      "cate_id": "bottle",
+      "scene": "s16125",
+      "oakbase_name": "bottle_s125",
+      "target": "bottle_handle",
+      "avoid": "bottle_body",
+      "prompt_C": "To use a bottle, grip the bottle handle for a secure hold. Avoid touching the bottle body.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 14,
+      "cate_id": "flashlight",
+      "scene": "C23001",
+      "oakbase_name": "contactpose_flashlight",
+      "target": "flashlight_handle",
+      "avoid": "bulb_and_reflector",
+      "prompt_C": "To use a flashlight, grip the flashlight handle for a secure hold. Avoid touching the bulb and reflector.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 15,
+      "cate_id": "lotion_pump",
+      "scene": "s02101",
+      "oakbase_name": "lotion_pump_s101",
+      "target": "bottle_handle",
+      "avoid": "pump_head",
+      "prompt_C": "To use a lotion pump, grip the bottle handle for a secure hold. Avoid touching the pump head.",
+      "tau_obj_available": false,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 16,
+      "cate_id": "pincer",
+      "scene": "O36001",
+      "oakbase_name": "stanley_pincer",
+      "target": "pincer_handle",
+      "avoid": "pincer_jaws",
+      "prompt_C": "To use a pincer, grip the pincer handle for a secure hold. Avoid touching the pincer jaws.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 17,
+      "cate_id": "squeezable",
+      "scene": "O03001",
+      "oakbase_name": "toilet_cleanser",
+      "target": "tube_body",
+      "avoid": "tube_cap",
+      "prompt_C": "To use a squeezable, grip the tube body for a secure hold. Avoid touching the tube cap.",
+      "tau_obj_available": true,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 18,
+      "cate_id": "wineglass",
+      "scene": "C14001",
+      "oakbase_name": "contactpose_wineglass",
+      "target": "wineglass_stem",
+      "avoid": "wineglass_bowl",
+      "prompt_C": "To use a wineglass, grip the wineglass stem for a secure hold. Avoid touching the wineglass bowl.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 19,
+      "cate_id": "cameras",
+      "scene": "s50125",
+      "oakbase_name": "cameras_s125",
+      "target": "camera_grip_and_control_panel",
+      "avoid": "camera_lens",
+      "prompt_C": "To use a cameras, grip the camera grip and control panel for a secure hold. Avoid touching the camera lens.",
+      "tau_obj_available": false,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 20,
+      "cate_id": "scissors",
+      "scene": "C35001",
+      "oakbase_name": "contactpose_scissors",
+      "target": "scissor_handle",
+      "avoid": "scissor_blades",
+      "prompt_C": "To use a scissors, grip the scissor handle for a secure hold. Avoid touching the scissor blades.",
+      "tau_obj_available": true,
+      "heuristic_note": "keyword_match"
+    },
+    {
+      "rank": 21,
+      "cate_id": "eyeglasses",
+      "scene": "C40001",
+      "oakbase_name": "contactpose_eyeglasses",
+      "target": "left_temple_arm",
+      "avoid": "lens_and_bridge",
+      "prompt_C": "To use a eyeglasses, grip the left temple arm for a secure hold. Avoid touching the lens and bridge.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 22,
+      "cate_id": "trigger_sprayer",
+      "scene": "s01103",
+      "oakbase_name": "trigger_sprayer_s103",
+      "target": "bottle_body",
+      "avoid": "nozzle",
+      "prompt_C": "To use a trigger sprayer, grip the bottle body for a secure hold. Avoid touching the nozzle.",
+      "tau_obj_available": true,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 23,
+      "cate_id": "binoculars",
+      "scene": "o42128",
+      "oakbase_name": "binoculars_28",
+      "target": "eyepiece",
+      "avoid": "objective_lens",
+      "prompt_C": "To use a binoculars, grip the eyepiece for a secure hold. Avoid touching the objective lens.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    },
+    {
+      "rank": 24,
+      "cate_id": "mug",
+      "scene": "s10153",
+      "oakbase_name": "mug_s153",
+      "target": "mug_handle",
+      "avoid": "mug_body",
+      "prompt_C": "To use a mug, grip the mug handle for a secure hold. Avoid touching the mug body.",
+      "tau_obj_available": false,
+      "heuristic_note": "fallback_alphabetical"
+    }
+  ],
+  "n_tau_obj_available": 15,
+  "object_specific_constant_check": {
+    "constants_used": [
+      "keyword_heuristic(target/avoid)",
+      "seed=777",
+      "s_phi_geometry(tau_obj)"
+    ],
+    "per_object_constants": 0,
+    "passed": true
+  },
+  "caveats": [
+    "25 pairs are pure keyword heuristics, NOT human-reviewed (round2 Stage 5).",
+    "e.g. trigger_sprayer auto-picked avoid='nozzle' by keyword order, not 'trigger'.",
+    "only 15/25 have tau_obj (rest lack GT or empty F_delta) -- R5 uses the 15 tau-ready pairs for CSR.",
+    "human review of target/avoid assignment is an R5 pre-req (approval item)."
+  ]
+}

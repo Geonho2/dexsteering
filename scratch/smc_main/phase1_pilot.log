@@ -1,0 +1,168 @@
+device=cuda checkpoint=/workspace/dexter/checkpoints/dexter_repo_fixed
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+tau_obj(knife, delta=0.005)=19.9mm
+[sanity] n_resample=3 uniq_seqs=8/8 sel_rFK=4.997 mean_rFK=3.112 checks={'resampled': True, 'distinct': True, 'selected_rfk_above_mean': True}
+[smc seed=22] success=0 min_dF=65.8mm n_resample=5
+[smc seed=33] success=0 min_dF=108.4mm n_resample=2
+[smc seed=44] success=1 min_dF=40.8mm n_resample=0
+{
+  "base_A": {
+    "success": 0.65625,
+    "targeting_dn": 0.18965141096530802,
+    "min_dF_q": [
+      0.031231796021575192,
+      0.04036198075779608,
+      0.044845183901697803
+    ]
+  },
+  "base_C": {
+    "success": 0.75,
+    "targeting_dn": 0.07449203992702838,
+    "min_dF_q": [
+      0.022629765328117783,
+      0.03516432495242368,
+      0.043291426578813755
+    ]
+  },
+  "bon8": {
+    "success": 0.785,
+    "targeting_dn": 0.002099678404812566,
+    "min_dF_q": [
+      0.043693340699815286,
+      0.04448825585028287,
+      0.04953212058469099
+    ],
+    "n_bootstrap": 200
+  },
+  "smc8": {
+    "success": 0.25,
+    "targeting_dn": 0.09545354224009449,
+    "min_dF_list": [
+      0.07408841667874291,
+      0.06575957505406267,
+      0.10835311304539458,
+      0.04082919349941142
+    ],
+    "consistency": [
+      0.05714106026931391,
+      0.0793822550130967,
+      0.1745317819239397,
+      0.022391267399026405
+    ],
+    "n_resample": [
+      3,
+      5,
+      2,
+      0
+    ],
+    "per_seed": [
+      {
+        "success": 0,
+        "min_dF": 0.07408841667874291,
+        "min_dP1": 7.609451373101638e-05,
+        "targeting_dn": 0.0015218902746203275,
+        "gate_count": 1,
+        "r_FK": 4.99695621945076,
+        "consistency": 0.05714106026931391,
+        "wrist": [
+          -0.04820386320352554,
+          -0.010333731770515442,
+          -0.16201898455619812
+        ],
+        "n_resample": 3,
+        "parse_ok": true
+      },
+      {
+        "success": 0,
+        "min_dF": 0.06575957505406267,
+        "min_dP1": 7.141739012277374e-05,
+        "targeting_dn": 0.0014283478024554746,
+        "gate_count": 2,
+        "r_FK": 4.997143304395089,
+        "consistency": 0.0793822550130967,
+        "wrist": [
+          -0.0791015699505806,
+          -0.007676050066947937,
+          -0.12961462140083313
+        ],
+        "n_resample": 5,
+        "parse_ok": true
+      },
+      {
+        "success": 0,
+        "min_dF": 0.10835311304539458,
+        "min_dP1": 0.018887521087612325,
+        "targeting_dn": 0.3777504217522465,
+        "gate_count": 0,
+        "r_FK": 4.2444991564955075,
+        "consistency": 0.1745317819239397,
+        "wrist": [
+          0.03973577916622162,
+          -0.030266307294368744,
+          -0.13998401165008545
+        ],
+        "n_resample": 2,
+        "parse_ok": true
+      },
+      {
+        "success": 1,
+        "min_dF": 0.04082919349941142,
+        "min_dP1": 5.567545655278423e-05,
+        "targeting_dn": 0.0011135091310556845,
+        "gate_count": 4,
+        "r_FK": 4.080692331679031,
+        "consistency": 0.022391267399026405,
+        "wrist": [
+          -0.047015488147735596,
+          -0.09139291197061539,
+          -0.1283184438943863
+        ],
+        "n_resample": 0,
+        "parse_ok": true
+      }
+    ],
+    "population_success": 0.125,
+    "wrist_diversity_m": 0.09055109498788344
+  }
+}

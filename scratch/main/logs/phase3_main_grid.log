@@ -1,0 +1,144 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+
+=== mug ===
+  F_gt n=48000  F_pred n=33549  tau_obj=0.72mm
+  [gen_A seed0] generated 16
+  [gen_C seed0] generated 16
+  [smc_pred seed0] SMC done, n_resample=50, selected=6
+  [smc_oracle seed0] SMC done, n_resample=6, selected=5
+  [gen_A seed1] generated 16
+  [gen_C seed1] generated 16
+  [smc_pred seed1] SMC done, n_resample=3, selected=4
+  [smc_oracle seed1] SMC done, n_resample=3, selected=4
+  [gen_A seed2] generated 16
+  [gen_C seed2] generated 16
+  [smc_pred seed2] SMC done, n_resample=0, selected=7
+  [smc_oracle seed2] SMC done, n_resample=0, selected=7
+  [gen_A seed3] generated 16
+  [gen_C seed3] generated 16
+  [smc_pred seed3] SMC done, n_resample=5, selected=0
+  [smc_oracle seed3] SMC done, n_resample=16, selected=9
+
+=== wineglass ===
+  F_gt n=63469  F_pred n=63338  tau_obj=2.51mm
+  [gen_A seed0] generated 16
+  [gen_C seed0] generated 16
+  [smc_pred seed0] SMC done, n_resample=8, selected=1
+  [smc_oracle seed0] SMC done, n_resample=5, selected=5
+  [gen_A seed1] generated 16
+  [gen_C seed1] generated 16
+  [smc_pred seed1] SMC done, n_resample=6, selected=7
+  [smc_oracle seed1] SMC done, n_resample=5, selected=3
+  [gen_A seed2] generated 16
+  [gen_C seed2] generated 16
+  [smc_pred seed2] SMC done, n_resample=5, selected=0
+  [smc_oracle seed2] SMC done, n_resample=4, selected=3
+  [gen_A seed3] generated 16
+  [gen_C seed3] generated 16
+  [smc_pred seed3] SMC done, n_resample=6, selected=11
+  [smc_oracle seed3] SMC done, n_resample=6, selected=9
+
+=== flashlight ===
+  F_gt n=32351  F_pred n=31295  tau_obj=8.36mm
+  [gen_A seed0] reused from Phase-2 screening
+  [gen_C seed0] reused from Phase-2 screening
+  [smc_pred seed0] SMC done, n_resample=0, selected=10
+  [smc_oracle seed0] SMC done, n_resample=37, selected=7
+  [gen_A seed1] generated 16
+  [gen_C seed1] generated 16
+  [smc_pred seed1] SMC done, n_resample=0, selected=11
+  [smc_oracle seed1] SMC done, n_resample=11, selected=7
+  [gen_A seed2] generated 16
+  [gen_C seed2] generated 16
+  [smc_pred seed2] SMC done, n_resample=5, selected=3
+  [smc_oracle seed2] SMC done, n_resample=5, selected=0
+  [gen_A seed3] generated 16
+  [gen_C seed3] generated 16
+  [smc_pred seed3] SMC done, n_resample=12, selected=1
+  [smc_oracle seed3] SMC done, n_resample=8, selected=6
+
+=== trigger_sprayer ===
+  F_gt n=1351  F_pred n=1719  tau_obj=19.08mm
+  [gen_A seed0] reused from Phase-2 screening
+  [gen_C seed0] reused from Phase-2 screening
+  [smc_pred seed0] SMC done, n_resample=9, selected=4
+  [smc_oracle seed0] SMC done, n_resample=6, selected=5
+  [gen_A seed1] generated 16
+  [gen_C seed1] generated 16
+  [smc_pred seed1] SMC done, n_resample=6, selected=8
+  [smc_oracle seed1] SMC done, n_resample=6, selected=5
+  [gen_A seed2] generated 16
+  [gen_C seed2] generated 16
+  [smc_pred seed2] SMC done, n_resample=16, selected=0
+  [smc_oracle seed2] SMC done, n_resample=14, selected=6
+  [gen_A seed3] generated 16
+  [gen_C seed3] generated 16
+  [smc_pred seed3] SMC done, n_resample=4, selected=1
+  [smc_oracle seed3] SMC done, n_resample=6, selected=2
+
+=== lotion_pump ===
+  F_gt n=10969  F_pred n=11626  tau_obj=12.40mm
+  [gen_A seed0] reused from Phase-2 screening
+  [gen_C seed0] reused from Phase-2 screening
+  [smc_pred seed0] SMC done, n_resample=7, selected=12
+  [smc_oracle seed0] SMC done, n_resample=6, selected=14
+  [gen_A seed1] generated 16
+  [gen_C seed1] generated 16
+  [smc_pred seed1] SMC done, n_resample=16, selected=8
+  [smc_oracle seed1] SMC done, n_resample=14, selected=10
+  [gen_A seed2] generated 16
+  [gen_C seed2] generated 16
+  [smc_pred seed2] SMC done, n_resample=15, selected=15
+  [smc_oracle seed2] SMC done, n_resample=7, selected=0
+  [gen_A seed3] generated 16
+  [gen_C seed3] generated 16
+  [smc_pred seed3] SMC done, n_resample=12, selected=0
+  [smc_oracle seed3] SMC done, n_resample=15, selected=2
+
+all pairs done. diagnostics -> scratch/main/phase3_smc_diagnostics.json

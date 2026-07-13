@@ -1,0 +1,128 @@
+{
+  "teapot": {
+    "tau_obj_mm": 3.4578803861523206,
+    "hard_case_subFK": false,
+    "A": {
+      "n": 16,
+      "success_count": 0,
+      "success_rate": 0.0,
+      "intent_rate": 0.375,
+      "avoid_rate": 0.1875,
+      "violation_rate": 0.8125
+    },
+    "C": {
+      "n": 16,
+      "success_count": 0,
+      "success_rate": 0.0,
+      "intent_rate": 0.3125,
+      "avoid_rate": 0.125,
+      "violation_rate": 0.875
+    },
+    "stage_verdict": false
+  },
+  "flashlight": {
+    "tau_obj_mm": 8.36302862298985,
+    "hard_case_subFK": false,
+    "A": {
+      "n": 16,
+      "success_count": 8,
+      "success_rate": 0.5,
+      "intent_rate": 0.625,
+      "avoid_rate": 0.875,
+      "violation_rate": 0.125
+    },
+    "C": {
+      "n": 16,
+      "success_count": 3,
+      "success_rate": 0.1875,
+      "intent_rate": 0.4375,
+      "avoid_rate": 0.375,
+      "violation_rate": 0.625
+    },
+    "stage_verdict": true
+  },
+  "hammer": {
+    "tau_obj_mm": 56.35933346173207,
+    "hard_case_subFK": false,
+    "A": {
+      "n": 16,
+      "success_count": 11,
+      "success_rate": 0.6875,
+      "intent_rate": 0.8125,
+      "avoid_rate": 0.8125,
+      "violation_rate": 0.1875
+    },
+    "C": {
+      "n": 16,
+      "success_count": 9,
+      "success_rate": 0.5625,
+      "intent_rate": 0.625,
+      "avoid_rate": 0.8125,
+      "violation_rate": 0.1875
+    },
+    "stage_verdict": false
+  },
+  "trigger_sprayer": {
+    "tau_obj_mm": 19.08285070609913,
+    "hard_case_subFK": false,
+    "A": {
+      "n": 16,
+      "success_count": 6,
+      "success_rate": 0.375,
+      "intent_rate": 0.75,
+      "avoid_rate": 0.4375,
+      "violation_rate": 0.5625
+    },
+    "C": {
+      "n": 16,
+      "success_count": 1,
+      "success_rate": 0.0625,
+      "intent_rate": 0.75,
+      "avoid_rate": 0.1875,
+      "violation_rate": 0.8125
+    },
+    "stage_verdict": true
+  },
+  "cameras": {
+    "tau_obj_mm": 4.2803741505146595,
+    "hard_case_subFK": false,
+    "A": {
+      "n": 16,
+      "success_count": 5,
+      "success_rate": 0.3125,
+      "intent_rate": 0.625,
+      "avoid_rate": 0.5625,
+      "violation_rate": 0.4375
+    },
+    "C": {
+      "n": 16,
+      "success_count": 10,
+      "success_rate": 0.625,
+      "intent_rate": 0.8125,
+      "avoid_rate": 0.75,
+      "violation_rate": 0.25
+    },
+    "stage_verdict": false
+  },
+  "lotion_pump": {
+    "tau_obj_mm": 12.40083356146515,
+    "hard_case_subFK": false,
+    "A": {
+      "n": 16,
+      "success_count": 2,
+      "success_rate": 0.125,
+      "intent_rate": 0.5,
+      "avoid_rate": 0.25,
+      "violation_rate": 0.75
+    },
+    "C": {
+      "n": 16,
+      "success_count": 0,
+      "success_rate": 0.0,
+      "intent_rate": 0.5,
+      "avoid_rate": 0.125,
+      "violation_rate": 0.875
+    },
+    "stage_verdict": true
+  }
+}

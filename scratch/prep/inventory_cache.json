@@ -1,0 +1,156 @@
+{
+  "smc_main": {
+    "knife_A": {
+      "path": "/workspace/dexter/scratch/smc_main/samples/knife_A.json",
+      "num_samples": 32,
+      "obj": "knife",
+      "scene": "S20001",
+      "condition": "A",
+      "checkpoint": "/workspace/dexter/checkpoints/dexter_repo_fixed",
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "knife_C": {
+      "path": "/workspace/dexter/scratch/smc_main/samples/knife_C.json",
+      "num_samples": 32,
+      "obj": "knife",
+      "scene": "S20001",
+      "condition": "C",
+      "checkpoint": "/workspace/dexter/checkpoints/dexter_repo_fixed",
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "mug_A": {
+      "path": "/workspace/dexter/scratch/smc_main/samples/mug_A.json",
+      "num_samples": 32,
+      "obj": "mug",
+      "scene": "S10001",
+      "condition": "A",
+      "checkpoint": "/workspace/dexter/checkpoints/dexter_repo_fixed",
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "mug_C": {
+      "path": "/workspace/dexter/scratch/smc_main/samples/mug_C.json",
+      "num_samples": 32,
+      "obj": "mug",
+      "scene": "S10001",
+      "condition": "C",
+      "checkpoint": "/workspace/dexter/checkpoints/dexter_repo_fixed",
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "wineglass_A": {
+      "path": "/workspace/dexter/scratch/smc_main/samples/wineglass_A.json",
+      "num_samples": 32,
+      "obj": "wineglass",
+      "scene": "C14001",
+      "condition": "A",
+      "checkpoint": "/workspace/dexter/checkpoints/dexter_repo_fixed",
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "wineglass_C": {
+      "path": "/workspace/dexter/scratch/smc_main/samples/wineglass_C.json",
+      "num_samples": 32,
+      "obj": "wineglass",
+      "scene": "C14001",
+      "condition": "C",
+      "checkpoint": "/workspace/dexter/checkpoints/dexter_repo_fixed",
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    }
+  },
+  "feasibility": {
+    "knife_A": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/knife_A.json",
+      "num_samples": 32,
+      "obj": "knife",
+      "scene": "S20001",
+      "condition": "A",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "knife_C": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/knife_C.json",
+      "num_samples": 32,
+      "obj": "knife",
+      "scene": "S20001",
+      "condition": "C",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "mug_A": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/mug_A.json",
+      "num_samples": 32,
+      "obj": "mug",
+      "scene": "S10001",
+      "condition": "A",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "mug_C": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/mug_C.json",
+      "num_samples": 32,
+      "obj": "mug",
+      "scene": "S10001",
+      "condition": "C",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "wineglass_A": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/wineglass_A.json",
+      "num_samples": 32,
+      "obj": "wineglass",
+      "scene": "C14001",
+      "condition": "A",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "wineglass_A_extra32": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/wineglass_A_extra32.json",
+      "num_samples": 32,
+      "obj": "wineglass",
+      "scene": "C14001",
+      "condition": "A",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    },
+    "wineglass_C": {
+      "path": "/workspace/dexter/scratch/feasibility/samples/wineglass_C.json",
+      "num_samples": 32,
+      "obj": "wineglass",
+      "scene": "C14001",
+      "condition": "C",
+      "checkpoint": null,
+      "has_contacts": true,
+      "has_action": true,
+      "has_seed": true
+    }
+  },
+  "phase1_seeds": [
+    11,
+    22,
+    33,
+    44
+  ],
+  "timestamp": "2026-07-10"
+}

@@ -1,0 +1,55 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+[teapot A] saved 16 -> /workspace/dexter/scratch/main/teapot/gen_A/0/samples.json (zero-contact 3/16, unique 16/16)
+[teapot C] saved 16 -> /workspace/dexter/scratch/main/teapot/gen_C/0/samples.json (zero-contact 5/16, unique 16/16)
+[flashlight A] saved 16 -> /workspace/dexter/scratch/main/flashlight/gen_A/0/samples.json (zero-contact 2/16, unique 16/16)
+[flashlight C] saved 16 -> /workspace/dexter/scratch/main/flashlight/gen_C/0/samples.json (zero-contact 5/16, unique 16/16)
+[hammer A] saved 16 -> /workspace/dexter/scratch/main/hammer/gen_A/0/samples.json (zero-contact 2/16, unique 16/16)
+[hammer C] saved 16 -> /workspace/dexter/scratch/main/hammer/gen_C/0/samples.json (zero-contact 3/16, unique 16/16)
+[trigger_sprayer A] saved 16 -> /workspace/dexter/scratch/main/trigger_sprayer/gen_A/0/samples.json (zero-contact 1/16, unique 16/16)
+[trigger_sprayer C] saved 16 -> /workspace/dexter/scratch/main/trigger_sprayer/gen_C/0/samples.json (zero-contact 1/16, unique 16/16)
+[cameras A] saved 16 -> /workspace/dexter/scratch/main/cameras/gen_A/0/samples.json (zero-contact 2/16, unique 16/16)
+[cameras C] saved 16 -> /workspace/dexter/scratch/main/cameras/gen_C/0/samples.json (zero-contact 1/16, unique 16/16)
+[lotion_pump A] saved 16 -> /workspace/dexter/scratch/main/lotion_pump/gen_A/0/samples.json (zero-contact 0/16, unique 16/16)
+[lotion_pump C] saved 16 -> /workspace/dexter/scratch/main/lotion_pump/gen_C/0/samples.json (zero-contact 4/16, unique 16/16)
+done

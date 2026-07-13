@@ -1,0 +1,12 @@
+{
+  "prompt_C": "To use a mug, grip the handle with three fingers to lift it efficiently. Avoid touching the body.",
+  "parse_ok": true,
+  "pattern_id": 0,
+  "grasping_part_raw": "handle",
+  "forbidden_part_raw": "body",
+  "resolved_target": "mug_handle",
+  "resolved_avoid": "mug_body",
+  "grip_prompt": "To use a mug, grip the handle.",
+  "used_fallback": false,
+  "fallback_reason": ""
+}

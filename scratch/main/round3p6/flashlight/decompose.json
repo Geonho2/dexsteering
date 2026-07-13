@@ -1,0 +1,12 @@
+{
+  "prompt_C": "To use a flashlight, grip the handle with four fingers for a secure hold. Avoid touching the bulb and reflector.",
+  "parse_ok": true,
+  "pattern_id": 0,
+  "grasping_part_raw": "handle",
+  "forbidden_part_raw": "bulb",
+  "resolved_target": "flashlight_handle",
+  "resolved_avoid": "bulb_and_reflector",
+  "grip_prompt": "To use a flashlight, grip the handle.",
+  "used_fallback": false,
+  "fallback_reason": ""
+}

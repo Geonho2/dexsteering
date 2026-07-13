@@ -1,0 +1,7 @@
+- experiment_name=dexter_smoketest
+- wandb.enabled=false
+- training.max_steps=20
+- training.log_steps=1
+- training.save_steps=10000
+- training.batch_size=1
+- training.gradient_checkpointing=true

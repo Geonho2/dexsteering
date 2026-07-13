@@ -1,0 +1,272 @@
+[track_s] Fri Jul 10 03:09:14 UTC 2026 starting isaacgym venv setup
+Using CPython 3.8.20 interpreter at: /usr/bin/python3.8
+warning: The requested interpreter resolved to Python 3.8.20, which is incompatible with the project's Python requirement: `>=3.10` (from `project.requires-python`)
+Creating virtual environment at: .venv-isaacgym
+Activate with: source .venv-isaacgym/bin/activate
+Using Python 3.8.20 environment at: .venv-isaacgym
+Resolved 24 packages in 335ms
+Downloading nvidia-cuda-cupti-cu12 (13.5MiB)
+Downloading nvidia-cufft-cu12 (116.0MiB)
+Downloading nvidia-nvjitlink-cu12 (37.9MiB)
+Downloading nvidia-curand-cu12 (53.9MiB)
+Downloading nvidia-cusparse-cu12 (186.9MiB)
+Downloading nvidia-nccl-cu12 (168.1MiB)
+Downloading sympy (5.9MiB)
+Downloading triton (199.7MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (22.6MiB)
+Downloading scipy (32.9MiB)
+Downloading nvidia-cusolver-cu12 (118.4MiB)
+Downloading torch (760.2MiB)
+Downloading numpy (16.5MiB)
+Downloading nvidia-cublas-cu12 (391.6MiB)
+Downloading networkx (2.0MiB)
+ Downloaded networkx
+ Downloaded sympy
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded numpy
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded scipy
+ Downloaded nvidia-nvjitlink-cu12
+ Downloaded nvidia-curand-cu12
+ Downloaded nvidia-cufft-cu12
+ Downloaded nvidia-cusolver-cu12
+ Downloaded nvidia-nccl-cu12
+ Downloaded nvidia-cusparse-cu12
+ Downloaded triton
+ Downloaded nvidia-cublas-cu12
+ Downloaded torch
+Prepared 21 packages in 1m 51s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 24 packages in 2.81s
+ + filelock==3.16.1
+ + fsspec==2025.3.0
+ + jinja2==3.1.6
+ + markupsafe==2.1.5
+ + mpmath==1.3.0
+ + networkx==3.1
+ + numpy==1.24.4
+ + nvidia-cublas-cu12==12.1.3.1
+ + nvidia-cuda-cupti-cu12==12.1.105
+ + nvidia-cuda-nvrtc-cu12==12.1.105
+ + nvidia-cuda-runtime-cu12==12.1.105
+ + nvidia-cudnn-cu12==9.1.0.70
+ + nvidia-cufft-cu12==11.0.2.54
+ + nvidia-curand-cu12==10.3.2.106
+ + nvidia-cusolver-cu12==11.4.5.107
+ + nvidia-cusparse-cu12==12.1.0.106
+ + nvidia-nccl-cu12==2.20.5
+ + nvidia-nvjitlink-cu12==12.9.86
+ + nvidia-nvtx-cu12==12.1.105
+ + scipy==1.10.1
+ + sympy==1.13.3
+ + torch==2.4.1
+ + triton==3.0.0
+ + typing-extensions==4.13.2
+[track_s] copying prebuilt isaacgym python pkg from /workspace/isaacgym
+Using Python 3.8.20 environment at: .venv-isaacgym
+Resolved 30 packages in 1.03s
+   Building isaacgym @ file:///tmp/isaacgym/python
+Downloading pillow (4.3MiB)
+Downloading torchvision (6.7MiB)
+ Downloaded pillow
+      Built isaacgym @ file:///tmp/isaacgym/python
+ Downloaded torchvision
+Prepared 6 packages in 383ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 6 packages in 38ms
+ + imageio==2.35.1
+ + isaacgym==1.0rc4 (from file:///tmp/isaacgym/python)
+ + ninja==1.13.0
+ + pillow==10.4.0
+ + pyyaml==6.0.3
+ + torchvision==0.19.1
+Using Python 3.8.20 environment at: .venv-isaacgym
+Resolved 1 package in 3ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 70ms
+ + setuptools==75.3.4
+Using Python 3.8.20 environment at: .venv-isaacgym
+   Updating https://github.com/facebookresearch/pytorch3d.git (HEAD)
+    Updated https://github.com/facebookresearch/pytorch3d.git (c8fcd83ff96fa0a5893c0b994f9285d7aa772540)
+Resolved 5 packages in 6.55s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 28ms
+   Building pytorch3d @ git+https://github.com/facebookresearch/pytorch3d.git@c8fcd83ff96fa0a5893c0b994f9285d7aa772540
+      Built pytorch3d @ git+https://github.com/facebookresearch/pytorch3d.git@c8fcd83ff96fa0a5893c0b994f9285d7aa772540
+Prepared 3 packages without build isolation in 2m 19s
+Installed 3 packages in 154ms
+ + iopath==0.1.10
+ + portalocker==3.0.0
+ + pytorch3d==0.7.9 (from git+https://github.com/facebookresearch/pytorch3d.git@c8fcd83ff96fa0a5893c0b994f9285d7aa772540)
+ + tqdm==4.68.4
+Using Python 3.8.20 environment at: .venv-isaacgym
+Resolved 88 packages in 622ms
+Downloading fonttools (4.5MiB)
+Downloading plotly (9.5MiB)
+Downloading kiwisolver (1.1MiB)
+Downloading pygments (1.2MiB)
+Downloading jedi (1.5MiB)
+Downloading pydantic-core (1.9MiB)
+Downloading lxml (5.0MiB)
+Downloading widgetsnbextension (2.1MiB)
+Downloading matplotlib (8.8MiB)
+Downloading scikit-learn (10.6MiB)
+Downloading open3d (426.9MiB)
+Downloading pandas (11.8MiB)
+ Downloaded kiwisolver
+ Downloaded pygments
+ Downloaded jedi
+ Downloaded pydantic-core
+ Downloaded widgetsnbextension
+ Downloaded fonttools
+ Downloaded lxml
+ Downloaded matplotlib
+ Downloaded plotly
+ Downloaded scikit-learn
+ Downloaded pandas
+ Downloaded open3d
+Prepared 60 packages in 27.23s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 79 packages in 1.20s
+ + addict==2.4.0
+ + annotated-types==0.7.0
+ + asttokens==3.0.1
+ + attrs==25.3.0
+ + backcall==0.2.0
+ + blinker==1.8.2
+ + certifi==2026.6.17
+ + charset-normalizer==3.4.9
+ + click==8.1.8
+ + comm==0.2.3
+ + configargparse==1.7.5
+ + contourpy==1.1.1
+ + cycler==0.12.1
+ + dash==4.3.0
+ + decorator==5.3.1
+ + executing==2.2.1
+ + fastjsonschema==2.21.2
+ + fire==0.7.1
+ + flask==3.0.3
+ + fonttools==4.57.0
+ + idna==3.15
+ + importlib-metadata==8.5.0
+ + importlib-resources==6.4.5
+ + ipython==8.12.3
+ + ipywidgets==8.1.8
+ + itsdangerous==2.2.0
+ + janus==1.0.0
+ + jedi==0.19.2
+ + joblib==1.4.2
+ + jsonschema==4.23.0
+ + jsonschema-specifications==2023.12.1
+ + jupyter-core==5.8.1
+ + jupyterlab-widgets==3.0.16
+ + kiwisolver==1.4.7
+ + lxml==6.1.1
+ + markdown-it-py==3.0.0
+ + matplotlib==3.7.5
+ + matplotlib-inline==0.1.7
+ + mdurl==0.1.2
+ + narwhals==1.42.1
+ + nbformat==5.10.4
+ + nest-asyncio==1.6.0
+ + open3d==0.19.0
+ + packaging==26.2
+ + pandas==2.0.3
+ + parso==0.8.7
+ + pexpect==4.9.0
+ + pickleshare==0.7.5
+ + pkgutil-resolve-name==1.3.10
+ + platformdirs==4.3.6
+ + plotly==6.9.0
+ + prompt-toolkit==3.0.52
+ + ptyprocess==0.7.0
+ + pure-eval==0.2.3
+ + pydantic==2.10.6
+ + pydantic-core==2.27.2
+ + pygments==2.19.2
+ + pyparsing==3.1.4
+ + pyquaternion==0.9.9
+ + python-dateutil==2.9.0.post0
+ + pytz==2026.2
+ + referencing==0.35.1
+ + requests==2.32.4
+ + retrying==1.4.2
+ + rich==14.3.4
+ + rpds-py==0.20.1
+ + scikit-learn==1.3.2
+ + six==1.17.0
+ + stack-data==0.6.3
+ + termcolor==2.4.0
+ + threadpoolctl==3.5.0
+ + traitlets==5.14.3
+ + trimesh==4.12.2
+ + tzdata==2026.2
+ + urllib3==2.2.3
+ + wcwidth==0.8.2
+ + werkzeug==3.0.6
+ + widgetsnbextension==4.0.15
+ + zipp==3.20.2
+Using Python 3.8.20 environment at: /workspace/dexter/.venv-isaacgym
+Resolved 1 package in 2ms
+   Building csdf @ file:///workspace/dexter/thirdparty/csdf
+      Built csdf @ file:///workspace/dexter/thirdparty/csdf
+Prepared 1 package in 38.13s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 1ms
+ + csdf==0.0.1 (from file:///workspace/dexter/thirdparty/csdf)
+Using Python 3.8.20 environment at: /workspace/dexter/.venv-isaacgym
+Resolved 26 packages in 628ms
+   Building pytorch-kinematics @ file:///workspace/dexter/thirdparty/pytorch_kinematics
+   Building transformations==2022.9.26
+      Built pytorch-kinematics @ file:///workspace/dexter/thirdparty/pytorch_kinematics
+      Built transformations==2022.9.26
+Prepared 3 packages in 2.47s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 3 packages in 5ms
+ + absl-py==2.3.1
+ + pytorch-kinematics==0.3.0 (from file:///workspace/dexter/thirdparty/pytorch_kinematics)
+ + transformations==2022.9.26
+Importing module 'gym_38' (/tmp/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /tmp/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+[track_s] isaacgym import ok
+[track_s] Fri Jul 10 03:14:50 UTC 2026 checking validator.py TITAN RTX PhysX patch (should already be applied, uncommitted from a prior session)
+88:        self.sim_params.physx.use_gpu = False
+96:        self.sim = gym.create_sim(self.gpu, -1, gymapi.SIM_PHYSX, self.sim_params)
+342:        self.sim = gym.create_sim(self.gpu, -1, gymapi.SIM_PHYSX, self.sim_params)
+[track_s] patch already present, no action needed
+[track_s] Fri Jul 10 03:14:50 UTC 2026 running completion check: 1 GT grasp -> SimSuccess (via the real success_rate.py CLI, single-object debug mode)
+/workspace/dexter/.venv-isaacgym/lib/python3.8/site-packages/torch/cuda/__init__.py:128: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 11070). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at ../c10/cuda/CUDAFunctions.cpp:108.)
+  return torch._C._cuda_getDeviceCount() > 0
+Traceback (most recent call last):
+  File "benchmark/dexgys/success_rate.py", line 568, in <module>
+    fire.Fire(main)
+  File "/workspace/dexter/.venv-isaacgym/lib/python3.8/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+  File "/workspace/dexter/.venv-isaacgym/lib/python3.8/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+  File "/workspace/dexter/.venv-isaacgym/lib/python3.8/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+  File "benchmark/dexgys/success_rate.py", line 547, in main
+    render_one(object_code, data_dict, data_path, gpu, no_force, cfg, index)
+  File "benchmark/dexgys/success_rate.py", line 312, in render_one
+    torch.cuda.set_device(gpu)
+  File "/workspace/dexter/.venv-isaacgym/lib/python3.8/site-packages/torch/cuda/__init__.py", line 420, in set_device
+    torch._C._cuda_setDevice(device)
+  File "/workspace/dexter/.venv-isaacgym/lib/python3.8/site-packages/torch/cuda/__init__.py", line 314, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: The NVIDIA driver on your system is too old (found version 11070). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver.

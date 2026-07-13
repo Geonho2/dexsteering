@@ -1,0 +1,115 @@
+{
+  "pipeline": [
+    "LLM decompose (cache-first decomposer.py; rule-based -> hard fallback)",
+    "proposal p_theta(.|A): grip_prompt as prompt, k=16, T=4.0, top_k=50",
+    "R3a selection: gate(n_gate>=3) -> clean(min_dF_pred >= T1) -> argmax Q1",
+    "scoring: GT + tau_obj (frozen); CSR|SimSuccess|AvoidRate|FCR; GT row; mug hard-case separate"
+  ],
+  "constants": {
+    "K_particles": [
+      16,
+      "round1",
+      true
+    ],
+    "temperature": [
+      4.0,
+      "round1",
+      true
+    ],
+    "top_k": [
+      50,
+      "round1",
+      true
+    ],
+    "eps_tok_mm": [
+      10.0,
+      "round2",
+      true
+    ],
+    "T1_threshold_mm": [
+      10.0,
+      "round3.5",
+      true
+    ],
+    "N_gate_thresh": [
+      3,
+      "round1",
+      true
+    ],
+    "intent_P1_thresh_mm": [
+      10.0,
+      "round1",
+      false
+    ],
+    "C_A_contact_mm": [
+      5.0,
+      "round1",
+      false
+    ],
+    "F_delta_delta_mm": [
+      5.0,
+      "round1",
+      false
+    ],
+    "tau_obj_rule": [
+      "n>=5:25th pct; 2<=n<5:min; n<2:10mm",
+      "round1",
+      false
+    ],
+    "avoid_def": [
+      "NOT Violation (tau_obj continuous)",
+      "round1",
+      false
+    ],
+    "selection_rule": [
+      "R3a: gate->clean(T1)->max Q1",
+      "round3",
+      true
+    ],
+    "selection_threshold": [
+      "T1 fixed 10mm (GT-free, pred F_delta)",
+      "round3.5",
+      true
+    ],
+    "Q1_cfg": [
+      "DEFAULT_Q1_CFG lambda_torque=10,m=8,mu=1,thres_contact=10mm,thres_pen=5mm",
+      "round3",
+      true
+    ],
+    "pen_thresh_isaac": [
+      0.001,
+      "round1",
+      false
+    ],
+    "ESS_resample_thresh": [
+      "k/2",
+      "round1",
+      true
+    ],
+    "s_phi_pred_thresh": [
+      0.5,
+      "round1",
+      true
+    ],
+    "decomposer_model_target": [
+      "claude-opus-4-8, temperature=0",
+      "round4",
+      true
+    ]
+  },
+  "oracle_variant": "selection uses GT avoid mask instead of s_phi pred (upper bound, starred); main table = pred",
+  "eval_rows": [
+    "GT",
+    "Base(A)",
+    "Base(C)",
+    "BoN-C(R3a+T1)",
+    "BoN-A(R3a+T1) [ours]",
+    "BoN-A(oracle mask) [*]",
+    "oracle-selection upper [headroom]"
+  ],
+  "object_specific_constants": 0,
+  "object_specific_constant_check": {
+    "offenders": [],
+    "passed": true
+  }
+}

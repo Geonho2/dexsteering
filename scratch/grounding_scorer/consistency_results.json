@@ -1,0 +1,314 @@
+{
+  "per_pair": [
+    {
+      "obj_id": "o42131",
+      "category": "binoculars",
+      "part": "eyepiece",
+      "max_abs_diff": 0.00028121471405029297,
+      "mean_abs_diff": 1.3454711734084412e-05
+    },
+    {
+      "obj_id": "o42131",
+      "category": "binoculars",
+      "part": "objective_lens",
+      "max_abs_diff": 0.0004749596118927002,
+      "mean_abs_diff": 4.71329185529612e-05
+    },
+    {
+      "obj_id": "s16135",
+      "category": "bottle",
+      "part": "bottle_body",
+      "max_abs_diff": 0.000474780797958374,
+      "mean_abs_diff": 1.2481218618631829e-05
+    },
+    {
+      "obj_id": "s16135",
+      "category": "bottle",
+      "part": "bottle_cap",
+      "max_abs_diff": 0.0005636811256408691,
+      "mean_abs_diff": 8.965432243712712e-06
+    },
+    {
+      "obj_id": "s12200",
+      "category": "bowl",
+      "part": "bowl_body",
+      "max_abs_diff": 0.00013643503189086914,
+      "mean_abs_diff": 1.1181771242263494e-06
+    },
+    {
+      "obj_id": "s50156",
+      "category": "camera",
+      "part": "camera_body",
+      "max_abs_diff": 0.0004743039608001709,
+      "mean_abs_diff": 1.923285162774846e-05
+    },
+    {
+      "obj_id": "s50156",
+      "category": "camera",
+      "part": "camera_grip_and_control_panel",
+      "max_abs_diff": 0.00048798322677612305,
+      "mean_abs_diff": 1.3647747437062208e-05
+    },
+    {
+      "obj_id": "s50156",
+      "category": "camera",
+      "part": "camera_lens",
+      "max_abs_diff": 0.0003438591957092285,
+      "mean_abs_diff": 1.1075935617554933e-05
+    },
+    {
+      "obj_id": "s11117",
+      "category": "cup",
+      "part": "cup_body",
+      "max_abs_diff": 0.00041097402572631836,
+      "mean_abs_diff": 1.6871434127097018e-05
+    },
+    {
+      "obj_id": "s15648",
+      "category": "cylinder_bottle",
+      "part": "bottle_body",
+      "max_abs_diff": 0.0004717111587524414,
+      "mean_abs_diff": 2.4146054784068838e-05
+    },
+    {
+      "obj_id": "s15648",
+      "category": "cylinder_bottle",
+      "part": "bottle_cap",
+      "max_abs_diff": 0.0005615353584289551,
+      "mean_abs_diff": 2.833035796356853e-05
+    },
+    {
+      "obj_id": "o40236",
+      "category": "eyeglasses",
+      "part": "left_temple_arm",
+      "max_abs_diff": 0.0003668069839477539,
+      "mean_abs_diff": 2.8626031962630805e-06
+    },
+    {
+      "obj_id": "o40236",
+      "category": "eyeglasses",
+      "part": "lens_and_bridge",
+      "max_abs_diff": 0.0002148747444152832,
+      "mean_abs_diff": 1.844490157054679e-06
+    },
+    {
+      "obj_id": "o40236",
+      "category": "eyeglasses",
+      "part": "right_temple_arm",
+      "max_abs_diff": 0.0002880394458770752,
+      "mean_abs_diff": 1.8642576833372004e-06
+    },
+    {
+      "obj_id": "o23105",
+      "category": "flashlight",
+      "part": "bulb_and_reflector",
+      "max_abs_diff": 0.0005179941654205322,
+      "mean_abs_diff": 2.6795112717081793e-05
+    },
+    {
+      "obj_id": "o23105",
+      "category": "flashlight",
+      "part": "flashlight_handle",
+      "max_abs_diff": 0.00048726797103881836,
+      "mean_abs_diff": 5.478046205098508e-06
+    },
+    {
+      "obj_id": "o26102",
+      "category": "frying_pan",
+      "part": "pan_body",
+      "max_abs_diff": 0.0004086494445800781,
+      "mean_abs_diff": 1.7963601521842065e-06
+    },
+    {
+      "obj_id": "o26102",
+      "category": "frying_pan",
+      "part": "pan_handle",
+      "max_abs_diff": 0.0003510713577270508,
+      "mean_abs_diff": 2.4162243335013045e-06
+    },
+    {
+      "obj_id": "o43102",
+      "category": "game_controller",
+      "part": "controller_handles",
+      "max_abs_diff": 0.00045931339263916016,
+      "mean_abs_diff": 1.3983694771013688e-05
+    },
+    {
+      "obj_id": "o43102",
+      "category": "game_controller",
+      "part": "controller_panel",
+      "max_abs_diff": 0.0006328821182250977,
+      "mean_abs_diff": 3.179193663527258e-05
+    },
+    {
+      "obj_id": "o22108",
+      "category": "hammer",
+      "part": "hammer_grip",
+      "max_abs_diff": 0.00044417381286621094,
+      "mean_abs_diff": 6.4260589169862214e-06
+    },
+    {
+      "obj_id": "o22108",
+      "category": "hammer",
+      "part": "hammer_head",
+      "max_abs_diff": 0.001031041145324707,
+      "mean_abs_diff": 2.0342891730251722e-05
+    },
+    {
+      "obj_id": "s41145",
+      "category": "headphones",
+      "part": "headband",
+      "max_abs_diff": 0.0004756152629852295,
+      "mean_abs_diff": 5.386801149143139e-06
+    },
+    {
+      "obj_id": "s41145",
+      "category": "headphones",
+      "part": "left_ear_cap",
+      "max_abs_diff": 0.0002893805503845215,
+      "mean_abs_diff": 3.2635905427014222e-06
+    },
+    {
+      "obj_id": "s41145",
+      "category": "headphones",
+      "part": "right_ear_cap",
+      "max_abs_diff": 0.0005718767642974854,
+      "mean_abs_diff": 4.111073394597042e-06
+    },
+    {
+      "obj_id": "s20361",
+      "category": "knife",
+      "part": "knife_blade",
+      "max_abs_diff": 0.0002492368221282959,
+      "mean_abs_diff": 2.6292116217518924e-06
+    },
+    {
+      "obj_id": "s20361",
+      "category": "knife",
+      "part": "knife_handle",
+      "max_abs_diff": 0.00033414363861083984,
+      "mean_abs_diff": 3.6098144846619107e-06
+    },
+    {
+      "obj_id": "o28107",
+      "category": "lightbulb",
+      "part": "bulb",
+      "max_abs_diff": 0.0007890462875366211,
+      "mean_abs_diff": 4.581332177622244e-05
+    },
+    {
+      "obj_id": "o28107",
+      "category": "lightbulb",
+      "part": "lightbulb_connector",
+      "max_abs_diff": 0.00044804811477661133,
+      "mean_abs_diff": 3.971238584199455e-06
+    },
+    {
+      "obj_id": "s02103",
+      "category": "lotion_bottle",
+      "part": "bottle_body",
+      "max_abs_diff": 0.0004124641418457031,
+      "mean_abs_diff": 3.91233470509178e-06
+    },
+    {
+      "obj_id": "s02103",
+      "category": "lotion_bottle",
+      "part": "pump_head",
+      "max_abs_diff": 0.00045737624168395996,
+      "mean_abs_diff": 1.5266527952917386e-06
+    },
+    {
+      "obj_id": "a29241",
+      "category": "marker",
+      "part": "pen_body",
+      "max_abs_diff": 0.0004773437976837158,
+      "mean_abs_diff": 1.4554888366546948e-05
+    },
+    {
+      "obj_id": "a29241",
+      "category": "marker",
+      "part": "pen_head",
+      "max_abs_diff": 0.0004258155822753906,
+      "mean_abs_diff": 7.149249540816527e-06
+    },
+    {
+      "obj_id": "o51100",
+      "category": "mouse",
+      "part": "mouse_body",
+      "max_abs_diff": 0.0006342530250549316,
+      "mean_abs_diff": 3.789648326346651e-05
+    },
+    {
+      "obj_id": "o51100",
+      "category": "mouse",
+      "part": "mouse_control_buttons",
+      "max_abs_diff": 0.0006096959114074707,
+      "mean_abs_diff": 3.414518141653389e-05
+    },
+    {
+      "obj_id": "s10243",
+      "category": "mug",
+      "part": "mug_body",
+      "max_abs_diff": 0.0001367330551147461,
+      "mean_abs_diff": 1.5972782421158627e-06
+    },
+    {
+      "obj_id": "s10243",
+      "category": "mug",
+      "part": "mug_handle",
+      "max_abs_diff": 0.00028324127197265625,
+      "mean_abs_diff": 1.560275450174231e-06
+    },
+    {
+      "obj_id": "O36002",
+      "category": "pincer",
+      "part": "pincer_handle",
+      "max_abs_diff": 0.0005390644073486328,
+      "mean_abs_diff": 4.626402187568601e-06
+    },
+    {
+      "obj_id": "O36002",
+      "category": "pincer",
+      "part": "pincer_jaws",
+      "max_abs_diff": 0.0002848803997039795,
+      "mean_abs_diff": 1.973066673599533e-06
+    },
+    {
+      "obj_id": "Y27035",
+      "category": "power_drill",
+      "part": "drill_battery",
+      "max_abs_diff": 0.00031173229217529297,
+      "mean_abs_diff": 4.8524370868108235e-06
+    },
+    {
+      "obj_id": "Y27035",
+      "category": "power_drill",
+      "part": "drill_chuck",
+      "max_abs_diff": 0.0003180503845214844,
+      "mean_abs_diff": 3.0461628739431035e-06
+    },
+    {
+      "obj_id": "Y27035",
+      "category": "power_drill",
+      "part": "drill_grip",
+      "max_abs_diff": 0.0004949569702148438,
+      "mean_abs_diff": 1.1627225831034593e-05
+    },
+    {
+      "obj_id": "Y27035",
+      "category": "power_drill",
+      "part": "drill_motor",
+      "max_abs_diff": 0.0006118416786193848,
+      "mean_abs_diff": 1.8414963051327504e-05
+    },
+    {
+      "obj_id": "Y27035",
+      "category": "power_drill",
+      "part": "drill_trigger",
+      "max_abs_diff": 0.00020450353622436523,
+      "mean_abs_diff": 5.433161732071312e-06
+    }
+  ],
+  "overall_max_abs_diff": 0.001031041145324707,
+  "overall_mean_abs_diff": 1.2117257524964357e-05
+}

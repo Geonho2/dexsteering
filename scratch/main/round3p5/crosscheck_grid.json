@@ -1,0 +1,1635 @@
+{
+  "grid": {
+    "tau_obj": {
+      "R0": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.625
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.75
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.375
+        }
+      ],
+      "R3a": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.25
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.625
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.3125
+        }
+      ],
+      "R3b": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.25
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.625
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.3125
+        }
+      ],
+      "R3c": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.25
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.625
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.5625
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.3125
+        }
+      ]
+    },
+    "T1": {
+      "R0": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.625
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.75
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.375
+        }
+      ],
+      "R3a": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.25
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.5
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.25
+        }
+      ],
+      "R3b": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.25
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.5
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.25
+        }
+      ],
+      "R3c": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.25
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.5
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.25
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.25
+        }
+      ]
+    },
+    "T2": {
+      "R0": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.625
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.75
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.375
+        }
+      ],
+      "R3a": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.25
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        }
+      ],
+      "R3b": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.25
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        }
+      ],
+      "R3c": [
+        {
+          "pair": "mug",
+          "pool": "gen_A",
+          "CSR": 0.3125
+        },
+        {
+          "pair": "mug",
+          "pool": "gen_C",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "mug",
+          "pool": "smc_oracle",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "mug",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_A",
+          "CSR": 0.6875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "gen_C",
+          "CSR": 0.8125
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_pred",
+          "CSR": 0.5
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "wineglass",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_A",
+          "CSR": 0.25
+        },
+        {
+          "pair": "flashlight",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_pred",
+          "CSR": 0.0625
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smc_oracle",
+          "CSR": 0.125
+        },
+        {
+          "pair": "flashlight",
+          "pool": "smcC_pred",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "gen_C",
+          "CSR": 0.125
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smc_oracle",
+          "CSR": 0.5
+        },
+        {
+          "pair": "trigger_sprayer",
+          "pool": "smcC_pred",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_A",
+          "CSR": 0.4375
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "gen_C",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_pred",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smc_oracle",
+          "CSR": 0.1875
+        },
+        {
+          "pair": "lotion_pump",
+          "pool": "smcC_pred",
+          "CSR": 0.1875
+        }
+      ]
+    }
+  },
+  "oracle_upper": {
+    "mug/gen_A": 0.6875,
+    "mug/gen_C": 0.25,
+    "mug/smc_pred": 0.375,
+    "mug/smc_oracle": 0.25,
+    "mug/smcC_pred": 0.5625,
+    "wineglass/gen_A": 0.9375,
+    "wineglass/gen_C": 1.0,
+    "wineglass/smc_pred": 0.9375,
+    "wineglass/smc_oracle": 0.625,
+    "wineglass/smcC_pred": 0.75,
+    "flashlight/gen_A": 0.875,
+    "flashlight/gen_C": 0.375,
+    "flashlight/smc_pred": 0.4375,
+    "flashlight/smc_oracle": 0.375,
+    "flashlight/smcC_pred": 0.5,
+    "trigger_sprayer/gen_A": 1.0,
+    "trigger_sprayer/gen_C": 0.8125,
+    "trigger_sprayer/smc_pred": 0.9375,
+    "trigger_sprayer/smc_oracle": 1.0,
+    "trigger_sprayer/smcC_pred": 0.9375,
+    "lotion_pump/gen_A": 0.9375,
+    "lotion_pump/gen_C": 0.6875,
+    "lotion_pump/smc_pred": 0.75,
+    "lotion_pump/smc_oracle": 0.75,
+    "lotion_pump/smcC_pred": 0.9375
+  },
+  "summary": {
+    "tau_obj": {
+      "R0": {
+        "avg_CSR": 0.2825,
+        "avg_gap_recovery_vs_R0": 0.0,
+        "n_cells": 25
+      },
+      "R3a": {
+        "avg_CSR": 0.3525,
+        "avg_gap_recovery_vs_R0": 0.14836874236874237,
+        "n_cells": 25
+      },
+      "R3b": {
+        "avg_CSR": 0.3525,
+        "avg_gap_recovery_vs_R0": 0.14836874236874237,
+        "n_cells": 25
+      },
+      "R3c": {
+        "avg_CSR": 0.35,
+        "avg_gap_recovery_vs_R0": 0.13836874236874236,
+        "n_cells": 25
+      }
+    },
+    "T1": {
+      "R0": {
+        "avg_CSR": 0.2825,
+        "avg_gap_recovery_vs_R0": 0.0,
+        "n_cells": 25
+      },
+      "R3a": {
+        "avg_CSR": 0.29,
+        "avg_gap_recovery_vs_R0": -0.01221855921855922,
+        "n_cells": 25
+      },
+      "R3b": {
+        "avg_CSR": 0.29,
+        "avg_gap_recovery_vs_R0": -0.01221855921855922,
+        "n_cells": 25
+      },
+      "R3c": {
+        "avg_CSR": 0.29,
+        "avg_gap_recovery_vs_R0": -0.01221855921855922,
+        "n_cells": 25
+      }
+    },
+    "T2": {
+      "R0": {
+        "avg_CSR": 0.2825,
+        "avg_gap_recovery_vs_R0": 0.0,
+        "n_cells": 25
+      },
+      "R3a": {
+        "avg_CSR": 0.275,
+        "avg_gap_recovery_vs_R0": -0.05221855921855922,
+        "n_cells": 25
+      },
+      "R3b": {
+        "avg_CSR": 0.275,
+        "avg_gap_recovery_vs_R0": -0.05221855921855922,
+        "n_cells": 25
+      },
+      "R3c": {
+        "avg_CSR": 0.275,
+        "avg_gap_recovery_vs_R0": -0.05221855921855922,
+        "n_cells": 25
+      }
+    }
+  },
+  "T1_best_rules": [
+    "R3a",
+    "R3b",
+    "R3c"
+  ],
+  "r3a_holds_under_T1": true
+}

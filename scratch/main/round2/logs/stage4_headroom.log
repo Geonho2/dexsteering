@@ -1,0 +1,32 @@
+=== mug ===
+  gen_A        oracle_upper=0.688  rule_R0=0.312  gap=0.375  (n=16)
+  gen_C        oracle_upper=0.250  rule_R0=0.062  gap=0.188  (n=16)
+  smc_pred     oracle_upper=0.312  rule_R0=0.062  gap=0.250  (n=16)
+  smc_oracle   oracle_upper=0.250  rule_R0=0.062  gap=0.188  (n=16)
+  smcC_pred    oracle_upper=0.562  rule_R0=0.125  gap=0.438  (n=16)
+=== wineglass ===
+  gen_A        oracle_upper=0.938  rule_R0=0.625  gap=0.312  (n=16)
+  gen_C        oracle_upper=1.000  rule_R0=0.688  gap=0.312  (n=16)
+  smc_pred     oracle_upper=0.938  rule_R0=0.438  gap=0.500  (n=16)
+  smc_oracle   oracle_upper=0.625  rule_R0=0.188  gap=0.438  (n=16)
+  smcC_pred    oracle_upper=0.750  rule_R0=0.188  gap=0.562  (n=16)
+=== flashlight ===
+  gen_A        oracle_upper=0.875  rule_R0=0.125  gap=0.750  (n=16)
+  gen_C        oracle_upper=0.375  rule_R0=0.125  gap=0.250  (n=16)
+  smc_pred     oracle_upper=0.438  rule_R0=0.000  gap=0.438  (n=16)
+  smc_oracle   oracle_upper=0.375  rule_R0=0.125  gap=0.250  (n=16)
+  smcC_pred    oracle_upper=0.500  rule_R0=0.125  gap=0.375  (n=16)
+=== trigger_sprayer ===
+  gen_A        oracle_upper=1.000  rule_R0=0.438  gap=0.562  (n=16)
+  gen_C        oracle_upper=0.750  rule_R0=0.438  gap=0.312  (n=16)
+  smc_pred     oracle_upper=0.938  rule_R0=0.500  gap=0.438  (n=16)
+  smc_oracle   oracle_upper=1.000  rule_R0=0.188  gap=0.812  (n=16)
+  smcC_pred    oracle_upper=0.938  rule_R0=0.375  gap=0.562  (n=16)
+=== lotion_pump ===
+  gen_A        oracle_upper=0.938  rule_R0=0.688  gap=0.250  (n=16)
+  gen_C        oracle_upper=0.688  rule_R0=0.312  gap=0.375  (n=16)
+  smc_pred     oracle_upper=0.750  rule_R0=0.312  gap=0.438  (n=16)
+  smc_oracle   oracle_upper=0.812  rule_R0=0.188  gap=0.625  (n=16)
+  smcC_pred    oracle_upper=0.938  rule_R0=0.375  gap=0.562  (n=16)
+
+saved -> /workspace/dexter/scratch/main/round2/headroom_v2.json

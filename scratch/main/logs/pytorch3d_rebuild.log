@@ -1,0 +1,13 @@
+Using Python 3.8.20 environment at: .venv-isaacgym
+   Updating https://github.com/facebookresearch/pytorch3d.git (HEAD)
+    Updated https://github.com/facebookresearch/pytorch3d.git (c8fcd83ff96fa0a5893c0b994f9285d7aa772540)
+Resolved 1 package in 7.09s
+   Building pytorch3d @ git+https://github.com/facebookresearch/pytorch3d.git@c8fcd83ff96fa0a5893c0b994f9285d7aa772540
+      Built pytorch3d @ git+https://github.com/facebookresearch/pytorch3d.git@c8fcd83ff96fa0a5893c0b994f9285d7aa772540
+Prepared 1 package in 2m 19s
+Uninstalled 1 package in 34ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 150ms
+ ~ pytorch3d==0.7.9 (from git+https://github.com/facebookresearch/pytorch3d.git@c8fcd83ff96fa0a5893c0b994f9285d7aa772540)

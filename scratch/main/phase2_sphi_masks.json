@@ -1,0 +1,72 @@
+{
+  "mug": {
+    "scene": "S10001",
+    "target": "mug_handle",
+    "avoid": "mug_body",
+    "n_points": 10000,
+    "p1_gt_frac": 0.046,
+    "f_gt_frac": 0.954,
+    "p1_pred_frac": 0.0414,
+    "f_pred_frac": 0.9472,
+    "p1_iou": 0.9,
+    "f_iou": 0.9862097785206854,
+    "p1_iou_flag": false,
+    "f_iou_flag": false
+  },
+  "wineglass": {
+    "scene": "C14001",
+    "target": "wineglass_stem",
+    "avoid": "wineglass_bowl",
+    "n_points": 10000,
+    "p1_gt_frac": 0.0584,
+    "f_gt_frac": 0.7922,
+    "p1_pred_frac": 0.0607,
+    "f_pred_frac": 0.791,
+    "p1_iou": 0.9397394136807817,
+    "f_iou": 0.9982329925533258,
+    "p1_iou_flag": false,
+    "f_iou_flag": false
+  },
+  "flashlight": {
+    "scene": "C23001",
+    "target": "flashlight_handle",
+    "avoid": "bulb_and_reflector",
+    "n_points": 10000,
+    "p1_gt_frac": 0.5947,
+    "f_gt_frac": 0.4053,
+    "p1_pred_frac": 0.5914,
+    "f_pred_frac": 0.4072,
+    "p1_iou": 0.9914372061786434,
+    "f_iou": 0.9938650306748467,
+    "p1_iou_flag": false,
+    "f_iou_flag": false
+  },
+  "trigger_sprayer": {
+    "scene": "s01103",
+    "target": "bottle_body",
+    "avoid": "trigger",
+    "n_points": 10000,
+    "p1_gt_frac": 0.8272,
+    "f_gt_frac": 0.0195,
+    "p1_pred_frac": 0.8207,
+    "f_pred_frac": 0.0307,
+    "p1_iou": 0.9902173913043478,
+    "f_iou": 0.6245954692556634,
+    "p1_iou_flag": false,
+    "f_iou_flag": false
+  },
+  "lotion_pump": {
+    "scene": "s02101",
+    "target": "bottle_body",
+    "avoid": "pump_head",
+    "n_points": 10000,
+    "p1_gt_frac": 0.8764,
+    "f_gt_frac": 0.1236,
+    "p1_pred_frac": 0.879,
+    "f_pred_frac": 0.12,
+    "p1_iou": 0.9897982316934936,
+    "f_iou": 0.9676898222940227,
+    "p1_iou_flag": false,
+    "f_iou_flag": false
+  }
+}

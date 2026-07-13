@@ -1,0 +1,282 @@
+{
+  "03da39ae731e80ee7765c928806f4dbd3811e33c": {
+    "grip_prompt": "To use a mug, grip the handle with three fingers to lift it efficiently.",
+    "avoid_part_text": "body",
+    "confidence": 0.97,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "951089c21327833bf10329b17ca9b57513fc15a2": {
+    "grip_prompt": "To grasp a wineglass, use three fingers to hold the stem securely.",
+    "avoid_part_text": "bowl",
+    "confidence": 0.97,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "1f858fe062698b4b1fbb48c6a90bb249d2413267": {
+    "grip_prompt": "To use a flashlight, grip the handle with four fingers for a secure hold.",
+    "avoid_part_text": "bulb and reflector",
+    "confidence": 0.96,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "44860560c42a1ec8e96073c7ae84aa3ef27ed958": {
+    "grip_prompt": "To use a trigger sprayer, grip the bottle body with four fingers for a secure hold.",
+    "avoid_part_text": "trigger",
+    "confidence": 0.96,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "7c80ebea19296989ab9775070a31f41a0437a8ab": {
+    "grip_prompt": "To use a lotion pump, grip the bottle body with four fingers for a secure hold.",
+    "avoid_part_text": "pump head",
+    "confidence": 0.96,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "7c564a25361cd1f8f679f21d73391d3f288faf36": {
+    "grip_prompt": "Grasp the mug by the handle.",
+    "avoid_part_text": "body",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "c50328bfa2f5e2217ca3b29ebe130f06cae38de8": {
+    "grip_prompt": "When picking up the mug, hold the handle.",
+    "avoid_part_text": "body",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "d2bd77085c436e61e2ca81057ecad9fd111c0b97": {
+    "grip_prompt": "Take hold of the mug's handle.",
+    "avoid_part_text": "body",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "b09772be107775d83446c60df6a39e5c95d0a4aa": {
+    "grip_prompt": "Grasp the wineglass by the stem.",
+    "avoid_part_text": "bowl",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "fd7a850cac8b8c6a2c458af9908a706d416c84d2": {
+    "grip_prompt": "When picking up the wineglass, hold the stem.",
+    "avoid_part_text": "bowl",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "ae832161930ba5891a192f4a0fc94388ab629c3c": {
+    "grip_prompt": "Take hold of the wineglass's stem.",
+    "avoid_part_text": "bowl",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "2820a1d9b347aa28a0a22c2f285bf81e017a875b": {
+    "grip_prompt": "Grasp the flashlight by the handle.",
+    "avoid_part_text": "bulb and reflector",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "e8a9de06207bf68406d32358eb631c9bf5ba653b": {
+    "grip_prompt": "When picking up the flashlight, hold the handle.",
+    "avoid_part_text": "bulb and reflector",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "90c262195cb2762314b8852d04fc80120d5e2acc": {
+    "grip_prompt": "Take hold of the flashlight's handle.",
+    "avoid_part_text": "bulb and reflector",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "e30a606cee3eec664354fee30359de8a7e047cd1": {
+    "grip_prompt": "Grasp the trigger sprayer by the bottle body.",
+    "avoid_part_text": "trigger",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "c86e098ba7225e7ec84d1913c4407dae711d221d": {
+    "grip_prompt": "When picking up the trigger sprayer, hold the bottle body.",
+    "avoid_part_text": "trigger",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "0eddb09a1faafa6a2d6e8504911656ab5e187ea9": {
+    "grip_prompt": "Take hold of the trigger sprayer's bottle body.",
+    "avoid_part_text": "trigger",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "1be70a328b2d1a42941fa5ff06272e8b06a67d40": {
+    "grip_prompt": "Grasp the lotion pump by the bottle body.",
+    "avoid_part_text": "pump head",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "0f3cd638c64220955d8fb38becdf290ed3bca3af": {
+    "grip_prompt": "When picking up the lotion pump, hold the bottle body.",
+    "avoid_part_text": "pump head",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "2f4aea9b4209b0533980ca08bb63f6dfa5b75660": {
+    "grip_prompt": "Take hold of the lotion pump's bottle body.",
+    "avoid_part_text": "pump head",
+    "confidence": 0.95,
+    "fallback_used": false,
+    "source": "manual_claude_session"
+  },
+  "80c731be38784b3c97fa9ec8e24e9944bc3d9ca9": {
+    "grip_prompt": "grip the left",
+    "avoid_part_text": "headband",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "aa791c2760b7e3311ee152fab64eef50e2b7fdb6": {
+    "grip_prompt": "To use a cylinder bottle, grip the bottle body for a secure hold. Avoid touching the bottle cap.",
+    "avoid_part_text": "",
+    "confidence": 0.0,
+    "fallback_used": true,
+    "source": "hard_fallback"
+  },
+  "58d660e94204d715f5a55cc332908da05163cfd4": {
+    "grip_prompt": "grip the screwdriver",
+    "avoid_part_text": "screwdriver",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "4e5ccf05e0a664937539ac0cd90f02d5b694816d": {
+    "grip_prompt": "grip the pen",
+    "avoid_part_text": "pen",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "4e257298a4a3bb2c73c059bc5c80069c0b6f72e6": {
+    "grip_prompt": "grip the brush",
+    "avoid_part_text": "brush",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "e56e7167189f5440c189cffe4a43b67db0950712": {
+    "grip_prompt": "grip the teapot",
+    "avoid_part_text": "teapot",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "7e1fe7722f6904fb3129d9043226ae071310578d": {
+    "grip_prompt": "grip the knife",
+    "avoid_part_text": "knife",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "e95634882d5d9efbb2f1db94ec705d58bfd0fd92": {
+    "grip_prompt": "grip the hammer",
+    "avoid_part_text": "hammer",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "cd1e3837a916e2caea5ccee58c618ad10092abaf": {
+    "grip_prompt": "grip the pan",
+    "avoid_part_text": "pan",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "757537f3a008ad77eff68d10208556270e85618a": {
+    "grip_prompt": "grip the lightbulb",
+    "avoid_part_text": "bulb",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "3217cb3ccd6f90295510748a7d43f728ed84c005": {
+    "grip_prompt": "grip the controller",
+    "avoid_part_text": "controller",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "fef0f393bed39d3d7501849ef3e717877e83017c": {
+    "grip_prompt": "grip the mouse",
+    "avoid_part_text": "mouse",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "3fe0230b5a4726c6575bc91d683b0f1819c540b5": {
+    "grip_prompt": "To use a power drill, grip the drill grip for a secure hold. Avoid touching the drill trigger.",
+    "avoid_part_text": "",
+    "confidence": 0.0,
+    "fallback_used": true,
+    "source": "hard_fallback"
+  },
+  "3dc3f44ea281331734d41bae149f72e786beaf90": {
+    "grip_prompt": "grip the bottle",
+    "avoid_part_text": "bottle",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "bcdefad21d40150f99454ab0a849e6bd35cab00a": {
+    "grip_prompt": "grip the flashlight",
+    "avoid_part_text": "bulb",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "c1fa2a4d2e9791aaea0f8bf5c9af867d8efcf265": {
+    "grip_prompt": "To use a lotion pump, grip the bottle handle for a secure hold. Avoid touching the pump head.",
+    "avoid_part_text": "",
+    "confidence": 0.0,
+    "fallback_used": true,
+    "source": "hard_fallback"
+  },
+  "597366a002566c6d69276bc2105ba764193d2ed4": {
+    "grip_prompt": "grip the pincer",
+    "avoid_part_text": "pincer",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "2a3beb03a03b6df1fbb25c4c46d6de9f608e0020": {
+    "grip_prompt": "grip the tube",
+    "avoid_part_text": "tube",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "cd4474b6dcff7d1c84b1b39d96e20246278d8c8c": {
+    "grip_prompt": "grip the wineglass",
+    "avoid_part_text": "wineglass",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  },
+  "bee72c09f2c2fd3869471715c2e267a3288713ff": {
+    "grip_prompt": "grip the camera",
+    "avoid_part_text": "camera",
+    "confidence": 0.5,
+    "fallback_used": false,
+    "source": "rule_based"
+  }
+}

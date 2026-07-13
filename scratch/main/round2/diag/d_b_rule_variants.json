@@ -1,0 +1,532 @@
+{
+  "mug": {
+    "gen_A": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.5,
+        "FCR": 0.045548884751187665,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.5,
+        "FCR": 0.06917351049969066,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.5,
+        "FCR": 0.06917351049969066,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      }
+    },
+    "gen_C": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.0,
+        "FCR": 0.25606845146259477,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.0,
+        "FCR": 0.25606845146259477,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.0,
+        "FCR": 0.25606845146259477,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_pred": {
+      "R0": {
+        "CSR": 0.25,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.5,
+        "FCR": 0.32519259872682044,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.25,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.5,
+        "FCR": 0.32519259872682044,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.25,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.5,
+        "FCR": 0.32519259872682044,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      }
+    },
+    "smc_oracle": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.0,
+        "FCR": 0.41215539076604746,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.0,
+        "FCR": 0.41215539076604746,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.0,
+        "FCR": 0.41215539076604746,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      }
+    }
+  },
+  "wineglass": {
+    "gen_A": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.75,
+        "FCR": 0.01650232812927965,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.75,
+        "FCR": 0.01650232812927965,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.75,
+        "FCR": 0.01650232812927965,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      }
+    },
+    "gen_C": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_pred": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.75,
+        "FCR": 0.2502192021043402,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.5,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.75,
+        "FCR": 0.2502192021043402,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.5,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.75,
+        "FCR": 0.2502192021043402,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      }
+    },
+    "smc_oracle": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.5,
+        "FCR": 0.48379160057306714,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.5,
+        "FCR": 0.48379160057306714,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.5,
+        "FCR": 0.48379160057306714,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      }
+    }
+  },
+  "flashlight": {
+    "gen_A": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "gen_C": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_pred": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_oracle": {
+      "R0": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    }
+  },
+  "trigger_sprayer": {
+    "gen_A": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.75,
+        "SimSuccess": 0.75,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.75,
+        "SimSuccess": 0.75,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "gen_C": {
+      "R0": {
+        "CSR": 1.0,
+        "SimSuccess": 1.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.75,
+        "SimSuccess": 0.75,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.75,
+        "SimSuccess": 0.75,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_pred": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_oracle": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    }
+  },
+  "lotion_pump": {
+    "gen_A": {
+      "R0": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "gen_C": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.25,
+        "FCR": 0.005477308294209703,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.25,
+        "FCR": 0.005477308294209703,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.25,
+        "AvoidRate": 0.25,
+        "FCR": 0.005477308294209703,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      }
+    },
+    "smc_pred": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.25,
+        "SimSuccess": 0.25,
+        "AvoidRate": 1.0,
+        "FCR": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    },
+    "smc_oracle": {
+      "R0": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.75,
+        "FCR": 0.0,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "R1": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.75,
+        "FCR": 0.0,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "R2": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.75,
+        "FCR": 0.0,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      }
+    }
+  }
+}

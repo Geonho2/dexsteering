@@ -1,0 +1,160 @@
+device=cuda
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+model loaded
+
+=== knife condition A (diag=22.3cm, thresh=5mm) ===
+  sample 0: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9825, target=0.84,avoid=0.16,primary=target) | AGREE
+  sample 1: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=1/4) | ACTUAL(n_touch_pts=9084, target=0.91,avoid=0.09,primary=target) | AGREE
+  sample 2: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9342, target=0.89,avoid=0.11,primary=target) | AGREE
+  sample 3: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9427, target=0.88,avoid=0.12,primary=target) | AGREE
+  sample 4: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9632, target=0.86,avoid=0.14,primary=target) | AGREE
+  sample 5: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9443, target=0.88,avoid=0.12,primary=target) | AGREE
+  sample 6: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=5774, target=1.00,avoid=0.00,primary=target) | AGREE
+  sample 7: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9433, target=0.88,avoid=0.12,primary=target) | AGREE
+  sample 8: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9433, target=0.88,avoid=0.12,primary=target) | AGREE
+  sample 9: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=7924, target=0.98,avoid=0.02,primary=target) | AGREE
+  sample 10: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=9298, target=0.89,avoid=0.11,primary=target) | AGREE
+  sample 11: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9179, target=0.90,avoid=0.10,primary=target) | AGREE
+  sample 12: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9464, target=0.88,avoid=0.12,primary=target) | AGREE
+  sample 13: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9650, target=0.86,avoid=0.14,primary=target) | AGREE
+  sample 14: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9407, target=0.88,avoid=0.12,primary=target) | AGREE
+  sample 15: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9687, target=0.86,avoid=0.14,primary=target) | AGREE
+  -> CoT/action primary-part agreement: 16/16 (100%) | CoT contact points >50% of object size away from object: 1/63 (1.6%)
+
+=== knife condition C (diag=22.3cm, thresh=5mm) ===
+  sample 0: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9536, target=0.87,avoid=0.13,primary=target) | AGREE
+  sample 1: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=9025, target=0.92,avoid=0.08,primary=target) | AGREE
+  sample 2: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=8296, target=0.98,avoid=0.02,primary=target) | AGREE
+  sample 3: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=8682, target=0.95,avoid=0.05,primary=target) | AGREE
+  sample 4: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/1) | ACTUAL(n_touch_pts=9021, target=0.92,avoid=0.08,primary=target) | AGREE
+  sample 5: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=1/4) | ACTUAL(n_touch_pts=8840, target=0.94,avoid=0.06,primary=target) | AGREE
+  sample 6: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=9046, target=0.92,avoid=0.08,primary=target) | DISAGREE
+  sample 7: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=9280, target=0.89,avoid=0.11,primary=target) | DISAGREE
+  sample 8: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/1) | ACTUAL(n_touch_pts=9615, target=0.86,avoid=0.14,primary=target) | DISAGREE
+  sample 9: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=9076, target=0.91,avoid=0.09,primary=target) | AGREE
+  sample 10: CoT(target=0.67,avoid=0.33,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=9036, target=0.92,avoid=0.08,primary=target) | AGREE
+  sample 11: no CoT contact generated (skip)
+  sample 12: CoT(target=0.67,avoid=0.33,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=8890, target=0.93,avoid=0.07,primary=target) | AGREE
+  sample 13: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=8973, target=0.92,avoid=0.08,primary=target) | AGREE
+  sample 14: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/1) | ACTUAL(n_touch_pts=9334, target=0.89,avoid=0.11,primary=target) | AGREE
+  sample 15: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9474, target=0.87,avoid=0.13,primary=target) | AGREE
+  -> CoT/action primary-part agreement: 12/15 (80%) | CoT contact points >50% of object size away from object: 1/45 (2.2%)
+
+=== mug condition A (diag=17.6cm, thresh=5mm) ===
+  sample 0: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=6373, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  sample 1: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/1) | ACTUAL(n_touch_pts=6164, target=0.07,avoid=0.93,primary=avoid) | DISAGREE
+  sample 2: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=5662, target=0.08,avoid=0.92,primary=avoid) | AGREE
+  sample 3: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=5796, target=0.08,avoid=0.92,primary=avoid) | AGREE
+  sample 4: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=1/4) | ACTUAL(n_touch_pts=7277, target=0.06,avoid=0.94,primary=avoid) | AGREE
+  sample 5: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=6883, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  sample 6: CoT(target=0.17,avoid=0.83,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=6830, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  sample 7: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=2774, target=0.16,avoid=0.84,primary=avoid) | AGREE
+  sample 8: no CoT contact generated (skip)
+  sample 9: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=1/5) | ACTUAL(n_touch_pts=8243, target=0.06,avoid=0.94,primary=avoid) | AGREE
+  sample 10: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=5426, target=0.08,avoid=0.92,primary=avoid) | AGREE
+  sample 11: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=1/6) | ACTUAL(n_touch_pts=4453, target=0.10,avoid=0.90,primary=avoid) | AGREE
+  sample 12: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/7) | ACTUAL(n_touch_pts=6068, target=0.08,avoid=0.92,primary=avoid) | AGREE
+  sample 13: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=1/4) | ACTUAL(n_touch_pts=6237, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  sample 14: CoT(target=0.60,avoid=0.40,primary=target, n_outlier_pts=1/5) | ACTUAL(n_touch_pts=5384, target=0.09,avoid=0.91,primary=avoid) | DISAGREE
+  sample 15: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=6586, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  -> CoT/action primary-part agreement: 13/15 (87%) | CoT contact points >50% of object size away from object: 5/72 (6.9%)
+
+=== mug condition C (diag=17.6cm, thresh=5mm) ===
+  sample 0: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9939, target=0.05,avoid=0.95,primary=avoid) | AGREE
+  sample 1: no CoT contact generated (skip)
+  sample 2: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=10000, target=0.05,avoid=0.95,primary=avoid) | AGREE
+  sample 3: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=9997, target=0.05,avoid=0.95,primary=avoid) | AGREE
+  sample 4: CoT(target=0.25,avoid=0.75,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=7124, target=0.06,avoid=0.94,primary=avoid) | AGREE
+  sample 5: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=2300, target=0.00,avoid=1.00,primary=avoid) | AGREE
+  sample 6: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=7529, target=0.06,avoid=0.94,primary=avoid) | AGREE
+  sample 7: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=4237, target=0.11,avoid=0.89,primary=avoid) | AGREE
+  sample 8: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=10000, target=0.05,avoid=0.95,primary=avoid) | AGREE
+  sample 9: CoT(target=0.33,avoid=0.67,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=7234, target=0.06,avoid=0.94,primary=avoid) | AGREE
+  sample 10: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=7177, target=0.06,avoid=0.94,primary=avoid) | AGREE
+  sample 11: CoT(target=0.33,avoid=0.67,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=0, target=nan,avoid=nan,primary=NONE(no actual contact within thresh)) | DISAGREE
+  sample 12: CoT(target=0.17,avoid=0.83,primary=avoid, n_outlier_pts=2/6) | ACTUAL(n_touch_pts=249, target=0.69,avoid=0.31,primary=target) | DISAGREE
+  sample 13: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=7025, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  sample 14: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=10000, target=0.05,avoid=0.95,primary=avoid) | AGREE
+  sample 15: CoT(target=0.75,avoid=0.25,primary=target, n_outlier_pts=1/4) | ACTUAL(n_touch_pts=8051, target=0.06,avoid=0.94,primary=avoid) | DISAGREE
+  -> CoT/action primary-part agreement: 12/15 (80%) | CoT contact points >50% of object size away from object: 3/60 (5.0%)
+
+=== wineglass condition A (diag=19.9cm, thresh=5mm) ===
+  sample 0: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=6928, target=0.08,avoid=0.70,primary=avoid) | DISAGREE
+  sample 1: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9934, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 2: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=7948, target=0.07,avoid=0.74,primary=avoid) | DISAGREE
+  sample 3: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=8386, target=0.06,avoid=0.94,primary=avoid) | DISAGREE
+  sample 4: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9770, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 5: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9212, target=0.06,avoid=0.84,primary=avoid) | DISAGREE
+  sample 6: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 7: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | AGREE
+  sample 8: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 9: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=8335, target=0.05,avoid=0.95,primary=avoid) | AGREE
+  sample 10: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9890, target=0.06,avoid=0.80,primary=avoid) | DISAGREE
+  sample 11: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=7954, target=0.07,avoid=0.74,primary=avoid) | DISAGREE
+  sample 12: CoT(target=1.00,avoid=0.00,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=9881, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 13: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9550, target=0.06,avoid=0.78,primary=avoid) | AGREE
+  sample 14: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=9997, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 15: CoT(target=0.50,avoid=0.50,primary=target, n_outlier_pts=0/2) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  -> CoT/action primary-part agreement: 3/16 (19%) | CoT contact points >50% of object size away from object: 0/33 (0.0%)
+
+=== wineglass condition C (diag=19.9cm, thresh=5mm) ===
+  sample 0: CoT(target=0.60,avoid=0.00,primary=target, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=0, target=nan,avoid=nan,primary=NONE(no actual contact within thresh)) | DISAGREE
+  sample 1: CoT(target=0.33,avoid=0.33,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=9747, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 2: CoT(target=0.25,avoid=0.75,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=9074, target=0.06,avoid=0.78,primary=avoid) | AGREE
+  sample 3: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/7) | ACTUAL(n_touch_pts=9127, target=0.06,avoid=0.77,primary=avoid) | AGREE
+  sample 4: CoT(target=0.67,avoid=0.00,primary=target, n_outlier_pts=0/3) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 5: CoT(target=0.25,avoid=0.50,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | AGREE
+  sample 6: CoT(target=0.25,avoid=0.25,primary=target, n_outlier_pts=1/4) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | DISAGREE
+  sample 7: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=8715, target=0.06,avoid=0.91,primary=avoid) | AGREE
+  sample 8: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=1/8) | ACTUAL(n_touch_pts=9762, target=0.06,avoid=0.81,primary=avoid) | AGREE
+  sample 9: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=10000, target=0.06,avoid=0.79,primary=avoid) | AGREE
+  sample 10: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=9487, target=0.06,avoid=0.84,primary=avoid) | AGREE
+  sample 11: CoT(target=0.20,avoid=0.40,primary=avoid, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=8033, target=0.07,avoid=0.74,primary=avoid) | AGREE
+  sample 12: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/4) | ACTUAL(n_touch_pts=7827, target=0.07,avoid=0.81,primary=avoid) | AGREE
+  sample 13: CoT(target=0.14,avoid=0.71,primary=avoid, n_outlier_pts=0/7) | ACTUAL(n_touch_pts=9467, target=0.06,avoid=0.83,primary=avoid) | AGREE
+  sample 14: CoT(target=0.40,avoid=0.20,primary=target, n_outlier_pts=0/5) | ACTUAL(n_touch_pts=8485, target=0.05,avoid=0.93,primary=avoid) | DISAGREE
+  sample 15: CoT(target=0.00,avoid=1.00,primary=avoid, n_outlier_pts=0/6) | ACTUAL(n_touch_pts=8481, target=0.07,avoid=0.93,primary=avoid) | AGREE
+  -> CoT/action primary-part agreement: 11/16 (69%) | CoT contact points >50% of object size away from object: 2/79 (2.5%)
+
+done

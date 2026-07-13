@@ -1,0 +1,12 @@
+{
+  "prompt_C": "To use a trigger sprayer, grip the bottle body with four fingers for a secure hold. Avoid touching the trigger.",
+  "parse_ok": false,
+  "pattern_id": -1,
+  "grasping_part_raw": "",
+  "forbidden_part_raw": "",
+  "resolved_target": "bottle_body",
+  "resolved_avoid": "trigger",
+  "grip_prompt": "To use a trigger sprayer, grip the body.",
+  "used_fallback": true,
+  "fallback_reason": "no_pattern_match"
+}

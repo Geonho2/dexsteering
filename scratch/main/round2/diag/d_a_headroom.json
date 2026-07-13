@@ -1,0 +1,132 @@
+{
+  "mug": {
+    "gen_A": {
+      "oracle_upper_CSR": 0.5,
+      "rule_CSR": 0.0,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "gen_C": {
+      "oracle_upper_CSR": 0.5,
+      "rule_CSR": 0.0,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "smc_pred": {
+      "oracle_upper_CSR": 0.75,
+      "rule_CSR": 0.25,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "smc_oracle": {
+      "oracle_upper_CSR": 0.5,
+      "rule_CSR": 0.0,
+      "gap": 0.5,
+      "n_seeds": 4
+    }
+  },
+  "wineglass": {
+    "gen_A": {
+      "oracle_upper_CSR": 0.75,
+      "rule_CSR": 0.5,
+      "gap": 0.25,
+      "n_seeds": 4
+    },
+    "gen_C": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 0.25,
+      "gap": 0.75,
+      "n_seeds": 4
+    },
+    "smc_pred": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 0.25,
+      "gap": 0.75,
+      "n_seeds": 4
+    },
+    "smc_oracle": {
+      "oracle_upper_CSR": 0.75,
+      "rule_CSR": 0.0,
+      "gap": 0.75,
+      "n_seeds": 4
+    }
+  },
+  "flashlight": {
+    "gen_A": {
+      "oracle_upper_CSR": 0.75,
+      "rule_CSR": 0.0,
+      "gap": 0.75,
+      "n_seeds": 4
+    },
+    "gen_C": {
+      "oracle_upper_CSR": 0.5,
+      "rule_CSR": 0.0,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "smc_pred": {
+      "oracle_upper_CSR": 0.25,
+      "rule_CSR": 0.0,
+      "gap": 0.25,
+      "n_seeds": 4
+    },
+    "smc_oracle": {
+      "oracle_upper_CSR": 0.25,
+      "rule_CSR": 0.25,
+      "gap": 0.0,
+      "n_seeds": 4
+    }
+  },
+  "trigger_sprayer": {
+    "gen_A": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 0.5,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "gen_C": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 1.0,
+      "gap": 0.0,
+      "n_seeds": 4
+    },
+    "smc_pred": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 0.5,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "smc_oracle": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 0.5,
+      "gap": 0.5,
+      "n_seeds": 4
+    }
+  },
+  "lotion_pump": {
+    "gen_A": {
+      "oracle_upper_CSR": 1.0,
+      "rule_CSR": 0.5,
+      "gap": 0.5,
+      "n_seeds": 4
+    },
+    "gen_C": {
+      "oracle_upper_CSR": 0.25,
+      "rule_CSR": 0.0,
+      "gap": 0.25,
+      "n_seeds": 4
+    },
+    "smc_pred": {
+      "oracle_upper_CSR": 0.75,
+      "rule_CSR": 0.0,
+      "gap": 0.75,
+      "n_seeds": 4
+    },
+    "smc_oracle": {
+      "oracle_upper_CSR": 0.75,
+      "rule_CSR": 0.0,
+      "gap": 0.75,
+      "n_seeds": 4
+    }
+  }
+}

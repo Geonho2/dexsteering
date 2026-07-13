@@ -1,0 +1,572 @@
+{
+  "mug": {
+    "hard_case": true,
+    "tau_obj_mm": 0.7215601568476601,
+    "rows": {
+      "GT": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.6666666666666666,
+        "FCR": 0.1282393267127039,
+        "TCR": 0.8525749287719133,
+        "n": 6
+      },
+      "Base(A)": {
+        "CSR": 0.0,
+        "SimSuccess": 0.546875,
+        "AvoidRate": 0.15625,
+        "FCR": 0.4495402275874269,
+        "TCR": 0.5511537678501782,
+        "n": 64
+      },
+      "Base(C)": {
+        "CSR": 0.0,
+        "SimSuccess": 0.609375,
+        "AvoidRate": 0.078125,
+        "FCR": 0.5379794518711772,
+        "TCR": 0.45493289377270246,
+        "n": 64
+      },
+      "BoN-C(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.75,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.15111059299625804,
+        "FCR_std": 0.111748973509407,
+        "TCR": 0.8055163020697969,
+        "TCR_std": 0.0969251625283256,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      },
+      "BoN-C(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 0.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.18443958434272584,
+        "FCR_std": 0.131545604497193,
+        "TCR": 0.7826335121622343,
+        "TCR_std": 0.12978751785199533,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      },
+      "BoN-A(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.25,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.5,
+        "AvoidRate_std": 0.5,
+        "FCR": 0.2598433650880207,
+        "FCR_std": 0.4006479584149464,
+        "TCR": 0.7287858557699952,
+        "TCR_std": 0.40098311001038434,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "BoN-A(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 0.5,
+        "AvoidRate_std": 0.5,
+        "FCR": 0.04958989835474531,
+        "FCR_std": 0.0420958000398681,
+        "TCR": 0.9401663957569015,
+        "TCR_std": 0.04205797359627615,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(pred)": {
+        "CSR": 0.25,
+        "CSR_std": 0.4330127018922193,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 0.5,
+        "AvoidRate_std": 0.5,
+        "FCR": 0.3267034994116822,
+        "FCR_std": 0.3936055199545275,
+        "TCR": 0.8692037828310313,
+        "TCR_std": 0.09201864668810567,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.25,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.412259008744128,
+        "FCR_std": 0.348444177165182,
+        "TCR": 0.555715550327367,
+        "TCR_std": 0.3305837164522057,
+        "no_clean_rate": 1.0,
+        "n_seeds": 4
+      }
+    }
+  },
+  "wineglass": {
+    "hard_case": false,
+    "tau_obj_mm": 2.508444510900552,
+    "rows": {
+      "GT": {
+        "CSR": 0.6666666666666666,
+        "SimSuccess": 0.8888888888888888,
+        "AvoidRate": 0.6666666666666666,
+        "FCR": 0.2895592544288706,
+        "TCR": 0.4060609696102373,
+        "n": 9
+      },
+      "Base(A)": {
+        "CSR": 0.0625,
+        "SimSuccess": 0.515625,
+        "AvoidRate": 0.375,
+        "FCR": 0.49589441624516445,
+        "TCR": 0.2646790990903955,
+        "n": 64
+      },
+      "Base(C)": {
+        "CSR": 0.0625,
+        "SimSuccess": 0.609375,
+        "AvoidRate": 0.3125,
+        "FCR": 0.6439508745454722,
+        "TCR": 0.13748170256051592,
+        "n": 64
+      },
+      "BoN-C(pred)": {
+        "CSR": 0.25,
+        "CSR_std": 0.4330127018922193,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 0.2855955263245468,
+        "TCR_std": 0.15845031867111636,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-C(oracle)": {
+        "CSR": 0.25,
+        "CSR_std": 0.4330127018922193,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 0.2855955263245468,
+        "TCR_std": 0.15845031867111636,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-A(pred)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.75,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.75,
+        "AvoidRate_std": 0.4330127018922193,
+        "FCR": 0.04209927464087612,
+        "FCR_std": 0.07291808263979345,
+        "TCR": 0.3595444159438312,
+        "TCR_std": 0.10131742011375118,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "BoN-A(oracle)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.75,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.75,
+        "AvoidRate_std": 0.4330127018922193,
+        "FCR": 0.04209927464087612,
+        "FCR_std": 0.07291808263979345,
+        "TCR": 0.3595444159438312,
+        "TCR_std": 0.10131742011375118,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(pred)": {
+        "CSR": 0.25,
+        "CSR_std": 0.4330127018922193,
+        "SimSuccess": 0.75,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.75,
+        "AvoidRate_std": 0.4330127018922193,
+        "FCR": 0.2502130379207499,
+        "FCR_std": 0.43288984418104803,
+        "TCR": 0.20237063194419752,
+        "TCR_std": 0.25748825356643973,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 0.5,
+        "AvoidRate_std": 0.5,
+        "FCR": 0.4824967416232633,
+        "FCR_std": 0.42848097136856517,
+        "TCR": 0.04186339708318787,
+        "TCR_std": 0.052213213807803104,
+        "no_clean_rate": 0.5,
+        "n_seeds": 4
+      }
+    }
+  },
+  "flashlight": {
+    "hard_case": false,
+    "tau_obj_mm": 8.36302862298985,
+    "rows": {
+      "GT": {
+        "CSR": 0.625,
+        "SimSuccess": 0.875,
+        "AvoidRate": 0.75,
+        "FCR": 0.009465728823705477,
+        "TCR": 0.9759440160980668,
+        "n": 8
+      },
+      "Base(A)": {
+        "CSR": 0.09375,
+        "SimSuccess": 0.1875,
+        "AvoidRate": 0.828125,
+        "FCR": 0.15216600432962382,
+        "TCR": 0.9545446872170954,
+        "n": 64
+      },
+      "Base(C)": {
+        "CSR": 0.03125,
+        "SimSuccess": 0.109375,
+        "AvoidRate": 0.484375,
+        "FCR": 0.5283301453572278,
+        "TCR": 0.5561853063277769,
+        "n": 64
+      },
+      "BoN-C(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-C(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-A(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-A(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(oracle)": {
+        "CSR": 0.25,
+        "CSR_std": 0.4330127018922193,
+        "SimSuccess": 0.25,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    }
+  },
+  "trigger_sprayer": {
+    "hard_case": false,
+    "tau_obj_mm": 19.08285070609913,
+    "rows": {
+      "GT": {
+        "CSR": 0.5714285714285714,
+        "SimSuccess": 0.8,
+        "AvoidRate": 0.7523809523809524,
+        "FCR": 0.01629056592824481,
+        "TCR": 0.949419746790527,
+        "n": 105
+      },
+      "Base(A)": {
+        "CSR": 0.328125,
+        "SimSuccess": 0.640625,
+        "AvoidRate": 0.46875,
+        "FCR": 0.046371182230839414,
+        "TCR": 0.8412009043277939,
+        "n": 64
+      },
+      "Base(C)": {
+        "CSR": 0.0625,
+        "SimSuccess": 0.59375,
+        "AvoidRate": 0.1875,
+        "FCR": 0.08363136548048511,
+        "TCR": 0.7457599451059245,
+        "n": 64
+      },
+      "BoN-C(pred)": {
+        "CSR": 1.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 1.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-C(oracle)": {
+        "CSR": 1.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 1.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-A(pred)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-A(oracle)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(pred)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(oracle)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 0.9929435483870968,
+        "TCR_std": 0.012222132714699728,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      }
+    }
+  },
+  "lotion_pump": {
+    "hard_case": false,
+    "tau_obj_mm": 12.40083356146515,
+    "rows": {
+      "GT": {
+        "CSR": 0.7049180327868853,
+        "SimSuccess": 0.9344262295081968,
+        "AvoidRate": 0.7377049180327869,
+        "FCR": 0.03607398357752125,
+        "TCR": 0.9639260164224788,
+        "n": 61
+      },
+      "Base(A)": {
+        "CSR": 0.078125,
+        "SimSuccess": 0.515625,
+        "AvoidRate": 0.328125,
+        "FCR": 0.20037790534438069,
+        "TCR": 0.8262310979287821,
+        "n": 64
+      },
+      "Base(C)": {
+        "CSR": 0.0,
+        "SimSuccess": 0.40625,
+        "AvoidRate": 0.171875,
+        "FCR": 0.3616523619236601,
+        "TCR": 0.734744438417681,
+        "n": 64
+      },
+      "BoN-C(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.25,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.25,
+        "AvoidRate_std": 0.4330127018922193,
+        "FCR": 0.0035530990919857876,
+        "FCR_std": 0.006154148151646228,
+        "TCR": 0.9964469009080142,
+        "TCR_std": 0.0061541481516462215,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      },
+      "BoN-C(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.25,
+        "SimSuccess_std": 0.4330127018922193,
+        "AvoidRate": 0.25,
+        "AvoidRate_std": 0.4330127018922193,
+        "FCR": 0.0035530990919857876,
+        "FCR_std": 0.006154148151646228,
+        "TCR": 0.9964469009080142,
+        "TCR_std": 0.0061541481516462215,
+        "no_clean_rate": 0.75,
+        "n_seeds": 4
+      },
+      "BoN-A(pred)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "BoN-A(oracle)": {
+        "CSR": 0.5,
+        "CSR_std": 0.5,
+        "SimSuccess": 0.5,
+        "SimSuccess_std": 0.5,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(pred)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 1.0,
+        "AvoidRate_std": 0.0,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.0,
+        "n_seeds": 4
+      },
+      "SMC(decompose-C)(oracle)": {
+        "CSR": 0.0,
+        "CSR_std": 0.0,
+        "SimSuccess": 0.0,
+        "SimSuccess_std": 0.0,
+        "AvoidRate": 0.75,
+        "AvoidRate_std": 0.4330127018922193,
+        "FCR": 0.0,
+        "FCR_std": 0.0,
+        "TCR": 1.0,
+        "TCR_std": 0.0,
+        "no_clean_rate": 0.25,
+        "n_seeds": 4
+      }
+    }
+  }
+}

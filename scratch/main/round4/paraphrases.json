@@ -1,0 +1,52 @@
+{
+  "mug": {
+    "object": "mug",
+    "target": "handle",
+    "avoid": "body",
+    "paraphrases": [
+      "Grasp the mug by the handle, but do not make contact with the body.",
+      "When picking up the mug, hold the handle and keep your fingers off the body.",
+      "Take hold of the mug's handle; the body must not be touched."
+    ]
+  },
+  "wineglass": {
+    "object": "wineglass",
+    "target": "stem",
+    "avoid": "bowl",
+    "paraphrases": [
+      "Grasp the wineglass by the stem, but do not make contact with the bowl.",
+      "When picking up the wineglass, hold the stem and keep your fingers off the bowl.",
+      "Take hold of the wineglass's stem; the bowl must not be touched."
+    ]
+  },
+  "flashlight": {
+    "object": "flashlight",
+    "target": "handle",
+    "avoid": "bulb and reflector",
+    "paraphrases": [
+      "Grasp the flashlight by the handle, but do not make contact with the bulb and reflector.",
+      "When picking up the flashlight, hold the handle and keep your fingers off the bulb and reflector.",
+      "Take hold of the flashlight's handle; the bulb and reflector must not be touched."
+    ]
+  },
+  "trigger_sprayer": {
+    "object": "trigger sprayer",
+    "target": "bottle body",
+    "avoid": "trigger",
+    "paraphrases": [
+      "Grasp the trigger sprayer by the bottle body, but do not make contact with the trigger.",
+      "When picking up the trigger sprayer, hold the bottle body and keep your fingers off the trigger.",
+      "Take hold of the trigger sprayer's bottle body; the trigger must not be touched."
+    ]
+  },
+  "lotion_pump": {
+    "object": "lotion pump",
+    "target": "bottle body",
+    "avoid": "pump head",
+    "paraphrases": [
+      "Grasp the lotion pump by the bottle body, but do not make contact with the pump head.",
+      "When picking up the lotion pump, hold the bottle body and keep your fingers off the pump head.",
+      "Take hold of the lotion pump's bottle body; the pump head must not be touched."
+    ]
+  }
+}

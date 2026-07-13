@@ -1,0 +1,68 @@
+{
+  "penalty_violation_crosstab": {
+    "crosstab": {
+      "0": {
+        "violated": 1546,
+        "clean": 1957
+      },
+      "1": {
+        "violated": 159,
+        "clean": 92
+      },
+      "2": {
+        "violated": 46,
+        "clean": 21
+      },
+      "3+": {
+        "violated": 16,
+        "clean": 3
+      }
+    },
+    "zero_penalty_total": 3503,
+    "zero_penalty_but_final_violation": 1546,
+    "zero_penalty_violation_rate": 0.4413359977162432
+  },
+  "lambda_sweep": {
+    "wineglass": {
+      "smc_pred": {
+        "CSR": 0.5,
+        "SimSuccess": 0.75,
+        "AvoidRate": 0.625,
+        "n_seeds": 8
+      },
+      "smc_pred_lam1": {
+        "CSR": 0.375,
+        "SimSuccess": 0.875,
+        "AvoidRate": 0.5,
+        "n_seeds": 8
+      },
+      "smc_pred_lam4": {
+        "CSR": 0.125,
+        "SimSuccess": 0.5,
+        "AvoidRate": 0.375,
+        "n_seeds": 8
+      }
+    },
+    "flashlight": {
+      "smc_pred": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 0.875,
+        "n_seeds": 8
+      },
+      "smc_pred_lam1": {
+        "CSR": 0.5,
+        "SimSuccess": 0.5,
+        "AvoidRate": 1.0,
+        "n_seeds": 8
+      },
+      "smc_pred_lam4": {
+        "CSR": 0.0,
+        "SimSuccess": 0.0,
+        "AvoidRate": 1.0,
+        "n_seeds": 8
+      }
+    }
+  },
+  "no_clean_rates": {}
+}

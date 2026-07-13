@@ -1,0 +1,121 @@
+model:
+  model_type: dexter_partfield_qwen2_5
+  encoder:
+    type: partfield
+    variant: base
+    normalize_point_cloud: true
+    downsample_patch_embeddings: true
+    freeze: false
+  vlm:
+    model_id: Qwen/Qwen2.5-0.5B-Instruct
+    freeze: false
+  tokenizer:
+    model_id: ${model.vlm.model_id}
+  action_dim: 28
+  action_horizon: 1
+  use_state_input: false
+  action:
+    bins: 256
+    min_action: -1
+    max_action: 1
+    position_bins: 256
+    min_position: -0.4
+    max_position: 0.4
+  shadowhand:
+    base_dir: ./assets/shadowhand
+  attention_type: sdpa
+  gradient_checkpointing: false
+  label_smoothing: null
+  bidirectional_attention_scope: pointcloud
+training:
+  output_dir: null
+  pretrained_checkpoint: null
+  max_steps: 20
+  batch_size: 4
+  eval_batch_size: 4
+  grad_accum_steps: 1
+  learning_rate: 0.0001
+  warmup_steps: 1000
+  decay_steps: 30000
+  decay_lr: 2.5e-06
+  max_grad_norm: 1.0
+  b1: 0.9
+  b2: 0.95
+  eps: 1.0e-08
+  weight_decay: 1.0e-10
+  bf16: true
+  fp16: false
+  precision: bfloat16
+  do_eval: false
+  save_steps: 10000
+  eval_steps: 5000
+  log_steps: 1
+  gradient_checkpointing: false
+  torch_compile: false
+  torch_compile_mode: reduce-overhead
+  num_workers: 4
+  seed: 42
+  resume: null
+data:
+  name: dexgys
+  path: /root/data/dexgys_final
+  overfitting: false
+  max_points: 10000
+  max_num_tokens: 176
+  padding_side: left
+  norm_stats_path: ./assets/dexgys
+  transforms:
+    normalize_pc:
+      _target_: dexter.data.transforms.NormalizePointCloud
+      enabled: false
+    rotate:
+      _target_: dexter.data.transforms.RotateSceneZ
+      angle_range:
+      - 0
+      - 6.283185307179586
+      enabled: false
+    normalize:
+      _target_: dexter.data.transforms.Normalize
+      norm_stats: null
+      use_quantiles: true
+      enabled: true
+    tokenize:
+      _target_: dexter.data.transforms.TokenizePromptQwen3
+      base_tokenizer: null
+      action_tokenizer: null
+      max_length: 144
+      training_stage: 2
+      is_training: true
+      contact_position_dropout: 0.0
+      enabled: true
+    to_tensor:
+      _target_: dexter.data.transforms.ToTensor
+      enabled: true
+  eval_transforms:
+    tokenize:
+      _target_: dexter.data.transforms.TokenizePromptQwen3
+      base_tokenizer: null
+      action_tokenizer: null
+      max_length: 256
+      training_stage: 2
+      is_training: false
+      contact_position_dropout: 0.0
+      enabled: true
+    to_tensor:
+      _target_: dexter.data.transforms.ToTensor
+      enabled: true
+  post_transforms:
+    detokenize_action:
+      _target_: dexter.data.transforms.DetokenizeAction
+      action_tokenizer: null
+      enabled: true
+    unnormalize:
+      _target_: dexter.data.transforms.Unnormalize
+      norm_stats: null
+      use_quantiles: true
+      enabled: true
+wandb:
+  enabled: false
+  project: dexter
+  entity: junha-lee
+experiment_name: dexter_smoketest

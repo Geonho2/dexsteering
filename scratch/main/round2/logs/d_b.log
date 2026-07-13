@@ -1,0 +1,67 @@
+=== mug ===
+  gen_A        R0  CSR=0.000  SimSuccess=0.000  AvoidRate=0.500  FCR=0.046  no_clean=0.500
+  gen_A        R1  CSR=0.250  SimSuccess=0.250  AvoidRate=0.500  FCR=0.069  no_clean=0.500
+  gen_A        R2  CSR=0.250  SimSuccess=0.250  AvoidRate=0.500  FCR=0.069  no_clean=0.500
+  gen_C        R0  CSR=0.000  SimSuccess=0.750  AvoidRate=0.000  FCR=0.256  no_clean=1.000
+  gen_C        R1  CSR=0.000  SimSuccess=0.750  AvoidRate=0.000  FCR=0.256  no_clean=1.000
+  gen_C        R2  CSR=0.000  SimSuccess=0.750  AvoidRate=0.000  FCR=0.256  no_clean=1.000
+  smc_pred     R0  CSR=0.250  SimSuccess=0.500  AvoidRate=0.500  FCR=0.325  no_clean=0.750
+  smc_pred     R1  CSR=0.250  SimSuccess=0.500  AvoidRate=0.500  FCR=0.325  no_clean=0.750
+  smc_pred     R2  CSR=0.250  SimSuccess=0.500  AvoidRate=0.500  FCR=0.325  no_clean=0.750
+  smc_oracle   R0  CSR=0.000  SimSuccess=0.250  AvoidRate=0.000  FCR=0.412  no_clean=1.000
+  smc_oracle   R1  CSR=0.000  SimSuccess=0.250  AvoidRate=0.000  FCR=0.412  no_clean=1.000
+  smc_oracle   R2  CSR=0.000  SimSuccess=0.250  AvoidRate=0.000  FCR=0.412  no_clean=1.000
+=== wineglass ===
+  gen_A        R0  CSR=0.500  SimSuccess=0.500  AvoidRate=0.750  FCR=0.017  no_clean=0.250
+  gen_A        R1  CSR=0.500  SimSuccess=0.500  AvoidRate=0.750  FCR=0.017  no_clean=0.250
+  gen_A        R2  CSR=0.500  SimSuccess=0.500  AvoidRate=0.750  FCR=0.017  no_clean=0.250
+  gen_C        R0  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R1  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R2  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R0  CSR=0.500  SimSuccess=0.750  AvoidRate=0.750  FCR=0.250  no_clean=0.250
+  smc_pred     R1  CSR=0.500  SimSuccess=0.750  AvoidRate=0.750  FCR=0.250  no_clean=0.250
+  smc_pred     R2  CSR=0.500  SimSuccess=0.750  AvoidRate=0.750  FCR=0.250  no_clean=0.250
+  smc_oracle   R0  CSR=0.000  SimSuccess=0.000  AvoidRate=0.500  FCR=0.484  no_clean=0.500
+  smc_oracle   R1  CSR=0.000  SimSuccess=0.000  AvoidRate=0.500  FCR=0.484  no_clean=0.500
+  smc_oracle   R2  CSR=0.000  SimSuccess=0.000  AvoidRate=0.500  FCR=0.484  no_clean=0.500
+=== flashlight ===
+  gen_A        R0  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_A        R1  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_A        R2  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R0  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R1  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R2  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R0  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R1  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R2  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R0  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R1  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R2  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+=== trigger_sprayer ===
+  gen_A        R0  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_A        R1  CSR=0.750  SimSuccess=0.750  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_A        R2  CSR=0.750  SimSuccess=0.750  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R0  CSR=1.000  SimSuccess=1.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R1  CSR=0.750  SimSuccess=0.750  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R2  CSR=0.750  SimSuccess=0.750  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R0  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R1  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R2  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R0  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R1  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R2  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+=== lotion_pump ===
+  gen_A        R0  CSR=0.500  SimSuccess=0.500  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_A        R1  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_A        R2  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  gen_C        R0  CSR=0.000  SimSuccess=0.250  AvoidRate=0.250  FCR=0.005  no_clean=0.750
+  gen_C        R1  CSR=0.000  SimSuccess=0.250  AvoidRate=0.250  FCR=0.005  no_clean=0.750
+  gen_C        R2  CSR=0.000  SimSuccess=0.250  AvoidRate=0.250  FCR=0.005  no_clean=0.750
+  smc_pred     R0  CSR=0.000  SimSuccess=0.000  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R1  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_pred     R2  CSR=0.250  SimSuccess=0.250  AvoidRate=1.000  FCR=0.000  no_clean=0.000
+  smc_oracle   R0  CSR=0.000  SimSuccess=0.000  AvoidRate=0.750  FCR=0.000  no_clean=0.250
+  smc_oracle   R1  CSR=0.000  SimSuccess=0.000  AvoidRate=0.750  FCR=0.000  no_clean=0.250
+  smc_oracle   R2  CSR=0.000  SimSuccess=0.000  AvoidRate=0.750  FCR=0.000  no_clean=0.250
+
+saved -> /workspace/dexter/scratch/main/round2/diag/d_b_rule_variants.json

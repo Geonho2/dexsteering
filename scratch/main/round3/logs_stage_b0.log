@@ -1,0 +1,11 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+mug: n_P1_pred=14848 n_F_delta_pred=33464 tau_free_T2_pred=10.60mm tau_free_T2_oracle=9.82mm
+wineglass: n_P1_pred=4352 n_F_delta_pred=62790 tau_free_T2_pred=12.11mm tau_free_T2_oracle=11.82mm
+flashlight: n_P1_pred=46677 n_F_delta_pred=28289 tau_free_T2_pred=5.00mm tau_free_T2_oracle=5.00mm
+trigger_sprayer: n_P1_pred=41243 n_F_delta_pred=1715 tau_free_T2_pred=7.05mm tau_free_T2_oracle=6.53mm
+lotion_pump: n_P1_pred=25075 n_F_delta_pred=10278 tau_free_T2_pred=5.80mm tau_free_T2_oracle=6.13mm
+saved -> /workspace/dexter/scratch/main/round3/pred_masks_and_thresholds.json

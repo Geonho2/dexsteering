@@ -81,7 +81,11 @@ class IsaacValidator:
         self.sim_params.gravity = gymapi.Vec3(0.0, -9.8, 0)
 
         # set PhysX-specific parameters
-        self.sim_params.physx.use_gpu = True
+        # NOTE: GPU PhysX context creation segfaults on this machine (Turing TITAN RTX +
+        # driver 535 + Isaac Gym Preview 4) immediately after sim creation. CPU PhysX
+        # works fine, so we fall back to it; a real CUDA graphics device also segfaults
+        # even with physx.use_gpu=False, so graphics device must stay -1 (no rendering).
+        self.sim_params.physx.use_gpu = False
         self.sim_params.physx.solver_type = 1
         self.sim_params.physx.num_position_iterations = 8
         self.sim_params.physx.num_velocity_iterations = 0
@@ -89,7 +93,7 @@ class IsaacValidator:
         self.sim_params.physx.rest_offset = 0.0
 
         self.sim_params.use_gpu_pipeline = False
-        self.sim = gym.create_sim(self.gpu, self.gpu, gymapi.SIM_PHYSX, self.sim_params)
+        self.sim = gym.create_sim(self.gpu, -1, gymapi.SIM_PHYSX, self.sim_params)
         self.camera_props = gymapi.CameraProperties()
         self.camera_props.width = 800
         self.camera_props.height = 600
@@ -335,7 +339,7 @@ class IsaacValidator:
 
     def reset_simulator(self):
         gym.destroy_sim(self.sim)
-        self.sim = gym.create_sim(self.gpu, self.gpu, gymapi.SIM_PHYSX, self.sim_params)
+        self.sim = gym.create_sim(self.gpu, -1, gymapi.SIM_PHYSX, self.sim_params)
         if self.has_viewer:
             self.viewer = gym.create_viewer(self.sim, self.camera_props)
         self.envs = []

@@ -1,0 +1,9 @@
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[knife] acc=0.995 IoU(target)=0.994 IoU(avoid)=0.974 IoU(avoid,eroded5mm)=1.000 n_mismatch=46/10000 low_IoU_flag=no
+[mug] acc=0.996 IoU(target)=0.914 IoU(avoid)=0.996 IoU(avoid,eroded5mm)=1.000 n_mismatch=40/10000 low_IoU_flag=no
+[wineglass] acc=0.998 IoU(target)=0.968 IoU(avoid)=0.998 IoU(avoid,eroded5mm)=1.000 n_mismatch=19/8506 low_IoU_flag=no
+saved -> /workspace/dexter/scratch/smc_main/phase0c_sphi_results.json

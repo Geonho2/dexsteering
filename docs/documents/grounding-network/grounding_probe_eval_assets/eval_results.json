@@ -1,0 +1,1566 @@
+{
+  "checkpoint_dir": "checkpoints/grounding_probe_v0",
+  "task1_ap_iou": {
+    "per_part": [
+      {
+        "part": "drill_trigger",
+        "category": "power_drill",
+        "n_points": 9939,
+        "n_pos": 173,
+        "ap": 0.5871276363847547,
+        "iou_at_0.5": 0.45588235294117646
+      },
+      {
+        "part": "bottle_handle",
+        "category": "bottle",
+        "n_points": 99550,
+        "n_pos": 763,
+        "ap": 0.6463739217988189,
+        "iou_at_0.5": 0.42330827067669174
+      },
+      {
+        "part": "eyepiece",
+        "category": "binoculars",
+        "n_points": 59789,
+        "n_pos": 10800,
+        "ap": 0.7594445496157,
+        "iou_at_0.5": 0.5126526278534772
+      },
+      {
+        "part": "bottle_cap",
+        "category": "bottle",
+        "n_points": 99550,
+        "n_pos": 9304,
+        "ap": 0.8014581610041329,
+        "iou_at_0.5": 0.5640927380724277
+      },
+      {
+        "part": "wrench_handle",
+        "category": "wrench",
+        "n_points": 9990,
+        "n_pos": 5521,
+        "ap": 0.8659565846783881,
+        "iou_at_0.5": 0.5042344173441734
+      },
+      {
+        "part": "teapot_lid",
+        "category": "teapot",
+        "n_points": 39839,
+        "n_pos": 3125,
+        "ap": 0.876640868296259,
+        "iou_at_0.5": 0.6149289099526066
+      },
+      {
+        "part": "wineglass_stem",
+        "category": "wineglass",
+        "n_points": 39902,
+        "n_pos": 3714,
+        "ap": 0.8829349446721964,
+        "iou_at_0.5": 0.6264831514000949
+      },
+      {
+        "part": "nozzle",
+        "category": "trigger_sprayer",
+        "n_points": 19938,
+        "n_pos": 400,
+        "ap": 0.9048858206896621,
+        "iou_at_0.5": 0.6151202749140894
+      },
+      {
+        "part": "lightbulb_connector",
+        "category": "lightbulb",
+        "n_points": 19972,
+        "n_pos": 2132,
+        "ap": 0.9142339723770245,
+        "iou_at_0.5": 0.8967880085653105
+      },
+      {
+        "part": "mug_handle",
+        "category": "mug",
+        "n_points": 329577,
+        "n_pos": 21229,
+        "ap": 0.9162892355563061,
+        "iou_at_0.5": 0.8219569525740886
+      },
+      {
+        "part": "mouse_control_buttons",
+        "category": "mouse",
+        "n_points": 9956,
+        "n_pos": 3923,
+        "ap": 0.9279401500702625,
+        "iou_at_0.5": 0.7517569712083427
+      },
+      {
+        "part": "teapot_handle",
+        "category": "teapot",
+        "n_points": 39839,
+        "n_pos": 2596,
+        "ap": 0.9374180318622454,
+        "iou_at_0.5": 0.7581274382314694
+      },
+      {
+        "part": "bulb_and_reflector",
+        "category": "flashlight",
+        "n_points": 29945,
+        "n_pos": 13630,
+        "ap": 0.9444931544868613,
+        "iou_at_0.5": 0.7681148855518297
+      },
+      {
+        "part": "closure",
+        "category": "trigger_sprayer",
+        "n_points": 19938,
+        "n_pos": 3376,
+        "ap": 0.9490380934877152,
+        "iou_at_0.5": 0.8580763199163617
+      },
+      {
+        "part": "camera_grip_and_control_panel",
+        "category": "camera",
+        "n_points": 109378,
+        "n_pos": 21752,
+        "ap": 0.9529655210527814,
+        "iou_at_0.5": 0.7809882238679131
+      },
+      {
+        "part": "pen_cap",
+        "category": "marker",
+        "n_points": 129522,
+        "n_pos": 15100,
+        "ap": 0.9579682061354181,
+        "iou_at_0.5": 0.8268160041434676
+      },
+      {
+        "part": "mouse_body",
+        "category": "mouse",
+        "n_points": 9956,
+        "n_pos": 6033,
+        "ap": 0.9589628603783206,
+        "iou_at_0.5": 0.8251840942562592
+      },
+      {
+        "part": "wrench_head",
+        "category": "wrench",
+        "n_points": 9990,
+        "n_pos": 4469,
+        "ap": 0.9589747056441942,
+        "iou_at_0.5": 0.15976728574625196
+      },
+      {
+        "part": "objective_lens",
+        "category": "binoculars",
+        "n_points": 59789,
+        "n_pos": 48989,
+        "ap": 0.9646559553278015,
+        "iou_at_0.5": 0.8645344083363441
+      },
+      {
+        "part": "flashlight_handle",
+        "category": "flashlight",
+        "n_points": 29945,
+        "n_pos": 16315,
+        "ap": 0.9648806363176368,
+        "iou_at_0.5": 0.6130567419158023
+      },
+      {
+        "part": "right_ear_cap",
+        "category": "headphones",
+        "n_points": 89847,
+        "n_pos": 30491,
+        "ap": 0.9686273658814957,
+        "iou_at_0.5": 0.9695359546581651
+      },
+      {
+        "part": "pen_head",
+        "category": "marker",
+        "n_points": 129522,
+        "n_pos": 18828,
+        "ap": 0.9686338020312528,
+        "iou_at_0.5": 0.8437363808048036
+      },
+      {
+        "part": "drill_grip",
+        "category": "power_drill",
+        "n_points": 9939,
+        "n_pos": 2538,
+        "ap": 0.9717708238983563,
+        "iou_at_0.5": 0.8165418652144316
+      },
+      {
+        "part": "camera_lens",
+        "category": "camera",
+        "n_points": 109378,
+        "n_pos": 26057,
+        "ap": 0.9761607109371081,
+        "iou_at_0.5": 0.8705785294420955
+      },
+      {
+        "part": "right_temple_arm",
+        "category": "eyeglasses",
+        "n_points": 209760,
+        "n_pos": 37455,
+        "ap": 0.9765079227633374,
+        "iou_at_0.5": 0.9248015560111444
+      },
+      {
+        "part": "camera_body",
+        "category": "camera",
+        "n_points": 109378,
+        "n_pos": 61569,
+        "ap": 0.9791589299085764,
+        "iou_at_0.5": 0.868880285884455
+      },
+      {
+        "part": "controller_handles",
+        "category": "game_controller",
+        "n_points": 19924,
+        "n_pos": 5988,
+        "ap": 0.9810542097656241,
+        "iou_at_0.5": 0.8562112813824584
+      },
+      {
+        "part": "teapot_body",
+        "category": "teapot",
+        "n_points": 39839,
+        "n_pos": 31655,
+        "ap": 0.9834632777575172,
+        "iou_at_0.5": 0.8043471510634994
+      },
+      {
+        "part": "wineglass_base",
+        "category": "wineglass",
+        "n_points": 39902,
+        "n_pos": 7444,
+        "ap": 0.985063870859028,
+        "iou_at_0.5": 0.8726728290587163
+      },
+      {
+        "part": "teapot_spout",
+        "category": "teapot",
+        "n_points": 39839,
+        "n_pos": 2463,
+        "ap": 0.9851670628726769,
+        "iou_at_0.5": 0.9254609650843468
+      },
+      {
+        "part": "knife_handle",
+        "category": "knife",
+        "n_points": 569360,
+        "n_pos": 315962,
+        "ap": 0.9854525754923887,
+        "iou_at_0.5": 0.9402180152728604
+      },
+      {
+        "part": "left_temple_arm",
+        "category": "eyeglasses",
+        "n_points": 209760,
+        "n_pos": 35892,
+        "ap": 0.9860192033887425,
+        "iou_at_0.5": 0.9353889736325997
+      },
+      {
+        "part": "controller_panel",
+        "category": "game_controller",
+        "n_points": 19924,
+        "n_pos": 13936,
+        "ap": 0.9888205980987099,
+        "iou_at_0.5": 0.9050845137890919
+      },
+      {
+        "part": "pump_head",
+        "category": "lotion_bottle",
+        "n_points": 39943,
+        "n_pos": 1969,
+        "ap": 0.9894257894618995,
+        "iou_at_0.5": 0.9417040358744395
+      },
+      {
+        "part": "drill_motor",
+        "category": "power_drill",
+        "n_points": 9939,
+        "n_pos": 3304,
+        "ap": 0.9894298048159587,
+        "iou_at_0.5": 0.9259151656013945
+      },
+      {
+        "part": "trigger",
+        "category": "trigger_sprayer",
+        "n_points": 19938,
+        "n_pos": 750,
+        "ap": 0.9901251173405443,
+        "iou_at_0.5": 0.9197368421052632
+      },
+      {
+        "part": "mug_body",
+        "category": "mug",
+        "n_points": 329577,
+        "n_pos": 308348,
+        "ap": 0.9923331804235864,
+        "iou_at_0.5": 0.984789702217312
+      },
+      {
+        "part": "wineglass_bowl",
+        "category": "wineglass",
+        "n_points": 39902,
+        "n_pos": 28744,
+        "ap": 0.9930015050450511,
+        "iou_at_0.5": 0.7628296445571732
+      },
+      {
+        "part": "lens_and_bridge",
+        "category": "eyeglasses",
+        "n_points": 209760,
+        "n_pos": 136413,
+        "ap": 0.993166800972661,
+        "iou_at_0.5": 0.9389592001849283
+      },
+      {
+        "part": "left_ear_cap",
+        "category": "headphones",
+        "n_points": 89847,
+        "n_pos": 31035,
+        "ap": 0.99332744133327,
+        "iou_at_0.5": 0.9705168992345733
+      },
+      {
+        "part": "pen_body",
+        "category": "marker",
+        "n_points": 129522,
+        "n_pos": 95594,
+        "ap": 0.9934235826760994,
+        "iou_at_0.5": 0.9152486027135407
+      },
+      {
+        "part": "headband",
+        "category": "headphones",
+        "n_points": 89847,
+        "n_pos": 28321,
+        "ap": 0.9957635860635404,
+        "iou_at_0.5": 0.9582417582417583
+      },
+      {
+        "part": "knife_blade",
+        "category": "knife",
+        "n_points": 569360,
+        "n_pos": 253398,
+        "ap": 0.99702732764493,
+        "iou_at_0.5": 0.937997833678094
+      },
+      {
+        "part": "bottle_body",
+        "category": "bottle",
+        "n_points": 99550,
+        "n_pos": 89483,
+        "ap": 0.9971635082481454,
+        "iou_at_0.5": 0.9578111672462437
+      },
+      {
+        "part": "brush_head",
+        "category": "toothbrush",
+        "n_points": 9974,
+        "n_pos": 1622,
+        "ap": 0.9974600741596553,
+        "iou_at_0.5": 0.9173859432799013
+      },
+      {
+        "part": "brush_handle",
+        "category": "toothbrush",
+        "n_points": 9974,
+        "n_pos": 8352,
+        "ap": 0.9983707899286125,
+        "iou_at_0.5": 0.9455368847574782
+      },
+      {
+        "part": "tube_cap",
+        "category": "squeeze_tube",
+        "n_points": 9980,
+        "n_pos": 1636,
+        "ap": 0.9984711140007003,
+        "iou_at_0.5": 0.5201711491442543
+      },
+      {
+        "part": "hammer_grip",
+        "category": "hammer",
+        "n_points": 29977,
+        "n_pos": 8850,
+        "ap": 0.9985711812287199,
+        "iou_at_0.5": 0.9626322751322751
+      },
+      {
+        "part": "hammer_head",
+        "category": "hammer",
+        "n_points": 29977,
+        "n_pos": 21127,
+        "ap": 0.9989513395757718,
+        "iou_at_0.5": 0.9515345811135731
+      },
+      {
+        "part": "drill_chuck",
+        "category": "power_drill",
+        "n_points": 9939,
+        "n_pos": 1175,
+        "ap": 0.9992071347041184,
+        "iou_at_0.5": 0.9889455782312925
+      },
+      {
+        "part": "screwdriver_tip",
+        "category": "screwdriver",
+        "n_points": 9996,
+        "n_pos": 1437,
+        "ap": 0.9995345998271818,
+        "iou_at_0.5": 0.9193341869398207
+      },
+      {
+        "part": "tube_body",
+        "category": "squeeze_tube",
+        "n_points": 9980,
+        "n_pos": 8344,
+        "ap": 0.9996264011984517,
+        "iou_at_0.5": 0.9891872623574145
+      },
+      {
+        "part": "bulb",
+        "category": "lightbulb",
+        "n_points": 19972,
+        "n_pos": 17840,
+        "ap": 0.9996305187528116,
+        "iou_at_0.5": 0.9073430493273542
+      },
+      {
+        "part": "scissor_blades",
+        "category": "scissor",
+        "n_points": 9993,
+        "n_pos": 1647,
+        "ap": 0.9996416860032485,
+        "iou_at_0.5": 0.9192961165048543
+      },
+      {
+        "part": "pan_handle",
+        "category": "frying_pan",
+        "n_points": 9996,
+        "n_pos": 596,
+        "ap": 0.999809373997048,
+        "iou_at_0.5": 0.994991652754591
+      },
+      {
+        "part": "pincer_jaws",
+        "category": "pincer",
+        "n_points": 9981,
+        "n_pos": 2124,
+        "ap": 0.9998162408089248,
+        "iou_at_0.5": 0.9865116279069768
+      },
+      {
+        "part": "drill_battery",
+        "category": "power_drill",
+        "n_points": 9939,
+        "n_pos": 2749,
+        "ap": 0.9998165269194452,
+        "iou_at_0.5": 0.9916454776607337
+      },
+      {
+        "part": "pincer_handle",
+        "category": "pincer",
+        "n_points": 9981,
+        "n_pos": 7857,
+        "ap": 0.999920611256889,
+        "iou_at_0.5": 0.9865122789158927
+      },
+      {
+        "part": "scissor_handle",
+        "category": "scissor",
+        "n_points": 9993,
+        "n_pos": 8346,
+        "ap": 0.9999836640790727,
+        "iou_at_0.5": 0.8989935298346513
+      },
+      {
+        "part": "screwdriver_handle",
+        "category": "screwdriver",
+        "n_points": 9996,
+        "n_pos": 8559,
+        "ap": 0.9999858669910829,
+        "iou_at_0.5": 0.9818904077579157
+      },
+      {
+        "part": "pan_body",
+        "category": "frying_pan",
+        "n_points": 9996,
+        "n_pos": 9400,
+        "ap": 0.9999983659553696,
+        "iou_at_0.5": 0.9981916817359855
+      }
+    ],
+    "macro_ap": 0.9560905983099031,
+    "macro_iou": 0.8335931625209267,
+    "category_summary": {
+      "binoculars": {
+        "n_parts": 2,
+        "mean_ap": 0.8620502524717507,
+        "mean_iou": 0.6885935180949107
+      },
+      "bottle": {
+        "n_parts": 3,
+        "mean_ap": 0.8149985303503658,
+        "mean_iou": 0.6484040586651211
+      },
+      "camera": {
+        "n_parts": 3,
+        "mean_ap": 0.9694283872994887,
+        "mean_iou": 0.8401490130648211
+      },
+      "eyeglasses": {
+        "n_parts": 3,
+        "mean_ap": 0.9852313090415804,
+        "mean_iou": 0.9330499099428907
+      },
+      "flashlight": {
+        "n_parts": 2,
+        "mean_ap": 0.954686895402249,
+        "mean_iou": 0.690585813733816
+      },
+      "frying_pan": {
+        "n_parts": 2,
+        "mean_ap": 0.9999038699762088,
+        "mean_iou": 0.9965916672452882
+      },
+      "game_controller": {
+        "n_parts": 2,
+        "mean_ap": 0.984937403932167,
+        "mean_iou": 0.8806478975857752
+      },
+      "hammer": {
+        "n_parts": 2,
+        "mean_ap": 0.9987612604022458,
+        "mean_iou": 0.9570834281229241
+      },
+      "headphones": {
+        "n_parts": 3,
+        "mean_ap": 0.9859061310927686,
+        "mean_iou": 0.9660982040448323
+      },
+      "knife": {
+        "n_parts": 2,
+        "mean_ap": 0.9912399515686594,
+        "mean_iou": 0.9391079244754772
+      },
+      "lightbulb": {
+        "n_parts": 2,
+        "mean_ap": 0.9569322455649181,
+        "mean_iou": 0.9020655289463324
+      },
+      "lotion_bottle": {
+        "n_parts": 1,
+        "mean_ap": 0.9894257894618995,
+        "mean_iou": 0.9417040358744395
+      },
+      "marker": {
+        "n_parts": 3,
+        "mean_ap": 0.9733418636142567,
+        "mean_iou": 0.8619336625539372
+      },
+      "mouse": {
+        "n_parts": 2,
+        "mean_ap": 0.9434515052242916,
+        "mean_iou": 0.7884705327323009
+      },
+      "mug": {
+        "n_parts": 2,
+        "mean_ap": 0.9543112079899463,
+        "mean_iou": 0.9033733273957003
+      },
+      "pincer": {
+        "n_parts": 2,
+        "mean_ap": 0.9998684260329069,
+        "mean_iou": 0.9865119534114347
+      },
+      "power_drill": {
+        "n_parts": 5,
+        "mean_ap": 0.9094703853445267,
+        "mean_iou": 0.8357860879298057
+      },
+      "scissor": {
+        "n_parts": 2,
+        "mean_ap": 0.9998126750411607,
+        "mean_iou": 0.9091448231697528
+      },
+      "screwdriver": {
+        "n_parts": 2,
+        "mean_ap": 0.9997602334091324,
+        "mean_iou": 0.9506122973488682
+      },
+      "squeeze_tube": {
+        "n_parts": 2,
+        "mean_ap": 0.999048757599576,
+        "mean_iou": 0.7546792057508345
+      },
+      "teapot": {
+        "n_parts": 4,
+        "mean_ap": 0.9456723101971746,
+        "mean_iou": 0.7757161160829805
+      },
+      "toothbrush": {
+        "n_parts": 2,
+        "mean_ap": 0.9979154320441339,
+        "mean_iou": 0.9314614140186898
+      },
+      "trigger_sprayer": {
+        "n_parts": 3,
+        "mean_ap": 0.9480163438393072,
+        "mean_iou": 0.7976444789785715
+      },
+      "wineglass": {
+        "n_parts": 3,
+        "mean_ap": 0.9536667735254252,
+        "mean_iou": 0.7539952083386615
+      },
+      "wrench": {
+        "n_parts": 2,
+        "mean_ap": 0.9124656451612911,
+        "mean_iou": 0.3320008515452127
+      }
+    }
+  },
+  "task2_cross_category_rejection": {
+    "mean_score_overall": 0.08251415193080902,
+    "fpr_at_0.5_overall": 0.07627821163783796,
+    "n_queries": 957,
+    "n_points_scored": 9549162,
+    "per_query_sample": [
+      {
+        "obj_id": "A01001",
+        "category": "trigger_sprayer",
+        "queried_part": "pan_handle",
+        "mean_score": 0.0020733338315039873,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "A01001",
+        "category": "trigger_sprayer",
+        "queried_part": "lightbulb_connector",
+        "mean_score": 0.00775502435863018,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "A01001",
+        "category": "trigger_sprayer",
+        "queried_part": "teapot_body",
+        "mean_score": 0.5759162306785583,
+        "fpr_at_0.5": 0.6801363681941242
+      },
+      {
+        "obj_id": "A02029",
+        "category": "lotion_bottle",
+        "queried_part": "bowl_body",
+        "mean_score": 0.4857221245765686,
+        "fpr_at_0.5": 0.532531328320802
+      },
+      {
+        "obj_id": "A02029",
+        "category": "lotion_bottle",
+        "queried_part": "bulb",
+        "mean_score": 0.06471423804759979,
+        "fpr_at_0.5": 0.03488721804511278
+      },
+      {
+        "obj_id": "A02029",
+        "category": "lotion_bottle",
+        "queried_part": "brush_handle",
+        "mean_score": 0.01743672788143158,
+        "fpr_at_0.5": 0.010325814536340853
+      },
+      {
+        "obj_id": "A02032",
+        "category": "lotion_bottle",
+        "queried_part": "pan_handle",
+        "mean_score": 0.01525506004691124,
+        "fpr_at_0.5": 0.0024067388688327317
+      },
+      {
+        "obj_id": "A02032",
+        "category": "lotion_bottle",
+        "queried_part": "lightbulb_connector",
+        "mean_score": 0.05497832968831062,
+        "fpr_at_0.5": 0.03870838347372643
+      },
+      {
+        "obj_id": "A02032",
+        "category": "lotion_bottle",
+        "queried_part": "tube_body",
+        "mean_score": 0.6491278409957886,
+        "fpr_at_0.5": 0.702868030485359
+      },
+      {
+        "obj_id": "A15015",
+        "category": "cylinder_bottle",
+        "queried_part": "pump_head",
+        "mean_score": 0.03424585238099098,
+        "fpr_at_0.5": 0.026426426426426425
+      },
+      {
+        "obj_id": "A15015",
+        "category": "cylinder_bottle",
+        "queried_part": "mug_body",
+        "mean_score": 0.4883382022380829,
+        "fpr_at_0.5": 0.5950950950950951
+      },
+      {
+        "obj_id": "A15015",
+        "category": "cylinder_bottle",
+        "queried_part": "pan_handle",
+        "mean_score": 0.0008935531950555742,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "A16013",
+        "category": "bottle",
+        "queried_part": "screwdriver_tip",
+        "mean_score": 0.027034563943743706,
+        "fpr_at_0.5": 0.026036451031444023
+      },
+      {
+        "obj_id": "A16013",
+        "category": "bottle",
+        "queried_part": "pincer_handle",
+        "mean_score": 0.0016208522720262408,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "A16013",
+        "category": "bottle",
+        "queried_part": "drill_chuck",
+        "mean_score": 0.006056678015738726,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "C28001",
+        "category": "lightbulb",
+        "queried_part": "teapot_handle",
+        "mean_score": 0.04928648844361305,
+        "fpr_at_0.5": 0.028368083400160386
+      },
+      {
+        "obj_id": "C28001",
+        "category": "lightbulb",
+        "queried_part": "mug_body",
+        "mean_score": 0.11135643720626831,
+        "fpr_at_0.5": 0.038191659983961505
+      },
+      {
+        "obj_id": "C28001",
+        "category": "lightbulb",
+        "queried_part": "bottle_handle",
+        "mean_score": 0.11811788380146027,
+        "fpr_at_0.5": 0.11407377706495589
+      },
+      {
+        "obj_id": "C42001",
+        "category": "binoculars",
+        "queried_part": "can_body",
+        "mean_score": 0.03416209667921066,
+        "fpr_at_0.5": 0.011144578313253013
+      },
+      {
+        "obj_id": "C42001",
+        "category": "binoculars",
+        "queried_part": "teapot_body",
+        "mean_score": 0.03669383376836777,
+        "fpr_at_0.5": 0.007931726907630523
+      },
+      {
+        "obj_id": "C42001",
+        "category": "binoculars",
+        "queried_part": "brush_head",
+        "mean_score": 0.005821080878376961,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "C43001",
+        "category": "game_controller",
+        "queried_part": "drill_motor",
+        "mean_score": 0.02948726713657379,
+        "fpr_at_0.5": 0.0016065870067275831
+      },
+      {
+        "obj_id": "C43001",
+        "category": "game_controller",
+        "queried_part": "mouse_control_buttons",
+        "mean_score": 0.3098086416721344,
+        "fpr_at_0.5": 0.23656993674063662
+      },
+      {
+        "obj_id": "C43001",
+        "category": "game_controller",
+        "queried_part": "brush_head",
+        "mean_score": 0.0021307640708982944,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "O01000",
+        "category": "trigger_sprayer",
+        "queried_part": "bottle_handle",
+        "mean_score": 0.026835206896066666,
+        "fpr_at_0.5": 0.002709483191169092
+      },
+      {
+        "obj_id": "O01000",
+        "category": "trigger_sprayer",
+        "queried_part": "bottle_cap",
+        "mean_score": 0.12904642522335052,
+        "fpr_at_0.5": 0.1271450075263422
+      },
+      {
+        "obj_id": "O01000",
+        "category": "trigger_sprayer",
+        "queried_part": "hammer_head",
+        "mean_score": 0.0381590910255909,
+        "fpr_at_0.5": 0.025489212242849973
+      },
+      {
+        "obj_id": "O03002",
+        "category": "squeeze_tube",
+        "queried_part": "wrench_head",
+        "mean_score": 0.005759069696068764,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "O03002",
+        "category": "squeeze_tube",
+        "queried_part": "lightbulb_connector",
+        "mean_score": 0.012132864445447922,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "O03002",
+        "category": "squeeze_tube",
+        "queried_part": "pan_handle",
+        "mean_score": 0.0007768434006720781,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "O24001",
+        "category": "wrench",
+        "queried_part": "pump_head",
+        "mean_score": 0.031219732016324997,
+        "fpr_at_0.5": 0.008908908908908908
+      },
+      {
+        "obj_id": "O24001",
+        "category": "wrench",
+        "queried_part": "flashlight_handle",
+        "mean_score": 0.5261912941932678,
+        "fpr_at_0.5": 0.5735735735735735
+      },
+      {
+        "obj_id": "O24001",
+        "category": "wrench",
+        "queried_part": "knife_handle",
+        "mean_score": 0.4658936858177185,
+        "fpr_at_0.5": 0.4936936936936937
+      },
+      {
+        "obj_id": "O36002",
+        "category": "pincer",
+        "queried_part": "wineglass_bowl",
+        "mean_score": 0.0016185353742912412,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "O36002",
+        "category": "pincer",
+        "queried_part": "eyepiece",
+        "mean_score": 0.007163448259234428,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "O36002",
+        "category": "pincer",
+        "queried_part": "pen_cap",
+        "mean_score": 0.01787235401570797,
+        "fpr_at_0.5": 0.005610660254483518
+      },
+      {
+        "obj_id": "S10011",
+        "category": "mug",
+        "queried_part": "teapot_body",
+        "mean_score": 0.5010042190551758,
+        "fpr_at_0.5": 0.5144115292233787
+      },
+      {
+        "obj_id": "S10011",
+        "category": "mug",
+        "queried_part": "pump_head",
+        "mean_score": 0.0008507665479555726,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S10011",
+        "category": "mug",
+        "queried_part": "pincer_handle",
+        "mean_score": 0.009543957188725471,
+        "fpr_at_0.5": 0.0019015212169735788
+      },
+      {
+        "obj_id": "S10012",
+        "category": "mug",
+        "queried_part": "camera_body",
+        "mean_score": 0.6879851818084717,
+        "fpr_at_0.5": 0.8768892002802522
+      },
+      {
+        "obj_id": "S10012",
+        "category": "mug",
+        "queried_part": "nozzle",
+        "mean_score": 0.0013882112689316273,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S10012",
+        "category": "mug",
+        "queried_part": "right_ear_cap",
+        "mean_score": 0.0022544467356055975,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S10023",
+        "category": "mug",
+        "queried_part": "eyepiece",
+        "mean_score": 0.007247729692608118,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S10023",
+        "category": "mug",
+        "queried_part": "headband",
+        "mean_score": 0.0022247456945478916,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S10023",
+        "category": "mug",
+        "queried_part": "drill_chuck",
+        "mean_score": 0.0006002943846397102,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S16003",
+        "category": "bottle",
+        "queried_part": "wineglass_base",
+        "mean_score": 0.006360660772770643,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S16003",
+        "category": "bottle",
+        "queried_part": "teapot_spout",
+        "mean_score": 0.0009550503455102444,
+        "fpr_at_0.5": 0.0
+      },
+      {
+        "obj_id": "S16003",
+        "category": "bottle",
+        "queried_part": "bulb_and_reflector",
+        "mean_score": 0.008768062107264996,
+        "fpr_at_0.5": 0.0025037556334501754
+      },
+      {
+        "obj_id": "Y27035",
+        "category": "power_drill",
+        "queried_part": "controller_panel",
+        "mean_score": 0.06369001418352127,
+        "fpr_at_0.5": 0.03994365630345105
+      },
+      {
+        "obj_id": "Y27035",
+        "category": "power_drill",
+        "queried_part": "objective_lens",
+        "mean_score": 0.04413500055670738,
+        "fpr_at_0.5": 0.013482241674212697
+      }
+    ]
+  },
+  "task3_calibration": {
+    "ece_before": 0.01875004908283318,
+    "ece_after": 0.019762865310373502,
+    "tau_calib": 1.1468054056167603,
+    "bins_before": [
+      {
+        "bin": [
+          0.0,
+          0.06666666666666667
+        ],
+        "count": 2580780,
+        "conf": 0.006059680134057999,
+        "acc": 0.016134269535541534
+      },
+      {
+        "bin": [
+          0.06666666666666667,
+          0.13333333333333333
+        ],
+        "count": 101506,
+        "conf": 0.09297069162130356,
+        "acc": 0.1380608081817627
+      },
+      {
+        "bin": [
+          0.13333333333333333,
+          0.2
+        ],
+        "count": 40032,
+        "conf": 0.16358733177185059,
+        "acc": 0.2787270247936249
+      },
+      {
+        "bin": [
+          0.2,
+          0.26666666666666666
+        ],
+        "count": 26236,
+        "conf": 0.23194827139377594,
+        "acc": 0.3959445059299469
+      },
+      {
+        "bin": [
+          0.26666666666666666,
+          0.3333333333333333
+        ],
+        "count": 20945,
+        "conf": 0.2992714047431946,
+        "acc": 0.48846980929374695
+      },
+      {
+        "bin": [
+          0.3333333333333333,
+          0.4
+        ],
+        "count": 18421,
+        "conf": 0.36619868874549866,
+        "acc": 0.5558330416679382
+      },
+      {
+        "bin": [
+          0.4,
+          0.4666666666666667
+        ],
+        "count": 17529,
+        "conf": 0.4333363175392151,
+        "acc": 0.6214273571968079
+      },
+      {
+        "bin": [
+          0.4666666666666667,
+          0.5333333333333333
+        ],
+        "count": 17666,
+        "conf": 0.5004554986953735,
+        "acc": 0.6811954975128174
+      },
+      {
+        "bin": [
+          0.5333333333333333,
+          0.6
+        ],
+        "count": 18999,
+        "conf": 0.5671338438987732,
+        "acc": 0.7313016653060913
+      },
+      {
+        "bin": [
+          0.6,
+          0.6666666666666666
+        ],
+        "count": 21616,
+        "conf": 0.6339845657348633,
+        "acc": 0.7849278450012207
+      },
+      {
+        "bin": [
+          0.6666666666666666,
+          0.7333333333333333
+        ],
+        "count": 26396,
+        "conf": 0.7012782692909241,
+        "acc": 0.8283451795578003
+      },
+      {
+        "bin": [
+          0.7333333333333333,
+          0.8
+        ],
+        "count": 37437,
+        "conf": 0.7688829898834229,
+        "acc": 0.8775542974472046
+      },
+      {
+        "bin": [
+          0.8,
+          0.8666666666666667
+        ],
+        "count": 60550,
+        "conf": 0.8366391658782959,
+        "acc": 0.916812539100647
+      },
+      {
+        "bin": [
+          0.8666666666666667,
+          0.9333333333333333
+        ],
+        "count": 139182,
+        "conf": 0.9059057235717773,
+        "acc": 0.955030083656311
+      },
+      {
+        "bin": [
+          0.9333333333333333,
+          1.0
+        ],
+        "count": 1492210,
+        "conf": 0.9853479862213135,
+        "acc": 0.9904980063438416
+      }
+    ],
+    "bins_after": [
+      {
+        "bin": [
+          0.0,
+          0.06666666666666667
+        ],
+        "count": 2507050,
+        "conf": 0.008030876517295837,
+        "acc": 0.014355916529893875
+      },
+      {
+        "bin": [
+          0.06666666666666667,
+          0.13333333333333333
+        ],
+        "count": 146494,
+        "conf": 0.09371623396873474,
+        "acc": 0.09598345309495926
+      },
+      {
+        "bin": [
+          0.13333333333333333,
+          0.2
+        ],
+        "count": 53052,
+        "conf": 0.16276897490024567,
+        "acc": 0.22133001685142517
+      },
+      {
+        "bin": [
+          0.2,
+          0.26666666666666666
+        ],
+        "count": 31739,
+        "conf": 0.23137810826301575,
+        "acc": 0.3487822413444519
+      },
+      {
+        "bin": [
+          0.26666666666666666,
+          0.3333333333333333
+        ],
+        "count": 24474,
+        "conf": 0.2989215850830078,
+        "acc": 0.4562801420688629
+      },
+      {
+        "bin": [
+          0.3333333333333333,
+          0.4
+        ],
+        "count": 21300,
+        "conf": 0.3660479784011841,
+        "acc": 0.5365258455276489
+      },
+      {
+        "bin": [
+          0.4,
+          0.4666666666666667
+        ],
+        "count": 20047,
+        "conf": 0.4332583546638489,
+        "acc": 0.610365629196167
+      },
+      {
+        "bin": [
+          0.4666666666666667,
+          0.5333333333333333
+        ],
+        "count": 20263,
+        "conf": 0.5003601312637329,
+        "acc": 0.6817351579666138
+      },
+      {
+        "bin": [
+          0.5333333333333333,
+          0.6
+        ],
+        "count": 22109,
+        "conf": 0.5672778487205505,
+        "acc": 0.7383871078491211
+      },
+      {
+        "bin": [
+          0.6,
+          0.6666666666666666
+        ],
+        "count": 25372,
+        "conf": 0.6342948079109192,
+        "acc": 0.7974538803100586
+      },
+      {
+        "bin": [
+          0.6666666666666666,
+          0.7333333333333333
+        ],
+        "count": 32151,
+        "conf": 0.7018600106239319,
+        "acc": 0.8506733775138855
+      },
+      {
+        "bin": [
+          0.7333333333333333,
+          0.8
+        ],
+        "count": 46947,
+        "conf": 0.7689748406410217,
+        "acc": 0.8941572308540344
+      },
+      {
+        "bin": [
+          0.8,
+          0.8666666666666667
+        ],
+        "count": 79936,
+        "conf": 0.8369727730751038,
+        "acc": 0.933709442615509
+      },
+      {
+        "bin": [
+          0.8666666666666667,
+          0.9333333333333333
+        ],
+        "count": 194078,
+        "conf": 0.9062103629112244,
+        "acc": 0.9668896198272705
+      },
+      {
+        "bin": [
+          0.9333333333333333,
+          1.0
+        ],
+        "count": 1394493,
+        "conf": 0.9806339740753174,
+        "acc": 0.9917281866073608
+      }
+    ],
+    "n_val_pairs": 1236267,
+    "n_test_pairs": 4619505
+  },
+  "task4_paraphrase_robustness": {
+    "knife_blade": {
+      "category": "knife",
+      "canonical_text": "the blade of a knife",
+      "ap_canonical": 0.9962427964293527,
+      "paraphrase_results": [
+        {
+          "phrase": "knife blade",
+          "ap": 0.9969380467623841
+        },
+        {
+          "phrase": "the cutting edge",
+          "ap": 0.9938349969004252
+        },
+        {
+          "phrase": "the sharp part",
+          "ap": 0.9866682667606983
+        }
+      ],
+      "mean_ap_paraphrase": 0.9924804368078358,
+      "ap_drop": 0.003762359621516831
+    },
+    "knife_handle": {
+      "category": "knife",
+      "canonical_text": "the handle of a knife",
+      "ap_canonical": 0.9848200559525494,
+      "paraphrase_results": [
+        {
+          "phrase": "knife handle",
+          "ap": 0.9849233301695677
+        },
+        {
+          "phrase": "the grip",
+          "ap": 0.5654273234030189
+        },
+        {
+          "phrase": "the part you hold",
+          "ap": 0.698223212566731
+        }
+      ],
+      "mean_ap_paraphrase": 0.7495246220464392,
+      "ap_drop": 0.23529543390611019
+    },
+    "mug_body": {
+      "category": "mug",
+      "canonical_text": "the body of a mug",
+      "ap_canonical": 0.9923480579710893,
+      "paraphrase_results": [
+        {
+          "phrase": "mug body",
+          "ap": 0.9913783900077202
+        },
+        {
+          "phrase": "the main container",
+          "ap": 0.9841882484693207
+        },
+        {
+          "phrase": "the cup part",
+          "ap": 0.9740039171759437
+        }
+      ],
+      "mean_ap_paraphrase": 0.9831901852176615,
+      "ap_drop": 0.00915787275342772
+    },
+    "mug_handle": {
+      "category": "mug",
+      "canonical_text": "the handle of a mug",
+      "ap_canonical": 0.9083844130032319,
+      "paraphrase_results": [
+        {
+          "phrase": "mug handle",
+          "ap": 0.9085544801306464
+        },
+        {
+          "phrase": "the handle you hold",
+          "ap": 0.9139910983003405
+        },
+        {
+          "phrase": "the loop on the side",
+          "ap": 0.28652311476893566
+        }
+      ],
+      "mean_ap_paraphrase": 0.7030228977333075,
+      "ap_drop": 0.2053615152699244
+    },
+    "teapot_body": {
+      "category": "teapot",
+      "canonical_text": "the body of a teapot",
+      "ap_canonical": 0.9831046531666308,
+      "paraphrase_results": [
+        {
+          "phrase": "teapot body",
+          "ap": 0.9799536088644124
+        },
+        {
+          "phrase": "the main container",
+          "ap": 0.7466448394689317
+        },
+        {
+          "phrase": "the pot part",
+          "ap": 0.6588056806846826
+        }
+      ],
+      "mean_ap_paraphrase": 0.7951347096726756,
+      "ap_drop": 0.18796994349395513
+    },
+    "teapot_handle": {
+      "category": "teapot",
+      "canonical_text": "the handle of a teapot",
+      "ap_canonical": 0.9573008470914853,
+      "paraphrase_results": [
+        {
+          "phrase": "teapot handle",
+          "ap": 0.9528176126202088
+        },
+        {
+          "phrase": "the grip",
+          "ap": 0.03719172096105423
+        },
+        {
+          "phrase": "the part you hold",
+          "ap": 0.05397045841015662
+        }
+      ],
+      "mean_ap_paraphrase": 0.3479932639971399,
+      "ap_drop": 0.6093075830943454
+    },
+    "teapot_lid": {
+      "category": "teapot",
+      "canonical_text": "the lid of a teapot",
+      "ap_canonical": 0.8950120459657066,
+      "paraphrase_results": [
+        {
+          "phrase": "teapot lid",
+          "ap": 0.8382507130685881
+        },
+        {
+          "phrase": "the cover",
+          "ap": 0.28695776363601194
+        },
+        {
+          "phrase": "the top cap",
+          "ap": 0.6683901358126145
+        }
+      ],
+      "mean_ap_paraphrase": 0.5978662041724049,
+      "ap_drop": 0.2971458417933017
+    },
+    "teapot_spout": {
+      "category": "teapot",
+      "canonical_text": "the spout of a teapot",
+      "ap_canonical": 0.983993458267219,
+      "paraphrase_results": [
+        {
+          "phrase": "teapot spout",
+          "ap": 0.972665588087536
+        },
+        {
+          "phrase": "the pouring nozzle",
+          "ap": 0.9892582006769859
+        },
+        {
+          "phrase": "the beak",
+          "ap": 0.1898196455216844
+        }
+      ],
+      "mean_ap_paraphrase": 0.7172478114287354,
+      "ap_drop": 0.26674564683848356
+    },
+    "eyepiece": {
+      "category": "binoculars",
+      "canonical_text": "the eyepiece of a pair of binoculars",
+      "ap_canonical": 0.7587896267161867,
+      "paraphrase_results": [
+        {
+          "phrase": "binocular eyepiece",
+          "ap": 0.7460182761162795
+        },
+        {
+          "phrase": "the eye lens",
+          "ap": 0.13027161358673564
+        },
+        {
+          "phrase": "the part near your eyes",
+          "ap": 0.33302026984939975
+        }
+      ],
+      "mean_ap_paraphrase": 0.40310338651747163,
+      "ap_drop": 0.35568624019871503
+    },
+    "objective_lens": {
+      "category": "binoculars",
+      "canonical_text": "the objective lens of a pair of binoculars",
+      "ap_canonical": 0.9556811061490763,
+      "paraphrase_results": [
+        {
+          "phrase": "binocular objective lens",
+          "ap": 0.9721880333693647
+        },
+        {
+          "phrase": "the front lens",
+          "ap": 0.9621456805359587
+        },
+        {
+          "phrase": "the far lens",
+          "ap": 0.9584144720967918
+        }
+      ],
+      "mean_ap_paraphrase": 0.9642493953340384,
+      "ap_drop": -0.008568289184962108
+    },
+    "bulb_and_reflector": {
+      "category": "flashlight",
+      "canonical_text": "the bulb and reflector of a flashlight",
+      "ap_canonical": 0.9182291773093179,
+      "paraphrase_results": [
+        {
+          "phrase": "flashlight bulb",
+          "ap": 0.6821492110056269
+        },
+        {
+          "phrase": "the light-emitting end",
+          "ap": 0.3764819105037649
+        },
+        {
+          "phrase": "the front light head",
+          "ap": 0.9528228401275387
+        }
+      ],
+      "mean_ap_paraphrase": 0.6704846538789768,
+      "ap_drop": 0.24774452343034103
+    },
+    "flashlight_handle": {
+      "category": "flashlight",
+      "canonical_text": "the handle of a flashlight",
+      "ap_canonical": 0.9270229535285777,
+      "paraphrase_results": [
+        {
+          "phrase": "flashlight handle",
+          "ap": 0.9334892725402998
+        },
+        {
+          "phrase": "the grip",
+          "ap": 0.9326180065967246
+        },
+        {
+          "phrase": "the body you hold",
+          "ap": 0.9181732555936157
+        }
+      ],
+      "mean_ap_paraphrase": 0.92809351157688,
+      "ap_drop": -0.0010705580483023613
+    }
+  },
+  "task5_qualitative": {
+    "o42117": {
+      "category": "binoculars",
+      "y_neg": "objective_lens",
+      "guidance": "...avoid touching the objective lens.",
+      "mean_score": 0.8413047790527344,
+      "frac_above_0.5": 0.8452,
+      "note": null,
+      "png": "docs/documents/grounding_probe_eval_assets/heatmap_o42117.png"
+    },
+    "s12184": {
+      "category": "bowl",
+      "y_neg": "bowl_body",
+      "guidance": "...grip the sides firmly without touching the contents.",
+      "mean_score": 0.9798557758331299,
+      "frac_above_0.5": 1.0,
+      "note": "OakBase's bowl category has only 1 part (bowl_body) \u2014 'contents' is not a mesh part at all (the point cloud only samples the bowl's solid surface, never liquid/food inside it). There is no valid OakBase y_neg for this negation target; visualizing s_phi(., 'bowl_body') here just shows the (trivial, whole-surface) positive score. This is a genuine coverage gap of a part-segmentation-based grounder, not a probe bug \u2014 see docs for discussion.",
+      "png": "docs/documents/grounding_probe_eval_assets/heatmap_s12184.png"
+    },
+    "o23101": {
+      "category": "flashlight",
+      "y_neg": "bulb_and_reflector",
+      "guidance": "...grasp the handle...and avoid touching the bulb and reflector.",
+      "mean_score": 0.46834754943847656,
+      "frac_above_0.5": 0.4688,
+      "note": null,
+      "png": "docs/documents/grounding_probe_eval_assets/heatmap_o23101.png"
+    },
+    "s20231": {
+      "category": "knife",
+      "y_neg": "knife_blade",
+      "guidance": "...gripping its handle with 5 fingers to avoid the blade.",
+      "mean_score": 0.536081075668335,
+      "frac_above_0.5": 0.5348,
+      "note": null,
+      "png": "docs/documents/grounding_probe_eval_assets/heatmap_s20231.png"
+    },
+    "s10169": {
+      "category": "mug",
+      "y_neg": "mug_handle",
+      "guidance": "...grasp the body without the handle.",
+      "mean_score": 0.08402668684720993,
+      "frac_above_0.5": 0.0787,
+      "note": null,
+      "png": "docs/documents/grounding_probe_eval_assets/heatmap_s10169.png"
+    }
+  },
+  "paraphrase_mean_ap_drop": 0.20071150943057145,
+  "verdict": "SUCCESS -> proceed to s_phi interface freeze (N4)"
+}

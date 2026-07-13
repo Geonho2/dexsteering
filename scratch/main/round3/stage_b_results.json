@@ -1,0 +1,146 @@
+{
+  "rule_used": "R3a",
+  "adopted_from_stage_a": "R3a",
+  "cells": {
+    "flashlight": {
+      "gen_A": {
+        "CSR_tau_obj": 0.3125,
+        "CSR_T1": 0.25,
+        "CSR_T2": 0.25
+      },
+      "gen_C": {
+        "CSR_tau_obj": 0.1875,
+        "CSR_T1": 0.1875,
+        "CSR_T2": 0.125
+      },
+      "smc_pred": {
+        "CSR_tau_obj": 0.0625,
+        "CSR_T1": 0.0625,
+        "CSR_T2": 0.0625
+      },
+      "smc_oracle": {
+        "CSR_tau_obj": 0.125,
+        "CSR_T1": 0.125,
+        "CSR_T2": 0.125
+      },
+      "smcC_pred": {
+        "CSR_tau_obj": 0.125,
+        "CSR_T1": 0.125,
+        "CSR_T2": 0.125
+      }
+    },
+    "lotion_pump": {
+      "gen_A": {
+        "CSR_tau_obj": 0.5625,
+        "CSR_T1": 0.5,
+        "CSR_T2": 0.4375
+      },
+      "gen_C": {
+        "CSR_tau_obj": 0.25,
+        "CSR_T1": 0.25,
+        "CSR_T2": 0.1875
+      },
+      "smc_pred": {
+        "CSR_tau_obj": 0.25,
+        "CSR_T1": 0.1875,
+        "CSR_T2": 0.1875
+      },
+      "smc_oracle": {
+        "CSR_tau_obj": 0.3125,
+        "CSR_T1": 0.3125,
+        "CSR_T2": 0.1875
+      },
+      "smcC_pred": {
+        "CSR_tau_obj": 0.3125,
+        "CSR_T1": 0.25,
+        "CSR_T2": 0.1875
+      }
+    },
+    "mug": {
+      "gen_A": {
+        "CSR_tau_obj": 0.5625,
+        "CSR_T1": 0.3125,
+        "CSR_T2": 0.3125
+      },
+      "gen_C": {
+        "CSR_tau_obj": 0.125,
+        "CSR_T1": 0.0625,
+        "CSR_T2": 0.0625
+      },
+      "smc_pred": {
+        "CSR_tau_obj": 0.125,
+        "CSR_T1": 0.125,
+        "CSR_T2": 0.125
+      },
+      "smc_oracle": {
+        "CSR_tau_obj": 0.0625,
+        "CSR_T1": 0.0625,
+        "CSR_T2": 0.0625
+      },
+      "smcC_pred": {
+        "CSR_tau_obj": 0.25,
+        "CSR_T1": 0.125,
+        "CSR_T2": 0.125
+      }
+    },
+    "trigger_sprayer": {
+      "gen_A": {
+        "CSR_tau_obj": 0.5625,
+        "CSR_T1": 0.4375,
+        "CSR_T2": 0.4375
+      },
+      "gen_C": {
+        "CSR_tau_obj": 0.4375,
+        "CSR_T1": 0.125,
+        "CSR_T2": 0.125
+      },
+      "smc_pred": {
+        "CSR_tau_obj": 0.5,
+        "CSR_T1": 0.4375,
+        "CSR_T2": 0.4375
+      },
+      "smc_oracle": {
+        "CSR_tau_obj": 0.5,
+        "CSR_T1": 0.5,
+        "CSR_T2": 0.5
+      },
+      "smcC_pred": {
+        "CSR_tau_obj": 0.625,
+        "CSR_T1": 0.4375,
+        "CSR_T2": 0.4375
+      }
+    },
+    "wineglass": {
+      "gen_A": {
+        "CSR_tau_obj": 0.8125,
+        "CSR_T1": 0.6875,
+        "CSR_T2": 0.6875
+      },
+      "gen_C": {
+        "CSR_tau_obj": 0.875,
+        "CSR_T1": 0.8125,
+        "CSR_T2": 0.8125
+      },
+      "smc_pred": {
+        "CSR_tau_obj": 0.5,
+        "CSR_T1": 0.5,
+        "CSR_T2": 0.5
+      },
+      "smc_oracle": {
+        "CSR_tau_obj": 0.1875,
+        "CSR_T1": 0.1875,
+        "CSR_T2": 0.1875
+      },
+      "smcC_pred": {
+        "CSR_tau_obj": 0.1875,
+        "CSR_T1": 0.1875,
+        "CSR_T2": 0.1875
+      }
+    }
+  },
+  "avg_drop_T1": 0.0625,
+  "avg_drop_T2": 0.0775,
+  "winner": "T1",
+  "winner_drop": 0.0625,
+  "stop": false
+}

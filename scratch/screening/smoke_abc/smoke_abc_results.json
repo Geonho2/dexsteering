@@ -1,0 +1,53 @@
+[
+  {
+    "obj": "knife",
+    "scene": "S20001",
+    "K": 16,
+    "FRC_A": 0.015625,
+    "FRC_B": 0.25520833333333337,
+    "FRC_C": 0.19791666666666669,
+    "leak_rate_A": 0.9375,
+    "leak_rate_B": 0.5625,
+    "leak_rate_C": 0.75,
+    "target_rate_A": 0.984375,
+    "target_rate_B": 0.7447916666666666,
+    "target_rate_C": 0.8020833333333334,
+    "zero_contact_A": 0.0,
+    "zero_contact_C": 0.0,
+    "overlap_AC": 0.17142857142857143
+  },
+  {
+    "obj": "mug",
+    "scene": "S10001",
+    "K": 16,
+    "FRC_A": 0.9056547619047619,
+    "FRC_B": 0.9895833333333334,
+    "FRC_C": 0.8444444444444444,
+    "leak_rate_A": 0.0,
+    "leak_rate_B": 0.0,
+    "leak_rate_C": 0.125,
+    "target_rate_A": 0.0943452380952381,
+    "target_rate_B": 0.010416666666666666,
+    "target_rate_C": 0.15555555555555556,
+    "zero_contact_A": 0.0,
+    "zero_contact_C": 0.0625,
+    "overlap_AC": 0.4634146341463415
+  },
+  {
+    "obj": "wineglass",
+    "scene": "C14001",
+    "K": 16,
+    "FRC_A": 0.5466666666666666,
+    "FRC_B": 0.9888888888888889,
+    "FRC_C": 0.7708333333333333,
+    "leak_rate_A": 0.0625,
+    "leak_rate_B": 0.0625,
+    "leak_rate_C": 0.125,
+    "target_rate_A": 0.4266666666666667,
+    "target_rate_B": 0.01111111111111111,
+    "target_rate_C": 0.084375,
+    "zero_contact_A": 0.0625,
+    "zero_contact_C": 0.0,
+    "overlap_AC": 0.17647058823529413
+  }
+]

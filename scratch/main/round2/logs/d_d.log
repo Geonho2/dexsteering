@@ -1,0 +1,12 @@
+[smc_pred seed0] n_resample=8 boundary=15 selected=1 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.19 pop_sim=0.38
+[smc_pred seed1] n_resample=6 boundary=13 selected=7 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.56 pop_sim=0.50
+[smc_pred seed2] n_resample=5 boundary=9 selected=0 n_gate=1 violation=False sim=False CSR=False | pop_avoid=0.44 pop_sim=0.31
+[smc_pred seed3] n_resample=6 boundary=12 selected=11 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.25 pop_sim=0.38
+[smc_oracle seed0] n_resample=5 boundary=9 selected=5 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.19 pop_sim=0.38
+[smc_oracle seed1] n_resample=5 boundary=12 selected=3 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.38 pop_sim=0.44
+[smc_oracle seed2] n_resample=4 boundary=6 selected=3 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.44 pop_sim=0.19
+[smc_oracle seed3] n_resample=6 boundary=12 selected=9 n_gate=0 violation=False sim=False CSR=False | pop_avoid=0.31 pop_sim=0.38
+
+saved -> /workspace/dexter/scratch/main/round2/diag/d_d_wineglass_audit.json
+
+NOTE: exact G_j-trigger-count / lineage-collapse (n_unique_ancestors) for these ROUND1 runs cannot be reconstructed -- round1's phase3_smc_diagnostics.json only stored ess_history/resample_steps/boundary_steps_count, not per-step resample indices or penalty events (those are round2-only additions, Stage 0-1). Round2's fresh wineglass smc_oracle runs (Stage 2, seeds 0-15) will have this data; see round2_diagnosis.md addendum once they land.

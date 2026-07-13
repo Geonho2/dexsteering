@@ -1,0 +1,63 @@
+{
+  "B_miss_rate_crosstab": {
+    "legacy": {
+      "crosstab": {
+        "pen0_viol0": 640,
+        "pen0_viol1": 524,
+        "pen1_viol0": 44,
+        "pen1_viol1": 72
+      },
+      "miss_rate": 0.45017182130584193,
+      "n_penalty_free": 1164
+    },
+    "P1_hinge": {
+      "crosstab": {
+        "pen0_viol0": 586,
+        "pen0_viol1": 330,
+        "pen1_viol0": 116,
+        "pen1_viol1": 248
+      },
+      "miss_rate": 0.36026200873362446,
+      "n_penalty_free": 916
+    },
+    "hinge_bi": {
+      "crosstab": {
+        "pen0_viol0": 596,
+        "pen0_viol1": 407,
+        "pen1_viol0": 107,
+        "pen1_viol1": 170
+      },
+      "miss_rate": 0.4057826520438684,
+      "n_penalty_free": 1003
+    }
+  },
+  "C_diversity_steering": {
+    "P1_hinge (lam1,2)": {
+      "median_n_resample": 0.0,
+      "median_n_unique_ancestors": 16.0,
+      "mean_action_std": 0.3015381686112897,
+      "n_cells": 80,
+      "CSR_R3a_T1": 0.2
+    },
+    "hinge_bi": {
+      "median_n_resample": 2.0,
+      "median_n_unique_ancestors": 5.0,
+      "mean_action_std": 0.2860210921159586,
+      "n_cells": 80,
+      "CSR_R3a_T1": 0.15
+    }
+  },
+  "D_budget_curve": {
+    "bon_at_k_4pair": {
+      "BoN@2": 0.296015625,
+      "BoN@4": 0.397578125,
+      "BoN@8": 0.47546875,
+      "BoN@16": 0.46875,
+      "BoN@32(pseudo)": 0.455,
+      "SMC(P1lam2)@16": 0.375
+    },
+    "smc_star_csr_4pair": 0.28125,
+    "smc_star": "lm4_lp2",
+    "crossing_note": "SMC(S*)@16 ~ BoN@2 (round3p6 D5); BoN saturates by k=8 (0.475->0.469->0.455)"
+  }
+}

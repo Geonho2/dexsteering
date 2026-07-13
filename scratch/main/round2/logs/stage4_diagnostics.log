@@ -1,0 +1,36 @@
+computing penalty x violation crosstab ...
+{
+  "crosstab": {
+    "0": {
+      "violated": 1546,
+      "clean": 1957
+    },
+    "1": {
+      "violated": 159,
+      "clean": 92
+    },
+    "2": {
+      "violated": 46,
+      "clean": 21
+    },
+    "3+": {
+      "violated": 16,
+      "clean": 3
+    }
+  },
+  "zero_penalty_total": 3503,
+  "zero_penalty_but_final_violation": 1546,
+  "zero_penalty_violation_rate": 0.4413359977162432
+}
+
+computing lambda sweep ...
+=== wineglass ===
+  smc_pred         CSR=0.500 SimSuccess=0.750 AvoidRate=0.625 (n=8)
+  smc_pred_lam1    CSR=0.375 SimSuccess=0.875 AvoidRate=0.500 (n=8)
+  smc_pred_lam4    CSR=0.125 SimSuccess=0.500 AvoidRate=0.375 (n=8)
+=== flashlight ===
+  smc_pred         CSR=0.000 SimSuccess=0.000 AvoidRate=0.875 (n=8)
+  smc_pred_lam1    CSR=0.500 SimSuccess=0.500 AvoidRate=1.000 (n=8)
+  smc_pred_lam4    CSR=0.000 SimSuccess=0.000 AvoidRate=1.000 (n=8)
+
+saved -> /workspace/dexter/scratch/main/round2/diagnostics_v2.json

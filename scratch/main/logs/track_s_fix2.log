@@ -1,0 +1,47 @@
+Built on Wed_Sep_21_10:33:58_PDT_2022
+Cuda compilation tools, release 11.8, V11.8.89
+Build cuda_11.8.r11.8/compiler.31833905_0
+[track_s_fix2] Fri Jul 10 03:19:33 UTC 2026 rebuilding csdf against cuda-11.8
+Using Python 3.8.20 environment at: /workspace/dexter/.venv-isaacgym
+Resolved 1 package in 1ms
+   Building csdf @ file:///workspace/dexter/thirdparty/csdf
+      Built csdf @ file:///workspace/dexter/thirdparty/csdf
+Prepared 1 package in 37.89s
+Uninstalled 1 package in 0.52ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 1ms
+ ~ csdf==0.0.1 (from file:///workspace/dexter/thirdparty/csdf)
+[track_s_fix2] Fri Jul 10 03:20:12 UTC 2026 rebuilding pytorch_kinematics against cuda-11.8
+Using Python 3.8.20 environment at: /workspace/dexter/.venv-isaacgym
+Resolved 1 package in 305ms
+   Building pytorch-kinematics @ file:///workspace/dexter/thirdparty/pytorch_kinematics
+      Built pytorch-kinematics @ file:///workspace/dexter/thirdparty/pytorch_kinematics
+Prepared 1 package in 377ms
+Uninstalled 1 package in 0.53ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 1ms
+ ~ pytorch-kinematics==0.3.0 (from file:///workspace/dexter/thirdparty/pytorch_kinematics)
+Importing module 'gym_38' (/tmp/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /tmp/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+[track_s_fix2] all imports ok, torch 2.4.1+cu118 11.8
+[track_s_fix2] Fri Jul 10 03:20:15 UTC 2026 running completion check: 1 GT grasp -> SimSuccess
+JointSpec type free not yet supported!
+[Error] [carb.gym.plugin] SetCameraLocation: Error: could not find camera with handle -1 in environment 0
+Failed to render setup frame for env 0: cannot reshape array of size 0 into shape (600,800,4)
+[Error] [carb.gym.plugin] SetCameraLocation: Error: could not find camera with handle -1 in environment 0
+Failed to save frame for env 0, step 0: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 10: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 20: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 30: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 40: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 50: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 60: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 70: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 80: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save frame for env 0, step 90: cannot reshape array of size 0 into shape (600,800,4)
+Failed to save final frame for env 0: cannot reshape array of size 0 into shape (600,800,4)
+[track_s_fix2] Fri Jul 10 03:20:29 UTC 2026 DONE

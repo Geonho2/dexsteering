@@ -1,0 +1,148 @@
+{
+  "n": 20,
+  "schema_valid": 20,
+  "fallback": 3,
+  "from_manual_cache": 0,
+  "rows": [
+    {
+      "rank": 0,
+      "cate_id": "headphones",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "headband"
+    },
+    {
+      "rank": 1,
+      "cate_id": "cylinder_bottle",
+      "source": "hard_fallback",
+      "fallback": true,
+      "avoid": ""
+    },
+    {
+      "rank": 2,
+      "cate_id": "screwdriver",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "screwdriver"
+    },
+    {
+      "rank": 3,
+      "cate_id": "pen",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "pen"
+    },
+    {
+      "rank": 4,
+      "cate_id": "toothbrush",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "brush"
+    },
+    {
+      "rank": 5,
+      "cate_id": "teapot",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "teapot"
+    },
+    {
+      "rank": 6,
+      "cate_id": "knife",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "knife"
+    },
+    {
+      "rank": 7,
+      "cate_id": "hammer",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "hammer"
+    },
+    {
+      "rank": 8,
+      "cate_id": "fryingpan",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "pan"
+    },
+    {
+      "rank": 9,
+      "cate_id": "lightbulb",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "bulb"
+    },
+    {
+      "rank": 10,
+      "cate_id": "gamecontroller",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "controller"
+    },
+    {
+      "rank": 11,
+      "cate_id": "mouse",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "mouse"
+    },
+    {
+      "rank": 12,
+      "cate_id": "power_drill",
+      "source": "hard_fallback",
+      "fallback": true,
+      "avoid": ""
+    },
+    {
+      "rank": 13,
+      "cate_id": "bottle",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "bottle"
+    },
+    {
+      "rank": 14,
+      "cate_id": "flashlight",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "bulb"
+    },
+    {
+      "rank": 15,
+      "cate_id": "lotion_pump",
+      "source": "hard_fallback",
+      "fallback": true,
+      "avoid": ""
+    },
+    {
+      "rank": 16,
+      "cate_id": "pincer",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "pincer"
+    },
+    {
+      "rank": 17,
+      "cate_id": "squeezable",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "tube"
+    },
+    {
+      "rank": 18,
+      "cate_id": "wineglass",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "wineglass"
+    },
+    {
+      "rank": 19,
+      "cate_id": "cameras",
+      "source": "rule_based",
+      "fallback": false,
+      "avoid": "camera"
+    }
+  ]
+}

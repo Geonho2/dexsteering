@@ -1,0 +1,92 @@
+{
+  "mug": {
+    "n_gt": 6,
+    "tau_obj_mm": 0.7215601568476601,
+    "avoid_rate_old": 0.0,
+    "avoid_rate_new": 0.6666666666666666,
+    "hard_case_subFK": true,
+    "fcr_mean": 0.14177982680500015,
+    "tcr_mean": 0.8396618884600598,
+    "intent_pass_rate": 1.0
+  },
+  "knife": {
+    "n_gt": 5,
+    "tau_obj_mm": 19.9034819190843,
+    "avoid_rate_old": 1.0,
+    "avoid_rate_new": 0.8,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.0,
+    "tcr_mean": 1.0,
+    "intent_pass_rate": 1.0
+  },
+  "wineglass": {
+    "n_gt": 9,
+    "tau_obj_mm": 2.508444510900552,
+    "avoid_rate_old": 0.2222222222222222,
+    "avoid_rate_new": 0.7777777777777778,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.29228730201244646,
+    "tcr_mean": 0.41137303655470125,
+    "intent_pass_rate": 0.8888888888888888
+  },
+  "teapot": {
+    "n_gt": 5,
+    "tau_obj_mm": 3.4578803861523206,
+    "avoid_rate_old": 0.2,
+    "avoid_rate_new": 0.8,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.09534568598651752,
+    "tcr_mean": 0.8944112445967605,
+    "intent_pass_rate": 1.0
+  },
+  "flashlight": {
+    "n_gt": 8,
+    "tau_obj_mm": 8.36302862298985,
+    "avoid_rate_old": 0.875,
+    "avoid_rate_new": 0.75,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.009962347034828992,
+    "tcr_mean": 0.973129815383561,
+    "intent_pass_rate": 1.0
+  },
+  "hammer": {
+    "n_gt": 9,
+    "tau_obj_mm": 56.35933346173207,
+    "avoid_rate_old": 1.0,
+    "avoid_rate_new": 0.7777777777777778,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.0,
+    "tcr_mean": 1.0,
+    "intent_pass_rate": 1.0
+  },
+  "trigger_sprayer": {
+    "n_gt": 105,
+    "tau_obj_mm": 19.08285070609913,
+    "avoid_rate_old": 0.8857142857142857,
+    "avoid_rate_new": 0.7523809523809524,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.016814472737408055,
+    "tcr_mean": 0.9511818596942225,
+    "intent_pass_rate": 0.9809523809523809
+  },
+  "cameras": {
+    "n_gt": 19,
+    "tau_obj_mm": 4.2803741505146595,
+    "avoid_rate_old": 0.6842105263157895,
+    "avoid_rate_new": 0.7368421052631579,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.030444618009425113,
+    "tcr_mean": 0.8479594767314089,
+    "intent_pass_rate": 1.0
+  },
+  "lotion_pump": {
+    "n_gt": 61,
+    "tau_obj_mm": 12.40083356146515,
+    "avoid_rate_old": 0.819672131147541,
+    "avoid_rate_new": 0.7540983606557377,
+    "hard_case_subFK": false,
+    "fcr_mean": 0.03553126679619559,
+    "tcr_mean": 0.9644687332038044,
+    "intent_pass_rate": 1.0
+  }
+}

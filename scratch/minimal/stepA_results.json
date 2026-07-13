@@ -1,0 +1,636 @@
+{
+  "obj": "knife",
+  "tau_obj": 0.0199034819190843,
+  "tau_source": "GT-calibrated (n_gt=5, queries idx=[0, 1, 2, 3, 4])",
+  "n_gt": 5,
+  "smc_rows": [
+    {
+      "seed": 11,
+      "old_selected_idx": 1,
+      "old_selected_success": 0,
+      "new_selected_idx": 4,
+      "new_selected_success": 1,
+      "new_selected_no_clean_particle": false,
+      "n_success_in_population": 2,
+      "population_stats": [
+        {
+          "min_dF": 0.02631859932594889,
+          "gate_count": 7,
+          "d_th": 9.599561407521382e-05,
+          "d_ff": 0.0049813696204864194,
+          "violation": 0,
+          "intent": 1,
+          "success": 1
+        },
+        {
+          "min_dF": 0.07408894486257026,
+          "gate_count": 1,
+          "d_th": 0.038463575495999686,
+          "d_ff": 0.05265988465325409,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.0481130090374859,
+          "gate_count": 2,
+          "d_th": 8.094741381925863e-05,
+          "d_ff": 0.01552587117743577,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.010923070121432787,
+          "gate_count": 0,
+          "d_th": 0.013665357495725615,
+          "d_ff": 0.029248394692328684,
+          "violation": 1,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.03832045850451958,
+          "gate_count": 12,
+          "d_th": 0.004285701886424792,
+          "d_ff": 0.00016659608628916172,
+          "violation": 0,
+          "intent": 1,
+          "success": 1
+        },
+        {
+          "min_dF": 0.07348505493507913,
+          "gate_count": 1,
+          "d_th": 0.03658253808983381,
+          "d_ff": 0.04993874662870175,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.01036151627757792,
+          "gate_count": 0,
+          "d_th": 0.08481529842959544,
+          "d_ff": 0.0849730375106682,
+          "violation": 1,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.048560906771795025,
+          "gate_count": 0,
+          "d_th": 0.06652488004087037,
+          "d_ff": 0.07871280134056431,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        }
+      ]
+    },
+    {
+      "seed": 22,
+      "old_selected_idx": 0,
+      "old_selected_success": 0,
+      "new_selected_idx": 6,
+      "new_selected_success": 1,
+      "new_selected_no_clean_particle": false,
+      "n_success_in_population": 1,
+      "population_stats": [
+        {
+          "min_dF": 0.06575957505406267,
+          "gate_count": 2,
+          "d_th": 7.141739012277374e-05,
+          "d_ff": 0.029304847565002824,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.00013887361153331796,
+          "gate_count": 11,
+          "d_th": 0.03358348148557405,
+          "d_ff": 0.00011245838219501836,
+          "violation": 1,
+          "intent": 1,
+          "success": 0
+        },
+        {
+          "min_dF": 0.07385635974517712,
+          "gate_count": 0,
+          "d_th": 0.11475234728965694,
+          "d_ff": 0.13127010635722586,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.00020571737419148326,
+          "gate_count": 5,
+          "d_th": 0.07602351866083448,
+          "d_ff": 0.08866788912455108,
+          "violation": 1,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.055407529199862145,
+          "gate_count": 0,
+          "d_th": 0.00976280270705147,
+          "d_ff": 0.03705052970313054,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.05042045169331038,
+          "gate_count": 1,
+          "d_th": 0.0063708426419748845,
+          "d_ff": 0.021362798417277302,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.04537947906524056,
+          "gate_count": 5,
+          "d_th": 9.324276557993885e-05,
+          "d_ff": 0.0002481945709315518,
+          "violation": 0,
+          "intent": 1,
+          "success": 1
+        },
+        {
+          "min_dF": 0.019756705834728973,
+          "gate_count": 10,
+          "d_th": 0.01877506754161649,
+          "d_ff": 0.0008683935594852828,
+          "violation": 1,
+          "intent": 1,
+          "success": 0
+        }
+      ]
+    },
+    {
+      "seed": 33,
+      "old_selected_idx": 6,
+      "old_selected_success": 0,
+      "new_selected_idx": 3,
+      "new_selected_success": 0,
+      "new_selected_no_clean_particle": true,
+      "n_success_in_population": 0,
+      "population_stats": [
+        {
+          "min_dF": 0.13312276463979852,
+          "gate_count": 0,
+          "d_th": 0.10923931746059544,
+          "d_ff": 0.12015280258283711,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.02568787250271361,
+          "gate_count": 2,
+          "d_th": 0.05671478855350096,
+          "d_ff": 0.08981506523330601,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.00021124173441085709,
+          "gate_count": 6,
+          "d_th": 0.003687488078103554,
+          "d_ff": 0.0075519694063612445,
+          "violation": 1,
+          "intent": 1,
+          "success": 0
+        },
+        {
+          "min_dF": 0.0008281907311682735,
+          "gate_count": 7,
+          "d_th": 0.008594501779585604,
+          "d_ff": 6.711876637979225e-05,
+          "violation": 1,
+          "intent": 1,
+          "success": 0
+        },
+        {
+          "min_dF": 0.0431373982991559,
+          "gate_count": 0,
+          "d_th": 0.12040582881551022,
+          "d_ff": 0.13853881505993204,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.02891576606697083,
+          "gate_count": 0,
+          "d_th": 0.005195288588347775,
+          "d_ff": 0.03549443463637827,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.10835311466581925,
+          "gate_count": 0,
+          "d_th": 0.11329461816533833,
+          "d_ff": 0.11218242744415682,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.0020321846834370706,
+          "gate_count": 1,
+          "d_th": 0.046701427232737604,
+          "d_ff": 0.0839678968856075,
+          "violation": 1,
+          "intent": 0,
+          "success": 0
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "old_selected_idx": 7,
+      "old_selected_success": 1,
+      "new_selected_idx": 7,
+      "new_selected_success": 1,
+      "new_selected_no_clean_particle": false,
+      "n_success_in_population": 1,
+      "population_stats": [
+        {
+          "min_dF": 0.013155305441050981,
+          "gate_count": 1,
+          "d_th": 0.016364903159425667,
+          "d_ff": 0.032553836412239336,
+          "violation": 1,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.0001576795643704059,
+          "gate_count": 3,
+          "d_th": 0.047279108483115805,
+          "d_ff": 0.04733581868987509,
+          "violation": 1,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.04796666325299953,
+          "gate_count": 1,
+          "d_th": 0.026705308496105678,
+          "d_ff": 0.012385785978772886,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.0009844312144005275,
+          "gate_count": 4,
+          "d_th": 0.05060830880265285,
+          "d_ff": 0.008443760904916775,
+          "violation": 1,
+          "intent": 1,
+          "success": 0
+        },
+        {
+          "min_dF": 0.1996266423298681,
+          "gate_count": 0,
+          "d_th": 0.12530025542004236,
+          "d_ff": 0.1395849129899881,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.03307428907982555,
+          "gate_count": 1,
+          "d_th": 0.0027740663384502816,
+          "d_ff": 0.013557639343826245,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.03704520331468247,
+          "gate_count": 2,
+          "d_th": 0.004081386684659073,
+          "d_ff": 0.01577040962415295,
+          "violation": 0,
+          "intent": 0,
+          "success": 0
+        },
+        {
+          "min_dF": 0.04082914091906738,
+          "gate_count": 4,
+          "d_th": 5.5651410050081244e-05,
+          "d_ff": 0.0001185887585004709,
+          "violation": 0,
+          "intent": 1,
+          "success": 1
+        }
+      ]
+    }
+  ],
+  "bon_summary": {
+    "n_bootstrap": 200,
+    "success_rate": 1.0,
+    "no_clean_particle_rate": 0.0,
+    "pool_success_rate": 0.65625
+  },
+  "pool_stats": [
+    {
+      "min_dF": 0.04953211895215229,
+      "gate_count": 6,
+      "d_th": 0.0092725819429408,
+      "d_ff": 0.009961584305805758,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.03391610242729702,
+      "gate_count": 3,
+      "d_th": 5.1155774373406585e-05,
+      "d_ff": 0.012958075196901444,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.04019659292316413,
+      "gate_count": 8,
+      "d_th": 0.01205861913371945,
+      "d_ff": 0.001559284513562119,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.04701515109640867,
+      "gate_count": 0,
+      "d_th": 0.07704913190529836,
+      "d_ff": 0.1211391943772594,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.03708081799832311,
+      "gate_count": 3,
+      "d_th": 0.0003371233872991021,
+      "d_ff": 0.011236574175395794,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.14963109451154152,
+      "gate_count": 0,
+      "d_th": 0.09551561502994989,
+      "d_ff": 0.1463654917289133,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.04582321287124208,
+      "gate_count": 7,
+      "d_th": 0.00102666837462028,
+      "d_ff": 0.00016589136305018664,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.11786419888341383,
+      "gate_count": 0,
+      "d_th": 0.17998353456416868,
+      "d_ff": 0.2611611169382073,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.04026329895469612,
+      "gate_count": 11,
+      "d_th": 0.009340490103935235,
+      "d_ff": 8.806390287742609e-05,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.03041709906584013,
+      "gate_count": 3,
+      "d_th": 0.00016117890385031205,
+      "d_ff": 0.008520152120648253,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.04347071624987821,
+      "gate_count": 6,
+      "d_th": 0.005637533317761657,
+      "d_ff": 9.392497009056162e-05,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.04127890851580667,
+      "gate_count": 5,
+      "d_th": 9.904188349154739e-05,
+      "d_ff": 0.0022199803553864888,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.03131284467992474,
+      "gate_count": 1,
+      "d_th": 0.0035057329876133562,
+      "d_ff": 0.010122224301887037,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.04412314981953456,
+      "gate_count": 7,
+      "d_th": 0.0015225717648733247,
+      "d_ff": 0.006091306966509265,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.00014196745323750127,
+      "gate_count": 11,
+      "d_th": 0.001074463608122184,
+      "d_ff": 0.002201153824510277,
+      "violation": 1,
+      "intent": 1,
+      "success": 0
+    },
+    {
+      "min_dF": 0.041682939846967894,
+      "gate_count": 8,
+      "d_th": 0.0002865712395504038,
+      "d_ff": 0.0006083151967066542,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.0024611673590706046,
+      "gate_count": 1,
+      "d_th": 0.06253723917972455,
+      "d_ff": 0.0654343162768544,
+      "violation": 1,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.039720538972150145,
+      "gate_count": 10,
+      "d_th": 0.008241578164621255,
+      "d_ff": 0.00018698499989087337,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.004806796436636743,
+      "gate_count": 7,
+      "d_th": 0.004228480671632718,
+      "d_ff": 0.0001545852785444053,
+      "violation": 1,
+      "intent": 1,
+      "success": 0
+    },
+    {
+      "min_dF": 0.03985779243657972,
+      "gate_count": 4,
+      "d_th": 0.001399225249519833,
+      "d_ff": 0.0002443224487810002,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.1996266423298681,
+      "gate_count": 0,
+      "d_th": 0.12530025542004236,
+      "d_ff": 0.1395849129899881,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.04046062275278721,
+      "gate_count": 6,
+      "d_th": 0.008413089930434915,
+      "d_ff": 0.0001371109468231816,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.12140992130768584,
+      "gate_count": 0,
+      "d_th": 0.12065142039195417,
+      "d_ff": 0.08609024777706735,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.0001757735632956387,
+      "gate_count": 4,
+      "d_th": 0.08841339580231355,
+      "d_ff": 0.07725579975991423,
+      "violation": 1,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.03252563073719974,
+      "gate_count": 7,
+      "d_th": 0.023596058534980653,
+      "d_ff": 0.00018436413127144747,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.02425786004980576,
+      "gate_count": 5,
+      "d_th": 9.990160624886792e-05,
+      "d_ff": 0.0029175993864988736,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.052728723344184956,
+      "gate_count": 2,
+      "d_th": 0.00016594166396602966,
+      "d_ff": 0.005824599161438047,
+      "violation": 0,
+      "intent": 0,
+      "success": 0
+    },
+    {
+      "min_dF": 0.04448825585028287,
+      "gate_count": 10,
+      "d_th": 0.0001579394520225597,
+      "d_ff": 0.00019152388411441628,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.026495857224802685,
+      "gate_count": 6,
+      "d_th": 0.003566653897552741,
+      "d_ff": 0.00359558366352685,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.020571848252977514,
+      "gate_count": 3,
+      "d_th": 0.00014730130442946074,
+      "d_ff": 0.009547292926484891,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.043693340699815286,
+      "gate_count": 6,
+      "d_th": 0.009745812264502912,
+      "d_ff": 0.007278072414197148,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    },
+    {
+      "min_dF": 0.0429607597779959,
+      "gate_count": 4,
+      "d_th": 0.00012587684743372595,
+      "d_ff": 0.013221855470384828,
+      "violation": 0,
+      "intent": 1,
+      "success": 1
+    }
+  ]
+}

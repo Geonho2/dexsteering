@@ -1,0 +1,493 @@
+[
+  {
+    "cate_id": "binoculars",
+    "oakbase_category": "binoculars",
+    "scene": "o42128",
+    "oakbase_name": "binoculars_28",
+    "target": "eyepiece",
+    "avoid": "objective_lens",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "eyepiece",
+      "objective_lens"
+    ],
+    "n_train_total": 199,
+    "n_joinable_objs": 27,
+    "tau_obj": {
+      "n_gt": 0,
+      "tau_rule": "no_gt_flag",
+      "tau_obj_mm": null
+    }
+  },
+  {
+    "cate_id": "bottle",
+    "oakbase_category": "bottle",
+    "scene": "s16125",
+    "oakbase_name": "bottle_s125",
+    "target": "bottle_handle",
+    "avoid": "bottle_body",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "bottle_body",
+      "bottle_cap",
+      "bottle_handle"
+    ],
+    "n_train_total": 2038,
+    "n_joinable_objs": 42,
+    "tau_obj": null
+  },
+  {
+    "cate_id": "cameras",
+    "oakbase_category": "camera",
+    "scene": "s50125",
+    "oakbase_name": "cameras_s125",
+    "target": "camera_grip_and_control_panel",
+    "avoid": "camera_lens",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "camera_body",
+      "camera_grip_and_control_panel",
+      "camera_lens"
+    ],
+    "n_train_total": 1209,
+    "n_joinable_objs": 48,
+    "tau_obj": null
+  },
+  {
+    "cate_id": "cylinder_bottle",
+    "oakbase_category": "cylinder_bottle",
+    "scene": "s15448",
+    "oakbase_name": "cylinder_bottle_s448",
+    "target": "bottle_body",
+    "avoid": "bottle_cap",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "bottle_body",
+      "bottle_cap"
+    ],
+    "n_train_total": 6269,
+    "n_joinable_objs": 414,
+    "tau_obj": {
+      "n_gt": 18,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 16.20094439003202
+    }
+  },
+  {
+    "cate_id": "eyeglasses",
+    "oakbase_category": "eyeglasses",
+    "scene": "C40001",
+    "oakbase_name": "contactpose_eyeglasses",
+    "target": "left_temple_arm",
+    "avoid": "lens_and_bridge",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "left_temple_arm",
+      "lens_and_bridge",
+      "right_temple_arm"
+    ],
+    "n_train_total": 539,
+    "n_joinable_objs": 84,
+    "tau_obj": null
+  },
+  {
+    "cate_id": "flashlight",
+    "oakbase_category": "flashlight",
+    "scene": "C23001",
+    "oakbase_name": "contactpose_flashlight",
+    "target": "flashlight_handle",
+    "avoid": "bulb_and_reflector",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "bulb_and_reflector",
+      "flashlight_handle"
+    ],
+    "n_train_total": 74,
+    "n_joinable_objs": 16,
+    "tau_obj": {
+      "n_gt": 8,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 8.36302862298985
+    }
+  },
+  {
+    "cate_id": "fryingpan",
+    "oakbase_category": "frying_pan",
+    "scene": "C26001",
+    "oakbase_name": "contactpose_fryingpan",
+    "target": "pan_handle",
+    "avoid": "pan_body",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "pan_body",
+      "pan_handle"
+    ],
+    "n_train_total": 38,
+    "n_joinable_objs": 6,
+    "tau_obj": {
+      "n_gt": 7,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 2.3162666485210828
+    }
+  },
+  {
+    "cate_id": "gamecontroller",
+    "oakbase_category": "game_controller",
+    "scene": "o43111",
+    "oakbase_name": "gamecontroller_maya12",
+    "target": "controller_handles",
+    "avoid": "controller_panel",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "controller_handles",
+      "controller_panel"
+    ],
+    "n_train_total": 84,
+    "n_joinable_objs": 12,
+    "tau_obj": null
+  },
+  {
+    "cate_id": "hammer",
+    "oakbase_category": "hammer",
+    "scene": "C22001",
+    "oakbase_name": "contactpose_hammer",
+    "target": "hammer_grip",
+    "avoid": "hammer_head",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "hammer_grip",
+      "hammer_head"
+    ],
+    "n_train_total": 67,
+    "n_joinable_objs": 13,
+    "tau_obj": {
+      "n_gt": 9,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 56.35933346173207
+    }
+  },
+  {
+    "cate_id": "headphones",
+    "oakbase_category": "headphones",
+    "scene": "s41134",
+    "oakbase_name": "headphones_s134",
+    "target": "left_ear_cap",
+    "avoid": "headband",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "headband",
+      "left_ear_cap",
+      "right_ear_cap"
+    ],
+    "n_train_total": 399,
+    "n_joinable_objs": 38,
+    "tau_obj": {
+      "n_gt": 0,
+      "tau_rule": "no_gt_flag",
+      "tau_obj_mm": null
+    }
+  },
+  {
+    "cate_id": "knife",
+    "oakbase_category": "knife",
+    "scene": "s20109",
+    "oakbase_name": "knife_s109",
+    "target": "knife_handle",
+    "avoid": "knife_blade",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "knife_blade",
+      "knife_handle"
+    ],
+    "n_train_total": 3219,
+    "n_joinable_objs": 228,
+    "tau_obj": {
+      "n_gt": 19,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 12.174798941009184
+    }
+  },
+  {
+    "cate_id": "lightbulb",
+    "oakbase_category": "lightbulb",
+    "scene": "o28104",
+    "oakbase_name": "lightbulb_4",
+    "target": "lightbulb_connector",
+    "avoid": "bulb",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "bulb",
+      "lightbulb_connector"
+    ],
+    "n_train_total": 43,
+    "n_joinable_objs": 8,
+    "tau_obj": {
+      "n_gt": 0,
+      "tau_rule": "no_gt_flag",
+      "tau_obj_mm": null
+    }
+  },
+  {
+    "cate_id": "lotion_pump",
+    "oakbase_category": "lotion_bottle",
+    "scene": "s02101",
+    "oakbase_name": "lotion_pump_s101",
+    "target": "bottle_handle",
+    "avoid": "pump_head",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "bottle_body",
+      "bottle_handle",
+      "pump_head"
+    ],
+    "n_train_total": 645,
+    "n_joinable_objs": 15,
+    "tau_obj": null
+  },
+  {
+    "cate_id": "mouse",
+    "oakbase_category": "mouse",
+    "scene": "C51001",
+    "oakbase_name": "contactpose_mouse",
+    "target": "mouse_body",
+    "avoid": "mouse_control_buttons",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "mouse_body",
+      "mouse_control_buttons"
+    ],
+    "n_train_total": 19,
+    "n_joinable_objs": 4,
+    "tau_obj": {
+      "n_gt": 11,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 0.20804713263941277
+    }
+  },
+  {
+    "cate_id": "mug",
+    "oakbase_category": "mug",
+    "scene": "s10153",
+    "oakbase_name": "mug_s153",
+    "target": "mug_handle",
+    "avoid": "mug_body",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "mug_body",
+      "mug_handle"
+    ],
+    "n_train_total": 22094,
+    "n_joinable_objs": 134,
+    "tau_obj": null
+  },
+  {
+    "cate_id": "pen",
+    "oakbase_category": "marker",
+    "scene": "a29205",
+    "oakbase_name": "marker_pen8",
+    "target": "pen_body",
+    "avoid": "pen_head",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "pen_body",
+      "pen_cap",
+      "pen_head"
+    ],
+    "n_train_total": 512,
+    "n_joinable_objs": 53,
+    "tau_obj": {
+      "n_gt": 0,
+      "tau_rule": "no_gt_flag",
+      "tau_obj_mm": null
+    }
+  },
+  {
+    "cate_id": "pincer",
+    "oakbase_category": "pincer",
+    "scene": "O36001",
+    "oakbase_name": "stanley_pincer",
+    "target": "pincer_handle",
+    "avoid": "pincer_jaws",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "pincer_handle",
+      "pincer_jaws"
+    ],
+    "n_train_total": 8,
+    "n_joinable_objs": 1,
+    "tau_obj": {
+      "n_gt": 4,
+      "tau_rule": "2<=n<5: min",
+      "tau_obj_mm": 0.4511308287972939
+    }
+  },
+  {
+    "cate_id": "power_drill",
+    "oakbase_category": "power_drill",
+    "scene": "o27111",
+    "oakbase_name": "drill_11",
+    "target": "drill_grip",
+    "avoid": "drill_trigger",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "drill_battery",
+      "drill_bit",
+      "drill_chuck",
+      "drill_grip",
+      "drill_motor",
+      "drill_trigger"
+    ],
+    "n_train_total": 16,
+    "n_joinable_objs": 7,
+    "tau_obj": {
+      "n_gt": 5,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 15.987150505794078
+    }
+  },
+  {
+    "cate_id": "scissors",
+    "oakbase_category": "scissor",
+    "scene": "C35001",
+    "oakbase_name": "contactpose_scissors",
+    "target": "scissor_handle",
+    "avoid": "scissor_blades",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "scissor_blades",
+      "scissor_handle"
+    ],
+    "n_train_total": 8,
+    "n_joinable_objs": 1,
+    "tau_obj": {
+      "n_gt": 5,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 7.873100688529172
+    }
+  },
+  {
+    "cate_id": "screwdriver",
+    "oakbase_category": "screwdriver",
+    "scene": "O21001",
+    "oakbase_name": "pittsburgh_screwdriver",
+    "target": "screwdriver_handle",
+    "avoid": "screwdriver_tip",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "screwdriver_handle",
+      "screwdriver_tip"
+    ],
+    "n_train_total": 42,
+    "n_joinable_objs": 7,
+    "tau_obj": {
+      "n_gt": 8,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 28.08764572141897
+    }
+  },
+  {
+    "cate_id": "squeezable",
+    "oakbase_category": "squeeze_tube",
+    "scene": "O03001",
+    "oakbase_name": "toilet_cleanser",
+    "target": "tube_body",
+    "avoid": "tube_cap",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "tube_body",
+      "tube_cap"
+    ],
+    "n_train_total": 43,
+    "n_joinable_objs": 3,
+    "tau_obj": {
+      "n_gt": 10,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 77.37577901691984
+    }
+  },
+  {
+    "cate_id": "teapot",
+    "oakbase_category": "teapot",
+    "scene": "C13001",
+    "oakbase_name": "contactpose_utah_teapot",
+    "target": "teapot_handle",
+    "avoid": "teapot_spout",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "teapot_body",
+      "teapot_handle",
+      "teapot_lid",
+      "teapot_spout"
+    ],
+    "n_train_total": 124,
+    "n_joinable_objs": 18,
+    "tau_obj": {
+      "n_gt": 12,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 133.53151683565792
+    }
+  },
+  {
+    "cate_id": "toothbrush",
+    "oakbase_category": "toothbrush",
+    "scene": "C25001",
+    "oakbase_name": "contactpose_toothbrush",
+    "target": "brush_handle",
+    "avoid": "brush_head",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "brush_handle",
+      "brush_head"
+    ],
+    "n_train_total": 30,
+    "n_joinable_objs": 5,
+    "tau_obj": {
+      "n_gt": 14,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 18.65359889930104
+    }
+  },
+  {
+    "cate_id": "trigger_sprayer",
+    "oakbase_category": "trigger_sprayer",
+    "scene": "s01103",
+    "oakbase_name": "trigger_sprayer_s103",
+    "target": "bottle_body",
+    "avoid": "nozzle",
+    "heuristic_note": "fallback_alphabetical",
+    "part_vocab": [
+      "bottle_body",
+      "closure",
+      "nozzle",
+      "trigger"
+    ],
+    "n_train_total": 639,
+    "n_joinable_objs": 12,
+    "tau_obj": {
+      "n_gt": 159,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 20.347869167279015
+    }
+  },
+  {
+    "cate_id": "wineglass",
+    "oakbase_category": "wineglass",
+    "scene": "C14001",
+    "oakbase_name": "contactpose_wineglass",
+    "target": "wineglass_stem",
+    "avoid": "wineglass_bowl",
+    "heuristic_note": "keyword_match",
+    "part_vocab": [
+      "wineglass_base",
+      "wineglass_bowl",
+      "wineglass_stem"
+    ],
+    "n_train_total": 149,
+    "n_joinable_objs": 18,
+    "tau_obj": {
+      "n_gt": 9,
+      "tau_rule": "n>=5: 25th percentile",
+      "tau_obj_mm": 2.508444510900552
+    }
+  }
+]

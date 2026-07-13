@@ -1,0 +1,206 @@
+{
+  "lotion_bottle": {
+    "target": "bottle_body",
+    "avoid": "pump_head",
+    "n": 19,
+    "median_centroid_to_avoid": 0.41723830216652164,
+    "median_min_gap": 0.001011302051067622,
+    "median_avoid_extent_frac": 0.2962248855762633,
+    "example": [
+      "A02011",
+      "dispenser11"
+    ]
+  },
+  "bottle": {
+    "target": "bottle_body",
+    "avoid": "bottle_cap",
+    "n": 50,
+    "median_centroid_to_avoid": 0.3800209982117739,
+    "median_min_gap": 0.00037587185169942253,
+    "median_avoid_extent_frac": 0.2967915993091723,
+    "example": [
+      "A16012",
+      "bottle12"
+    ]
+  },
+  "squeeze_tube": {
+    "target": "tube_body",
+    "avoid": "tube_cap",
+    "n": 4,
+    "median_centroid_to_avoid": 0.40165790205842267,
+    "median_min_gap": 0.000384704815620714,
+    "median_avoid_extent_frac": 0.2692390452174577,
+    "example": [
+      "C03001",
+      "contactpose_toothpaste"
+    ]
+  },
+  "mug": {
+    "target": "mug_handle",
+    "avoid": "mug_body",
+    "n": 165,
+    "median_centroid_to_avoid": 0.1058898497565682,
+    "median_min_gap": 0.000376713284177258,
+    "median_avoid_extent_frac": 0.8829913128916339,
+    "example": [
+      "C10001",
+      "contactpose_mug"
+    ]
+  },
+  "teapot": {
+    "target": "teapot_handle",
+    "avoid": "teapot_lid",
+    "n": 22,
+    "median_centroid_to_avoid": 0.25758768392023,
+    "median_min_gap": 0.05986460897839538,
+    "median_avoid_extent_frac": 0.569835409583997,
+    "example": [
+      "C13001",
+      "contactpose_utah_teapot"
+    ]
+  },
+  "wineglass": {
+    "target": "wineglass_stem",
+    "avoid": "wineglass_bowl",
+    "n": 22,
+    "median_centroid_to_avoid": 0.18502984039818698,
+    "median_min_gap": 0.0008526283426916958,
+    "median_avoid_extent_frac": 0.741370637192047,
+    "example": [
+      "C14001",
+      "contactpose_wineglass"
+    ]
+  },
+  "hammer": {
+    "target": "hammer_grip",
+    "avoid": "hammer_head",
+    "n": 16,
+    "median_centroid_to_avoid": 0.3306554245251693,
+    "median_min_gap": 0.0005133447906866557,
+    "median_avoid_extent_frac": 0.4959376705763997,
+    "example": [
+      "C22001",
+      "contactpose_hammer"
+    ]
+  },
+  "flashlight": {
+    "target": "flashlight_handle",
+    "avoid": "bulb_and_reflector",
+    "n": 19,
+    "median_centroid_to_avoid": 0.34942764399841564,
+    "median_min_gap": 0.0006554816875695438,
+    "median_avoid_extent_frac": 0.5031012629239284,
+    "example": [
+      "C23001",
+      "contactpose_flashlight"
+    ]
+  },
+  "toothbrush": {
+    "target": "brush_handle",
+    "avoid": "brush_head",
+    "n": 6,
+    "median_centroid_to_avoid": 0.37186634699475163,
+    "median_min_gap": 0.00027793905359555946,
+    "median_avoid_extent_frac": 0.1311508140339996,
+    "example": [
+      "C25001",
+      "contactpose_toothbrush"
+    ]
+  },
+  "headphones": {
+    "target": "headband",
+    "avoid": "left_ear_cap",
+    "n": 47,
+    "median_centroid_to_avoid": 0.28002285509821767,
+    "median_min_gap": 0.000959444731967899,
+    "median_avoid_extent_frac": 0.4966274334783026,
+    "example": [
+      "C41001",
+      "contactpose_headphones"
+    ]
+  },
+  "mouse": {
+    "target": "mouse_body",
+    "avoid": "mouse_control_buttons",
+    "n": 5,
+    "median_centroid_to_avoid": 0.25398691099407505,
+    "median_min_gap": 0.0007814281041307932,
+    "median_avoid_extent_frac": 0.6145994933737577,
+    "example": [
+      "C51001",
+      "contactpose_mouse"
+    ]
+  },
+  "screwdriver": {
+    "target": "screwdriver_handle",
+    "avoid": "screwdriver_tip",
+    "n": 8,
+    "median_centroid_to_avoid": 0.27889775413281026,
+    "median_min_gap": 0.0008694293520596227,
+    "median_avoid_extent_frac": 0.4660971570454364,
+    "example": [
+      "O21001",
+      "pittsburgh_screwdriver"
+    ]
+  },
+  "camera": {
+    "target": "camera_grip_and_control_panel",
+    "avoid": "camera_len",
+    "n": 21,
+    "median_centroid_to_avoid": 0.27046223222274773,
+    "median_min_gap": 0.1305638586669631,
+    "median_avoid_extent_frac": 0.6191907391737851,
+    "example": [
+      "O50001",
+      "nikon_d610_camera"
+    ]
+  },
+  "marker": {
+    "target": "pen_body",
+    "avoid": "pen_head",
+    "n": 47,
+    "median_centroid_to_avoid": 0.3600995358370966,
+    "median_min_gap": 0.00014983181530350189,
+    "median_avoid_extent_frac": 0.330286848031286,
+    "example": [
+      "a29200",
+      "marker_pen1"
+    ]
+  },
+  "power_drill": {
+    "target": "drill_grip",
+    "avoid": "drill_trigger",
+    "n": 8,
+    "median_centroid_to_avoid": 0.20743003164976287,
+    "median_min_gap": 0.0015568149164745877,
+    "median_avoid_extent_frac": 0.24662829342133005,
+    "example": [
+      "o27100",
+      "drill_0"
+    ]
+  },
+  "game_controller": {
+    "target": "controller_handles",
+    "avoid": "controller_pannel",
+    "n": 14,
+    "median_centroid_to_avoid": 0.05379313912976176,
+    "median_min_gap": 0.0006743817303239382,
+    "median_avoid_extent_frac": 0.83825825479908,
+    "example": [
+      "o43101",
+      "gamecontroller_maya2"
+    ]
+  },
+  "wrench": {
+    "target": "wrench_handle",
+    "avoid": "wrench_head",
+    "n": 1,
+    "median_centroid_to_avoid": 0.331673386711111,
+    "median_min_gap": 0.0007469769296338003,
+    "median_avoid_extent_frac": 0.4114059997068757,
+    "example": [
+      "O24001",
+      "stanley_wrench"
+    ]
+  }
+}

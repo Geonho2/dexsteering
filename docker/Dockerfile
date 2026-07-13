@@ -78,9 +78,29 @@ COPY thirdparty /python/thirdparty
 ENV PATH="/python/.venv/bin:$PATH"
 
 # Install Python dependencies with CUDA 12.8 PyTorch 2.8.0.
-# uv sync creates the venv and does a two-phase install so torch is in place
-# before the source-built CUDA extensions (pointops, chamferdist, pytorch3d, ...).
+#
+# The no-build-isolation packages (pointops, torch-fpsample, chamferdist,
+# pytorch3d, csdf) build against the project .venv itself rather than an
+# isolated temp env. `uv sync --no-install-package X` only skips *installing*
+# X - it still builds X's metadata against whatever is currently in .venv.
+# On a fresh `uv sync`, .venv is empty at the moment that build runs, so
+# setuptools/torch aren't there yet (=> "ModuleNotFoundError: No module named
+# 'setuptools'"), regardless of --no-install-package ordering.
+#
+# Fix: physically seed .venv with setuptools/wheel/torch via `uv venv` +
+# `uv pip install` BEFORE any `uv sync` call, so the no-build-isolation
+# packages have something real to build against. Then run the two-pass
+# `uv sync` as before to install everything else first and the no-isolation
+# packages last.
 RUN --mount=type=cache,target=/root/.cache/uv \
+    uv venv .venv && \
+    uv pip install setuptools wheel torch==2.8.0 && \
+    uv sync \
+        --no-install-package pointops \
+        --no-install-package torch-fpsample \
+        --no-install-package chamferdist \
+        --no-install-package pytorch3d \
+        --no-install-package csdf && \
     uv sync
 
 # Change ownership of Python environment to the created user

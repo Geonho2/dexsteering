@@ -1,0 +1,72 @@
+{
+  "mug": {
+    "gen_A": {
+      "n": 64,
+      "P_clean": 0.15625,
+      "P_sim_success": 0.546875,
+      "P_clean_and_sim": 0.03125
+    },
+    "gen_C": {
+      "n": 64,
+      "P_clean": 0.078125,
+      "P_sim_success": 0.609375,
+      "P_clean_and_sim": 0.03125
+    }
+  },
+  "wineglass": {
+    "gen_A": {
+      "n": 64,
+      "P_clean": 0.375,
+      "P_sim_success": 0.515625,
+      "P_clean_and_sim": 0.171875
+    },
+    "gen_C": {
+      "n": 64,
+      "P_clean": 0.3125,
+      "P_sim_success": 0.609375,
+      "P_clean_and_sim": 0.203125
+    }
+  },
+  "flashlight": {
+    "gen_A": {
+      "n": 64,
+      "P_clean": 0.828125,
+      "P_sim_success": 0.1875,
+      "P_clean_and_sim": 0.140625
+    },
+    "gen_C": {
+      "n": 64,
+      "P_clean": 0.484375,
+      "P_sim_success": 0.109375,
+      "P_clean_and_sim": 0.078125
+    }
+  },
+  "trigger_sprayer": {
+    "gen_A": {
+      "n": 64,
+      "P_clean": 0.46875,
+      "P_sim_success": 0.640625,
+      "P_clean_and_sim": 0.34375
+    },
+    "gen_C": {
+      "n": 64,
+      "P_clean": 0.1875,
+      "P_sim_success": 0.59375,
+      "P_clean_and_sim": 0.09375
+    }
+  },
+  "lotion_pump": {
+    "gen_A": {
+      "n": 64,
+      "P_clean": 0.328125,
+      "P_sim_success": 0.515625,
+      "P_clean_and_sim": 0.15625
+    },
+    "gen_C": {
+      "n": 64,
+      "P_clean": 0.171875,
+      "P_sim_success": 0.40625,
+      "P_clean_and_sim": 0.015625
+    }
+  }
+}

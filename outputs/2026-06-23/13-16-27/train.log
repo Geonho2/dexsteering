@@ -1,0 +1,186 @@
+[2026-06-23 13:16:27,595][__main__][INFO] - [Rank 0] ✓ Saved training config to checkpoints/dexter_smoketest/config.yaml
+[2026-06-23 13:16:27,595][__main__][INFO] - [Rank 0] ================================================================================
+[2026-06-23 13:16:27,595][__main__][INFO] - [Rank 0] Training Configuration:
+[2026-06-23 13:16:27,595][__main__][INFO] - [Rank 0] ================================================================================
+[2026-06-23 13:16:27,603][__main__][INFO] - [Rank 0] model:
+  model_type: dexter_partfield_qwen2_5
+  encoder:
+    type: partfield
+    variant: base
+    normalize_point_cloud: true
+    downsample_patch_embeddings: true
+    freeze: false
+  vlm:
+    model_id: Qwen/Qwen2.5-0.5B-Instruct
+    freeze: false
+  tokenizer:
+    model_id: ${model.vlm.model_id}
+  action_dim: 28
+  action_horizon: 1
+  use_state_input: false
+  action:
+    bins: 256
+    min_action: -1
+    max_action: 1
+    position_bins: 256
+    min_position: -0.4
+    max_position: 0.4
+  shadowhand:
+    base_dir: ./assets/shadowhand
+  attention_type: sdpa
+  gradient_checkpointing: false
+  label_smoothing: null
+  bidirectional_attention_scope: pointcloud
+training:
+  output_dir: checkpoints/dexter_smoketest
+  pretrained_checkpoint: null
+  max_steps: 20
+  batch_size: 1
+  eval_batch_size: 4
+  grad_accum_steps: 1
+  learning_rate: 0.0001
+  warmup_steps: 1000
+  decay_steps: 30000
+  decay_lr: 2.5e-06
+  max_grad_norm: 1.0
+  b1: 0.9
+  b2: 0.95
+  eps: 1.0e-08
+  weight_decay: 1.0e-10
+  bf16: true
+  fp16: false
+  precision: bfloat16
+  do_eval: false
+  save_steps: 10000
+  eval_steps: 5000
+  log_steps: 1
+  gradient_checkpointing: true
+  torch_compile: false
+  torch_compile_mode: reduce-overhead
+  num_workers: 4
+  seed: 42
+  resume: null
+data:
+  name: dexgys
+  path: /root/data/dexgys_final
+  overfitting: false
+  max_points: 10000
+  max_num_tokens: 176
+  padding_side: left
+  norm_stats_path: ./assets/dexgys
+  transforms:
+    normalize_pc:
+      _target_: dexter.data.transforms.NormalizePointCloud
+      enabled: false
+    rotate:
+      _target_: dexter.data.transforms.RotateSceneZ
+      angle_range:
+      - 0
+      - 6.283185307179586
+      enabled: false
+    normalize:
+      _target_: dexter.data.transforms.Normalize
+      norm_stats: null
+      use_quantiles: true
+      enabled: true
+    tokenize:
+      _target_: dexter.data.transforms.TokenizePromptQwen3
+      base_tokenizer: null
+      action_tokenizer: null
+      max_length: 144
+      training_stage: 2
+      is_training: true
+      contact_position_dropout: 0.0
+      enabled: true
+    to_tensor:
+      _target_: dexter.data.transforms.ToTensor
+      enabled: true
+  eval_transforms:
+    tokenize:
+      _target_: dexter.data.transforms.TokenizePromptQwen3
+      base_tokenizer: null
+      action_tokenizer: null
+      max_length: 256
+      training_stage: 2
+      is_training: false
+      contact_position_dropout: 0.0
+      enabled: true
+    to_tensor:
+      _target_: dexter.data.transforms.ToTensor
+      enabled: true
+  post_transforms:
+    detokenize_action:
+      _target_: dexter.data.transforms.DetokenizeAction
+      action_tokenizer: null
+      enabled: true
+    unnormalize:
+      _target_: dexter.data.transforms.Unnormalize
+      norm_stats: null
+      use_quantiles: true
+      enabled: true
+wandb:
+  enabled: false
+  project: dexter
+  entity: junha-lee
+experiment_name: dexter_smoketest
+
+[2026-06-23 13:16:27,603][__main__][INFO] - [Rank 0] ================================================================================
+[2026-06-23 13:16:28,763][dexter.models.encoders.partfield][INFO] - [Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[2026-06-23 13:16:29,057][dexter.models.encoders.partfield][INFO] - [Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[2026-06-23 13:16:29,058][dexter.models.encoders.partfield][INFO] - [Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[2026-06-23 13:16:29,441][dexter.models.encoders.partfield][INFO] - [Rank 0] Successfully loaded PartField checkpoint
+[2026-06-23 13:16:29,468][dexter.models.encoders.partfield][INFO] - [Rank 0] Successfully created PartField model from pretrained checkpoint
+[2026-06-23 13:16:29,468][dexter.models.dexter.modeling_dexter][INFO] - [Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+[2026-06-23 13:16:33,924][dexter.models.dexter.modeling_dexter][INFO] - [Rank 0] Setting up special tokens and resizing embeddings...
+[2026-06-23 13:16:33,983][dexter.models.action_tokenizer][INFO] - [Rank 0] Original vocab size: 151665
+[2026-06-23 13:16:34,437][dexter.models.action_tokenizer][INFO] - [Rank 0] Added 539 special tokens to tokenizer
+[2026-06-23 13:16:34,484][dexter.models.action_tokenizer][INFO] - [Rank 0] New vocab size: 152204
+[2026-06-23 13:16:40,930][dexter.models.action_tokenizer][INFO] - [Rank 0] Resized model embeddings to 152204
+[2026-06-23 13:16:40,951][dexter.models.action_tokenizer][INFO] - [Rank 0] Initialized 539 new embeddings
+[2026-06-23 13:16:40,951][dexter.models.dexter.modeling_dexter][INFO] - [Rank 0] Special tokens setup complete
+[2026-06-23 13:16:40,951][__main__][INFO] - [Rank 0] ✓ Setup special tokens and resized embeddings before loading checkpoint
+[2026-06-23 13:16:43,465][dexter.models.dexter.modeling_dexter][INFO] - [Rank 0] Setting up special tokens and resizing embeddings...
+[2026-06-23 13:16:43,518][dexter.models.action_tokenizer][INFO] - [Rank 0] Original vocab size: 151665
+[2026-06-23 13:16:43,984][dexter.models.action_tokenizer][INFO] - [Rank 0] Added 539 special tokens to tokenizer
+[2026-06-23 13:16:44,033][dexter.models.action_tokenizer][INFO] - [Rank 0] New vocab size: 152204
+[2026-06-23 13:16:44,117][dexter.models.action_tokenizer][INFO] - [Rank 0] Resized model embeddings to 152204
+[2026-06-23 13:16:44,139][dexter.models.action_tokenizer][INFO] - [Rank 0] Initialized 539 new embeddings
+[2026-06-23 13:16:44,139][dexter.models.dexter.modeling_dexter][INFO] - [Rank 0] Special tokens setup complete
+[2026-06-23 13:16:44,141][dexter.data.transforms][INFO] - [Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[2026-06-23 13:16:44,199][dexter.data.transforms][INFO] - [Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  Normalize(keys=['actions'], use_quantiles=True, strict=False)
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=144, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[2026-06-23 13:16:44,239][dexter.data.transforms][INFO] - [Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+[2026-06-23 13:16:44,829][dexter.data.dexgys][INFO] - [Rank 0] Loaded DexGYS CoT dataset from /root/data/dexgys_final | split: train | num_scenes: 1258 | samples: 37158
+[2026-06-23 13:16:44,829][__main__][INFO] - [Rank 0] ✓ Loaded 37158 training samples
+[2026-06-23 13:16:44,939][__main__][INFO] - [Rank 0] ✓ Training precision: bfloat16
+[2026-06-23 13:16:45,465][__main__][INFO] - [Rank 0] 
+================================================================================
+[2026-06-23 13:16:45,466][__main__][INFO] - [Rank 0] Starting training: dexter_smoketest
+[2026-06-23 13:16:45,466][__main__][INFO] - [Rank 0] ================================================================================
+
+[2026-06-23 13:17:22,185][__main__][INFO] - [Rank 0] 
+✓ Model saved to checkpoints/dexter_smoketest/final

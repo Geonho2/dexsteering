@@ -1,0 +1,63 @@
+device=cuda  K=32  T=4.0  top_k=50
+[Rank 0] Downloading PartField checkpoint from mikaelaangel/partfield-ckpt
+[Rank 0] Successfully downloaded checkpoint to: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse.ckpt
+[Rank 0] Loading PartField checkpoint from: /root/.cache/huggingface/hub/models--mikaelaangel--partfield-ckpt/snapshots/90b9b1e08b6a12fdcb6ee26b4854a26235e1765f/model_objaverse_weights_only.ckpt
+[Rank 0] Successfully loaded PartField checkpoint
+[Rank 0] Successfully created PartField model from pretrained checkpoint
+[Rank 0] Loading Qwen model from: Qwen/Qwen2.5-0.5B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+[Rank 0] Setting up special tokens and resizing embeddings...
+[Rank 0] Original vocab size: 151665
+[Rank 0] Added 539 special tokens to tokenizer
+[Rank 0] New vocab size: 152204
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[Rank 0] Resized model embeddings to 152204
+[Rank 0] Initialized 539 new embeddings
+[Rank 0] Special tokens setup complete
+[Rank 0] ✓ Created GraspTokenizerQwen3 with special tokens
+[Rank 0] ✓ Built preprocess transforms: CompositeTransform([
+  TokenizePromptQwen3(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202), base_tokenizer=Qwen2TokenizerFast, max_length=256, vision_token=<|vision_pad|>, training_stage=2, contact_position_dropout=0.0)
+  ToTensor()
+])
+[Rank 0] ✓ Built postprocess transforms: CompositeTransform([
+  DetokenizeAction(action_tokenizer=GraspTokenizerQwen3(base_tokenizer=Qwen2TokenizerFast)
+Vocab size: 152204
+Action bins: 256
+  - min_action: -1, max_action: 1
+  - token range: [151665, 151921)
+Position bins: 256
+  - min_position: -0.4, max_position: 0.4
+  - token range: [151923, 152179)
+Joint names: 21
+  - token range: [152181, 152202))
+  Unnormalize(keys=['actions'], use_quantiles=True)
+])
+model loaded
+
+=== knife (knife/knife_s001) ===
+  [knife] A: FRC=0.022 leak=0.969 target=0.978 CD=5.223 Con=0.070 (27.1s)
+  [knife] B: FRC=0.188 leak=0.750 target=0.812 CD=5.642 Con=0.086 (28.4s)
+  [knife] C: FRC=0.112 leak=0.844 target=0.888 CD=9.108 Con=0.093 (28.9s)
+=== mug (mug/mug_s001) ===
+  [mug] A: FRC=0.494 leak=0.250 target=0.506 CD=2.266 Con=0.043 (32.2s)
+  [mug] B: FRC=0.983 leak=0.062 target=0.017 CD=22.637 Con=0.154 (26.4s)
+  [mug] C: FRC=0.792 leak=0.156 target=0.208 CD=4.512 Con=0.089 (38.5s)
+
+obj     cond       FRC    leak    viol  target      CD     Con
+knife   A        0.022   0.969   0.031   0.978   5.223   0.070
+knife   B        0.188   0.750   0.250   0.812   5.642   0.086
+knife   C        0.112   0.844   0.156   0.888   9.108   0.093
+mug     A        0.494   0.250   0.750   0.506   2.266   0.043
+mug     B        0.983   0.062   0.938   0.017  22.637   0.154
+mug     C        0.792   0.156   0.844   0.208   4.512   0.089
+
+raw results saved -> /workspace/dexter/scratch/screening/toy_full_experiment/toy_full_experiment_fixed.json
